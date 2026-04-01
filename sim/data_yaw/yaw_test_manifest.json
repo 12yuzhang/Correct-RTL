@@ -1,0 +1,409 @@
+{
+  "image": {
+    "pix_w": 16,
+    "img_w": 1280,
+    "img_h": 1024,
+    "linebuf_lines": 64
+  },
+  "engineering_assumptions": {
+    "model": "H_inv = K * R_y(theta) * K^-1",
+    "fx": 1200.0,
+    "fy": 1200.0,
+    "cx": 639.5,
+    "cy": 511.5,
+    "left_yaw_deg": 2.0,
+    "right_yaw_deg": -2.0,
+    "translation": "not modeled",
+    "distortion": "not modeled",
+    "baseline_parallax": "not modeled"
+  },
+  "fixed_constants": {
+    "coeff_frac": 24,
+    "coord_frac": 12,
+    "weight_frac": 12,
+    "left_h_inv_float": [
+      [
+        0.9807923035680546,
+        0.0,
+        53.77315178994206
+      ],
+      [
+        -0.014875910469441039,
+        1.0,
+        9.201552765475014
+      ],
+      [
+        -2.9082913918750808e-05,
+        0.0,
+        1.017989350470137
+      ]
+    ],
+    "right_h_inv_float": [
+      [
+        1.017989350470137,
+        0.0,
+        -53.77315178994195
+      ],
+      [
+        0.014875910469441039,
+        1.0,
+        -9.824736724940067
+      ],
+      [
+        2.9082913918750808e-05,
+        0.0,
+        0.9807923035680546
+      ]
+    ],
+    "left_h_inv_qcoef": {
+      "h11_qcoef": 16454964,
+      "h12_qcoef": 0,
+      "h13_qcoef": 902163783,
+      "h21_qcoef": -249576,
+      "h22_qcoef": 16777216,
+      "h23_qcoef": 154376438,
+      "h31_qcoef": -488,
+      "h32_qcoef": 0,
+      "h33_qcoef": 17079027
+    },
+    "right_h_inv_qcoef": {
+      "h11_qcoef": 17079027,
+      "h12_qcoef": 0,
+      "h13_qcoef": -902163783,
+      "h21_qcoef": 249576,
+      "h22_qcoef": 16777216,
+      "h23_qcoef": -164831730,
+      "h31_qcoef": 488,
+      "h32_qcoef": 0,
+      "h33_qcoef": 16454964
+    }
+  },
+  "cases": [
+    {
+      "name": "A01_zero",
+      "desc": "all zeros",
+      "coverage_items": [
+        1
+      ],
+      "dir": "tests/A01_zero",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "A02_const255",
+      "desc": "all constant 255",
+      "coverage_items": [
+        2
+      ],
+      "dir": "tests/A02_const255",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "A03_grad_h",
+      "desc": "horizontal linear gradient",
+      "coverage_items": [
+        3
+      ],
+      "dir": "tests/A03_grad_h",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "A04_grad_v",
+      "desc": "vertical linear gradient",
+      "coverage_items": [
+        4
+      ],
+      "dir": "tests/A04_grad_v",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "A05_ramp2d",
+      "desc": "2D ramp gradient",
+      "coverage_items": [
+        5
+      ],
+      "dir": "tests/A05_ramp2d",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "B06_corner_hotspots",
+      "desc": "4-corner impulses",
+      "coverage_items": [
+        6
+      ],
+      "dir": "tests/B06_corner_hotspots",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "B07_center_impulse",
+      "desc": "single center impulse",
+      "coverage_items": [
+        7
+      ],
+      "dir": "tests/B07_center_impulse",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "B08_hline",
+      "desc": "single horizontal bright line",
+      "coverage_items": [
+        8
+      ],
+      "dir": "tests/B08_hline",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "B09_vline",
+      "desc": "single vertical bright line",
+      "coverage_items": [
+        9
+      ],
+      "dir": "tests/B09_vline",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "B10_last_row",
+      "desc": "last row highlighted",
+      "coverage_items": [
+        10
+      ],
+      "dir": "tests/B10_last_row",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "B11_last_col",
+      "desc": "last column highlighted",
+      "coverage_items": [
+        11
+      ],
+      "dir": "tests/B11_last_col",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "B12_border_clamp",
+      "desc": "border clamp stress",
+      "coverage_items": [
+        12
+      ],
+      "dir": "tests/B12_border_clamp",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "C13_checkerboard",
+      "desc": "checkerboard pattern",
+      "coverage_items": [
+        13
+      ],
+      "dir": "tests/C13_checkerboard",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "C14_stripe_1px",
+      "desc": "1-pixel period stripe",
+      "coverage_items": [
+        14
+      ],
+      "dir": "tests/C14_stripe_1px",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "C15_stripe_2px",
+      "desc": "2-pixel period stripe",
+      "coverage_items": [
+        15
+      ],
+      "dir": "tests/C15_stripe_2px",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "C16_sparse_grid",
+      "desc": "sparse impulse lattice",
+      "coverage_items": [
+        16
+      ],
+      "dir": "tests/C16_sparse_grid",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "D17_random_seed11",
+      "desc": "random image seed 11",
+      "coverage_items": [
+        17
+      ],
+      "dir": "tests/D17_random_seed11",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "D18_random_seed29",
+      "desc": "random image seed 29",
+      "coverage_items": [
+        18
+      ],
+      "dir": "tests/D18_random_seed29",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "D19_random_seed47",
+      "desc": "random image seed 47",
+      "coverage_items": [
+        19
+      ],
+      "dir": "tests/D19_random_seed47",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "S20_stress_combo",
+      "desc": "dense edge/high-frequency stress image",
+      "coverage_items": [
+        25
+      ],
+      "dir": "tests/S20_stress_combo",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    },
+    {
+      "name": "REF_mixed_composite",
+      "desc": "mixed reference image",
+      "coverage_items": [],
+      "dir": "tests/REF_mixed_composite",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_left": "golden_left.mem",
+        "golden_right": "golden_right.mem",
+        "mask_left": "mask_left.mem",
+        "mask_right": "mask_right.mem"
+      }
+    }
+  ],
+  "continuous_suite": {
+    "name": "E20_E24_continuous_stream",
+    "coverage_items": [
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "source_case": "REF_mixed_composite",
+    "frame_count": 4,
+    "gap_policy": "no_intentional_gaps_when_in_ready"
+  }
+}

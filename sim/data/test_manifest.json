@@ -1,0 +1,360 @@
+{
+  "image": {
+    "pix_w": 16,
+    "img_w": 1280,
+    "img_h": 1024,
+    "linebuf_lines": 64
+  },
+  "fixed_constants": {
+    "cos_2deg_q4_16": 65496,
+    "sin_2deg_q4_16": 2287,
+    "cx_q12_12": 2619392,
+    "cy_q12_12": 2095104,
+    "pos2": {
+      "rot_sign": 1,
+      "a_q4_16": 65496,
+      "b_q4_16": 2287,
+      "c_q12_16": -1144220,
+      "d_q4_16": -2287,
+      "e_q4_16": 65496,
+      "f_q12_16": 1482997
+    },
+    "neg2": {
+      "rot_sign": -1,
+      "a_q4_16": 65496,
+      "b_q4_16": -2287,
+      "c_q12_16": 1195381,
+      "d_q4_16": 2287,
+      "e_q4_16": 65496,
+      "f_q12_16": -1442076
+    }
+  },
+  "cases": [
+    {
+      "name": "A01_zero",
+      "desc": "all zeros",
+      "coverage_items": [
+        1
+      ],
+      "dir": "tests/A01_zero",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "A02_const255",
+      "desc": "all constant 255",
+      "coverage_items": [
+        2
+      ],
+      "dir": "tests/A02_const255",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "A03_grad_h",
+      "desc": "horizontal linear gradient",
+      "coverage_items": [
+        3
+      ],
+      "dir": "tests/A03_grad_h",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "A04_grad_v",
+      "desc": "vertical linear gradient",
+      "coverage_items": [
+        4
+      ],
+      "dir": "tests/A04_grad_v",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "A05_ramp2d",
+      "desc": "2D ramp gradient",
+      "coverage_items": [
+        5
+      ],
+      "dir": "tests/A05_ramp2d",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "B06_corner_hotspots",
+      "desc": "4-corner impulses",
+      "coverage_items": [
+        6
+      ],
+      "dir": "tests/B06_corner_hotspots",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "B07_center_impulse",
+      "desc": "single center impulse",
+      "coverage_items": [
+        7
+      ],
+      "dir": "tests/B07_center_impulse",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "B08_hline",
+      "desc": "single horizontal bright line",
+      "coverage_items": [
+        8
+      ],
+      "dir": "tests/B08_hline",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "B09_vline",
+      "desc": "single vertical bright line",
+      "coverage_items": [
+        9
+      ],
+      "dir": "tests/B09_vline",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "B10_last_row",
+      "desc": "last row highlighted",
+      "coverage_items": [
+        10
+      ],
+      "dir": "tests/B10_last_row",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "B11_last_col",
+      "desc": "last column highlighted",
+      "coverage_items": [
+        11
+      ],
+      "dir": "tests/B11_last_col",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "B12_border_clamp",
+      "desc": "border clamp stress",
+      "coverage_items": [
+        12
+      ],
+      "dir": "tests/B12_border_clamp",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "C13_checkerboard",
+      "desc": "checkerboard pattern",
+      "coverage_items": [
+        13
+      ],
+      "dir": "tests/C13_checkerboard",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "C14_stripe_1px",
+      "desc": "1-pixel period stripe",
+      "coverage_items": [
+        14
+      ],
+      "dir": "tests/C14_stripe_1px",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "C15_stripe_2px",
+      "desc": "2-pixel period stripe",
+      "coverage_items": [
+        15
+      ],
+      "dir": "tests/C15_stripe_2px",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "C16_sparse_grid",
+      "desc": "sparse impulse lattice",
+      "coverage_items": [
+        16
+      ],
+      "dir": "tests/C16_sparse_grid",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "D17_random_seed11",
+      "desc": "random image seed 11",
+      "coverage_items": [
+        17
+      ],
+      "dir": "tests/D17_random_seed11",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "D18_random_seed29",
+      "desc": "random image seed 29",
+      "coverage_items": [
+        18
+      ],
+      "dir": "tests/D18_random_seed29",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "D19_random_seed47",
+      "desc": "random image seed 47",
+      "coverage_items": [
+        19
+      ],
+      "dir": "tests/D19_random_seed47",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "S20_stress_combo",
+      "desc": "dense edge/high-frequency stress image",
+      "coverage_items": [
+        25
+      ],
+      "dir": "tests/S20_stress_combo",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    },
+    {
+      "name": "REF_mixed_composite",
+      "desc": "mixed reference image",
+      "coverage_items": [],
+      "dir": "tests/REF_mixed_composite",
+      "files": {
+        "stimulus": "stimulus_frame.mem",
+        "golden_pos": "golden_p2deg.mem",
+        "golden_neg": "golden_n2deg.mem",
+        "mask_pos": "mask_p2deg.mem",
+        "mask_neg": "mask_n2deg.mem"
+      }
+    }
+  ],
+  "continuous_suite": {
+    "name": "E20_E24_continuous_stream",
+    "coverage_items": [
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "source_case": "REF_mixed_composite",
+    "frame_count": 4,
+    "gap_policy": "no_intentional_gaps_when_in_ready"
+  }
+}
