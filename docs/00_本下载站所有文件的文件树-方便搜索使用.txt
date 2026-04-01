@@ -1,0 +1,3677 @@
+账号fm80027	　密码BNMRkVQqX9
+下载站：https://download.fdwxhb.com/data/
+.
+├── 00_手机请安装手机版Edge、Chrome、Firefox、Safari，这些浏览器支持下载文件
+├── 00_本下载站所有文件的文件树-方便搜索使用.txt
+├── 01_K7_V7
+│   ├── 4VSX55
+│   │   └── 55RT封装库
+│   │       ├── PCB_candance16.6
+│   │       │   └── JFM4VSX55RT_pin1148.rar
+│   │       └── SCH_candance16.6
+│   │           ├── JFM4VSX55_pin1148.OLB
+│   │           └── JFM4VSX55RT_pin1140.OLB
+│   ├── 7K230T
+│   │   ├── 230开发流程V1.2
+│   │   │   ├── add_fmk230t_flow.zip
+│   │   │   └── FMK230T软件开发流程V1.2.pdf
+│   │   ├── 230开发流程V2.0
+│   │   │   ├── fmk230t_new_flow.zip
+│   │   │   └── FMK230T软件开发流程V2.0.pdf
+│   │   ├── 230开发流程V2.1
+│   │   │   ├── add_auto_bit_patch.zip
+│   │   │   └── FMK230T软件开发流程V2.1.pdf
+│   │   ├── 230新增器件库流程V1.2（推荐使用）
+│   │   │   └── FMK230T新增器件开发流程V1.2_251127.pdf
+│   │   ├── 5.3.1.5
+│   │   │   ├── IP_PATCH工具使用说明_V5.3.1.5.pdf
+│   │   │   └── JFM_Kits.zip
+│   │   ├── 5.3.1.8
+│   │   │   ├── IP_PATCH工具使用说明_V5.3.1.8.pdf
+│   │   │   └── JFM_Kits.zip
+│   │   ├── DEMO_project
+│   │   │   ├── hdmi.rar
+│   │   │   ├── ibert.rar
+│   │   │   ├── mig_7series_0_ex.rar
+│   │   │   ├── net_test.rar
+│   │   │   ├── pcie.rar
+│   │   │   ├── sdi_second.rar
+│   │   │   └── xadc.rar
+│   │   ├── fmk230t8_demo.pdf
+│   │   ├── FMK230T_DEMO-BOM.xlsx
+│   │   ├── HWDT
+│   │   │   └── FMSH_Vulture_HWDT_beta_202512041809_2867.exe
+│   │   ├── hw_server
+│   │   │   └── hw_server_2022_1_20241014.exe
+│   │   ├── JFM7K230T8_pindelay_对外.xlsx
+│   │   └── 国产器件联系方式.png
+│   ├── 7K325T
+│   │   ├── BSDL
+│   │   │   ├── xc7k325t_ffg676.bsd
+│   │   │   └── xc7k325t_ffg900.bsd
+│   │   ├── Pin_delay
+│   │   │   ├── JFM_325T_FFG676_Pindelay.xlsx
+│   │   │   └── JFM_325T_FFG900_Pindelay.xlsx
+│   │   ├── Xilinx_Demo
+│   │   │   ├── KC705_example程序
+│   │   │   │   ├── BIST
+│   │   │   │   │   ├── rdf0185-kc705-bist-c-2014-3.zip
+│   │   │   │   │   └── xtp195-kc705-bist-c-2014-3.pdf
+│   │   │   │   ├── Ethernet
+│   │   │   │   │   ├── rdf0189-kc705-ethernet-c-2014-3.zip
+│   │   │   │   │   └── xtp199-kc705-ethernet-c-2014-3.pdf
+│   │   │   │   ├── flash
+│   │   │   │   │   ├── rdf0188-kc705-restoring-flash-c-2014-3.zip
+│   │   │   │   │   └── xtp198-kc705-restoring-flash-c-2014-3.pdf
+│   │   │   │   ├── Ibert
+│   │   │   │   │   ├── rdf0190-kc705-ibert-c-2014-3.zip
+│   │   │   │   │   └── xtp200-kc705-ibert-c-2014-3.pdf
+│   │   │   │   ├── MIG
+│   │   │   │   │   ├── rdf0186-kc705-mig-c-2014-3.zip
+│   │   │   │   │   └── xtp196-kc705-mig-c-2014-3.pdf
+│   │   │   │   ├── Multiboot
+│   │   │   │   │   ├── rdf0191-kc705-multiboot-c-2014-3.zip
+│   │   │   │   │   └── xtp201-kc705-multiboot-c-2014-3.pdf
+│   │   │   │   ├── PCIE
+│   │   │   │   │   ├── rdf0187-kc705-pcie-c-2014-3.zip
+│   │   │   │   │   └── xtp197-kc705-pcie-c-2014-3.pdf
+│   │   │   │   ├── PCIE_ISE
+│   │   │   │   │   ├── kc705-pcie-pdf-xtp106-14.4.pdf
+│   │   │   │   │   └── kc705-pcie-rdf0106-14.4.zip
+│   │   │   │   ├── SI5324
+│   │   │   │   │   ├── rdf0192-kc705-si5324-c-2014-3.zip
+│   │   │   │   │   └── xtp202-kc705-si5324-c-2014-3.pdf
+│   │   │   │   ├── SI570_freq
+│   │   │   │   │   ├── rdf0193-kc705-si570-freq-c-2014-3.zip
+│   │   │   │   │   └── xtp203-kc705-si570-freq-c-2014-3.pdf
+│   │   │   │   └── SI570_PROG
+│   │   │   │       ├── rdf0194-kc705-si570-prog-c-2014-3.zip
+│   │   │   │       └── xtp204-kc705-si570-prog-c-2014-3.pdf
+│   │   │   └── KC705_电路板
+│   │   │       ├── KC705_BOM.xlsx
+│   │   │       ├── KC705_PCB.rar
+│   │   │       └── kc705_Schematic_xtp132_rev1_1.pdf
+│   │   └── 封装库
+│   │       ├── AD09
+│   │       │   └── Xilinx_Kintex-7.zip
+│   │       ├── PCB
+│   │       │   ├── 325T16
+│   │       │   │   ├── fcbag900
+│   │       │   │   │   ├── fcbga900.dra
+│   │       │   │   │   ├── fcbga900.psm
+│   │       │   │   │   └── smd050.pad
+│   │       │   │   └── fccga900
+│   │       │   │       ├── fccga900.dra
+│   │       │   │       ├── fccga900.psm
+│   │       │   │       └── smd070.pad
+│   │       │   └── 325T8
+│   │       │       ├── fcbga676
+│   │       │       │   ├── FCBGA676.dra
+│   │       │       │   ├── fcbga676.psm
+│   │       │       │   └── smd050.pad
+│   │       │       └── fccga676
+│   │       │           ├── FCCGA676.dra
+│   │       │           ├── fccga676.psm
+│   │       │           └── smd070.pad
+│   │       └── SCH
+│   │           ├── JFM7K325T
+│   │           │   └── JFM7K325T_SYMBOL.OLB
+│   │           └── JFM7K325T8
+│   │               └── JFM7K325T8_SYMBOL.OLB
+│   ├── 7K325T_410T
+│   │   ├── 325T
+│   │   │   └── ibert_gtx_10p3125g_ex.zip
+│   │   ├── 410T
+│   │   │   ├── DDRFor410T.rar
+│   │   │   ├── HDMI_INOUT_410T.zip
+│   │   │   ├── net.rar
+│   │   │   └── pcie_7x_x8_ex.rar
+│   │   ├── JFM7K410T-DEMO_V200_YDB_20230814（焊接BOM单）-改.xls
+│   │   ├── JFM7K410T-DEMO_V200_YDB_20240905-note.pdf
+│   │   ├── JFM7K410T_DEMO硬件使用说明_V1.1.pdf
+│   │   ├── 国产器件联系方式.png
+│   │   └── 开发板是BGA900封装，可兼容焊接325T或410T.txt
+│   ├── 7K410T
+│   │   └── Pin_delay
+│   │       └── JFM7K410T_FCBGA900_1021_JFM7K410T_FCBGA900_1021_PinModel.xlsx
+│   ├── 7V690T
+│   │   ├── BSDL
+│   │   │   ├── xc7vx690t_ffg1761.bsd
+│   │   │   └── xc7vx690t_ffg1927.bsd
+│   │   ├── GTH_AMI
+│   │   │   ├── JFM_7Series_GTH_IBIS_AMI_MODEL_V02.rar
+│   │   │   ├── JFM_7Serise_GTH_IBIS_AMI模型说明.docx
+│   │   │   └── JFM7VX690T_GTH的s参数.zip
+│   │   ├── Pin_delay
+│   │   │   ├── JFM_690T_FFG1157_Pindelay.xlsx
+│   │   │   ├── JFM_690T_FFG1761_Pindelay.xlsx
+│   │   │   └── JFM_690T_FFG1927_Pindelay.xlsx
+│   │   ├── Xilinx_DEMO
+│   │   │   ├── VC709_DEMO程序
+│   │   │   │   ├── rdf0230-vc709-bist-c-2015-1.zip
+│   │   │   │   ├── rdf0232-vc709-ibert-c-2015-1.zip
+│   │   │   │   ├── rdf0233-vc709-mig-c-2015-1.zip
+│   │   │   │   ├── rdf0234-vc709-multiboot-c-2015-1.zip
+│   │   │   │   ├── rdf0236-vc709-restoring-flash-c-2015-1.zip
+│   │   │   │   ├── rdf0237-vc709-si570-freq-c-2015-1.zip
+│   │   │   │   ├── rdf0238-vc709-si570-prog-c-2015-1（1）.zip
+│   │   │   │   ├── rdf0238-vc709-si570-prog-c-2015-1.zip
+│   │   │   │   ├── rdf0239-vc709-si5324-c-2015-1.zip
+│   │   │   │   └── rdf0285-vc709-connectivity-trd-2014-3.zip
+│   │   │   └── VC709_电路板
+│   │   │       ├── VC709_BOM.xlsx
+│   │   │       ├── VC709_PCB.rar
+│   │   │       └── vc709_Schematic_xtp213_rev1_0.pdf
+│   │   └── 封装库
+│   │       ├── PCB
+│   │       │   ├── 690T20
+│   │       │   │   ├── fcbga1157
+│   │       │   │   │   ├── fcbga1157.dra
+│   │       │   │   │   ├── fcbga1157.psm
+│   │       │   │   │   └── smd050.pad
+│   │       │   │   └── fccga1157
+│   │       │   │       ├── fccga1157.dra
+│   │       │   │       ├── fccga1157.psm
+│   │       │   │       └── smd070.pad
+│   │       │   ├── 690T36
+│   │       │   │   ├── fcbga1761
+│   │       │   │   │   ├── fcbga1761.dra
+│   │       │   │   │   ├── fcbga1761.psm
+│   │       │   │   │   └── smd050.pad
+│   │       │   │   └── fccga1761
+│   │       │   │       ├── fccga1761.dra
+│   │       │   │       ├── fccga1761.psm
+│   │       │   │       └── smd070.pad
+│   │       │   └── 690T80
+│   │       │       ├── fcbga1927
+│   │       │       │   ├── fcbga1927.dra
+│   │       │       │   ├── fcbga1927.psm
+│   │       │       │   └── smd050.pad
+│   │       │       └── fccga1927
+│   │       │           ├── fccga1927.dra
+│   │       │           ├── fccga1927.psm
+│   │       │           └── smd070.pad
+│   │       └── SCH
+│   │           ├── 690T20
+│   │           │   └── 690T20_SYMBOL.OLB
+│   │           ├── 690T36
+│   │           │   └── 690T36_SCH_SYMBOL.OLB
+│   │           └── 690T80
+│   │               └── 690T80_SCH_SYMBOL.OLB
+│   ├── FMSH之FPGA加密操作指南V01.pdf
+│   ├── JFMK230T8
+│   │   ├── 5.3.1.7_dev
+│   │   │   └── JFM_Kits.zip
+│   │   ├── FMSH_Procise_Team_202501010121_30802.exe
+│   │   ├── hw_server_2022_1_251201.exe
+│   │   ├── JFM7K230T软件开发流程V1.2.pdf
+│   │   ├── project
+│   │   │   └── AXICan_DEMO.zip
+│   │   └── 管芯坐标
+│   │       └── jfm7k230tffg676.xlsx
+│   ├── k7_v7的IBIS模型
+│   │   ├── jfm7k230t8_FFG676.pkg
+│   │   ├── jfm7k325t8_FFG676.pkg
+│   │   ├── jfm7k325t_FFG900.pkg
+│   │   ├── jfm7k410t_FFG900.pkg
+│   │   ├── jfm7v690t20_FFG1157.pkg
+│   │   ├── jfm7v690t36_FFG1761.pkg
+│   │   ├── jfm7v690t80_FFG1927.pkg
+│   │   ├── kintex7.ibs
+│   │   └── virtex7.ibs
+│   ├── K7-V7管脚定义
+│   │   ├── JFM7K325T管脚定义表.docx
+│   │   ├── JFM7VX690T-RT&JFM7VX690T80-RT管脚定义表.docx
+│   │   └── JFM7VX690T管脚定义表.docx
+│   ├── 复旦微JTAG无法扫链FAQ汇总V01.pdf
+│   ├── 推荐设计
+│   │   ├── FMSH-K7开发设计指导V1.5.pdf
+│   │   ├── FMSH-V7开发设计指导V1.8.pdf
+│   │   └── LVPECL时钟buffer驱动FPGA_LVDS_IO转换电路推荐.docx
+│   └── 板级芯片测试以及刷新验证工具
+│       └── 加密_帧读写工具及使用说明v4.3.zip
+├── 02_A7_K7_Z7_V7补丁（PL必须打补丁）
+│   ├── FMSH补丁全流程操作指南_V2.0.pdf
+│   └── 补丁包
+│       ├── IP补丁
+│       │   └── 5.3.1.6
+│       │       ├── IP_PATCH工具使用说明_V5.3.1.6.pdf
+│       │       ├── JFM_Kits.zip
+│       │       └── 复旦微FPGA补丁包发布通知_V5.3.1.6.pdf
+│       ├── Vivado导出EDIF说明.pdf
+│       ├── 其它
+│       │   └── bram_eco_procise
+│       │       ├── bram_eco_procise.zip
+│       │       └── Procise中BRAM_ECO使用说明.pdf
+│       ├── 烧写补丁
+│       │   └── SPI_BPI烧写工具
+│       │       ├── history
+│       │       │   ├── 1.4.1
+│       │       │   │   ├── JFM_Kits.zip
+│       │       │   │   └── SPI_BPI编程工具使用说明_V1p4p1.pdf
+│       │       │   ├── 1.5
+│       │       │   │   ├── JFM_Kits
+│       │       │   │   │   └── programFlash
+│       │       │   │   │       └── bit.zip
+│       │       │   │   ├── JFM_Kits.zip
+│       │       │   │   └── SPI_BPI编程工具使用说明_V1p5.pdf
+│       │       │   ├── JFM_Kits.zip
+│       │       │   └── SPI_BPI编程工具使用说明_V1p4.pdf
+│       │       ├── JFM_Kits.zip
+│       │       └── SPI_BPI编程工具使用说明_V2p0.pdf
+│       └── 调试工具
+│           └── hw_server
+│               ├── hw_server_2018_3_0608.exe
+│               └── hw_server使用说明.doc
+├── 04_FPAI
+│   ├── 01_FPAI平台开发（硬件设计&PSoC开发）
+│   │   ├── 01_JFMQL30TAI
+│   │   │   └── readme.txt
+│   │   ├── 02_JFMQL70TAI
+│   │   ├── 03_JFMQL100TAI
+│   │   │   └── readme.txt
+│   │   ├── 04_JFMZQ200TAI
+│   │   └── 05_JFMZQ400TAI
+│   │       └── readme.txt
+│   ├── 02_Icraft
+│   │   ├── AI网络模型相关资料使用及下载方法_v2.0.pdf
+│   │   ├── FPGA硬算子CustomOP设计说明（具体请参见对用参考设计）
+│   │   │   ├── 24090904
+│   │   │   │   ├── CustomOP0
+│   │   │   │   │   ├── FPGA工程
+│   │   │   │   │   │   └── one_input_wk_display_custop0_24090904.zip
+│   │   │   │   │   └── 位流
+│   │   │   │   │       └── BOOT_24090904_cusop0.zip
+│   │   │   │   ├── CustomOP1
+│   │   │   │   │   ├── FPGA工程
+│   │   │   │   │   │   └── one_input_wk_display_custop1_24090904.zip
+│   │   │   │   │   └── 位流
+│   │   │   │   │       └── BOOT_24090904_cusop1.zip
+│   │   │   │   ├── readme.txt
+│   │   │   │   └── 硬算子技术手册
+│   │   │   │       ├── AI_Mate_Argmax2d硬算子技术手册_v1.0.pdf
+│   │   │   │       ├── AI_Mate_DetPost硬算子技术手册_v1.0.pdf
+│   │   │   │       ├── AI_Mate_dwdc模块技术手册_v1.0.pdf
+│   │   │   │       ├── AI_Mate_ImageMake硬算子技术手册_v1.0.pdf
+│   │   │   │       ├── AI_Mate_NearestUpsample硬算子技术手册_v1.0.pdf
+│   │   │   │       ├── AI_Mate_NMS硬算子技术手册_v1.0.pdf
+│   │   │   │       ├── AI_Mate_Norm_Softmax硬算子技术手册_v1.0.pdf
+│   │   │   │       ├── AI_Mate_remap&warpaffine硬算子技术手册_v1.0.pdf
+│   │   │   │       └── AI_Mate_Segpost硬算子技术手册_v1.0.pdf
+│   │   │   ├── 4_FPAI逻辑开发流程简介及参考设计.pptx
+│   │   │   ├── FPGA_Lab说明（4）.pdf
+│   │   │   └── JFMQL100TAI900芯片的开发流程V03.pdf
+│   │   ├── icraft版本升级使用及部署移植说明.pdf
+│   │   ├── v2.0.9
+│   │   │   ├── Icraft-Setup
+│   │   │   │   ├── 01_必须依次安装之_第一个安装包_第三方依赖包
+│   │   │   │   │   └── Rely_Setup_1.0.2.exe
+│   │   │   │   ├── 02_必须依次安装之_第二个安装包_Icraft-setup
+│   │   │   │   │   └── Icraft_Setup_2.0.9-alpha.exe
+│   │   │   │   ├── 03_必须依次安装之_第三个安装包_customop-setup
+│   │   │   │   │   ├── Customop_Setup_2.0.8-alpha-1.exe
+│   │   │   │   │   └── Customop_Setup_2.0.9-alpha-1.exe
+│   │   │   │   └── 安装说明.txt
+│   │   │   ├── Icraft-Tutorial.tar.bz2
+│   │   │   ├── Tutorial_MutipleModes
+│   │   │   │   ├── 1_models_pycode.tar.bz2
+│   │   │   │   ├── 2_complie_workspace.tar.bz2
+│   │   │   │   ├── 3_socket_demo.tar.bz2
+│   │   │   │   ├── 4_ubuntu_demo.tar.bz2
+│   │   │   │   ├── BYolo1.0.0_tutorial使用流程.pdf
+│   │   │   │   └── BYOLO-tutorial演示.mp4
+│   │   │   ├── Tutorial_YoloV5.tar.bz2
+│   │   │   ├── ubuntu文件系统
+│   │   │   │   ├── 悟空-wukong
+│   │   │   │   └── 研发-demo
+│   │   │   │       ├── Demo板_ubuntu_rootfs
+│   │   │   │       │   ├── 100TAI_Demo板设备树（含udmabuff）.rar
+│   │   │   │       │   ├── fmqlmp_ubuntu_image_icraft2.0.9.tar.gz
+│   │   │   │       │   ├── fmqlmp_ubuntu_rootfs_icraft2.0.9.tar.gz
+│   │   │   │       │   ├── u-boot环境变量.txt
+│   │   │   │       │   ├── 使用说明.txt
+│   │   │   │       │   └── 编译生成SD版本的image.ub的方法.png
+│   │   │   │       └── Demo板_ubuntu_SD卡镜像
+│   │   │   │           ├── BOOT.bin
+│   │   │   │           ├── readme-sd-card-for-100AI.txt
+│   │   │   │           └── sd_card_image_clone
+│   │   │   │               ├── 7100ai_icraft2.09_sd_image_16G.7z
+│   │   │   │               ├── imageUSB.zip
+│   │   │   │               ├── imageUSB使用说明.png
+│   │   │   │               └── 需要使用16GB的SD卡
+│   │   │   ├── 位流
+│   │   │   │   └── 操作系统版本
+│   │   │   │       └── BOOT
+│   │   │   │           ├── 7100ai_DemoBoard.bif
+│   │   │   │           ├── ai7100_top.bit
+│   │   │   │           ├── bl31.elf
+│   │   │   │           ├── fmqlmp-verify.dtb
+│   │   │   │           ├── FSBL.out
+│   │   │   │           ├── Image
+│   │   │   │           ├── u-boot
+│   │   │   │           ├── uEnv.txt
+│   │   │   │           └── 版本V2p1-操作系统位流
+│   │   │   │               └── BOOT.bin
+│   │   │   ├── 参考实现
+│   │   │   │   ├── 悟空-wukong
+│   │   │   │   └── 研发-demo
+│   │   │   │       ├── PS_AI_IP.zip
+│   │   │   │       └── PSIN.zip
+│   │   │   ├── 文档
+│   │   │   │   ├── APPN6001_Icraft_v2_简要介绍_v1.0.pdf
+│   │   │   │   ├── APPN6002_Icraft_v2_用户手册_v1.0.pdf
+│   │   │   │   ├── APPN6002_Icraft_v2_用户手册_v1.0_网络预检.pdf
+│   │   │   │   ├── APPN6002_Icraft_v2_用户手册_v1.1.pdf
+│   │   │   │   ├── APPN6003_Icraft_v2_裸机开发指南_v1.0.pdf
+│   │   │   │   ├── APPN6003_Icraft_v2_裸机开发指南_v1.1.pdf
+│   │   │   │   └── APPN6003_Icraft_v2_裸机开发指南_v1.3.pdf
+│   │   │   └── 裸机SDK
+│   │   │       ├── 悟空-wukong
+│   │   │       └── 研发-demo
+│   │   │           ├── 100TAIBareMetal221213.zip
+│   │   │           ├── 100TAIBareMetal221221.zip
+│   │   │           ├── 100TAIBareMetal230208.zip
+│   │   │           ├── BareMetal_2.0.0.zip
+│   │   │           └── 裸机版本更新说明.txt
+│   │   ├── v2.1
+│   │   │   ├── Icraft-Setup
+│   │   │   │   └── Icraft-v2.1.1
+│   │   │   │       ├── 01_必须依次安装之_第一个安装包_Rely_Setup_1.0.2.exe
+│   │   │   │       ├── 02_必须依次安装之_第二个安装包_Icraft_Setup_2.1.1.exe
+│   │   │   │       ├── 03_必须依次安装之_第三个安装包_Customop_Setup_2.1.1-1.exe
+│   │   │   │       └── 安装说明.txt
+│   │   │   ├── Icraft-Tutorial
+│   │   │   │   ├── Icraft_2.1_tutorial.pdf
+│   │   │   │   └── 硬算子FAQ.pdf
+│   │   │   ├── Icraft文档
+│   │   │   │   └── APPN6002_Icraft_v2_用户手册_v2.1.1.pdf
+│   │   │   ├── Icraft源代码
+│   │   │   │   └── icraft-runtime-raw_code.cpp
+│   │   │   ├── ModelZoo
+│   │   │   │   ├── AI网络模型相关资料使用及下载方法_v2.0.pdf
+│   │   │   │   ├── icraft_v2.1_modelzoo.7z
+│   │   │   │   └── model_list.xlsx
+│   │   │   ├── ubuntu文件系统
+│   │   │   │   ├── 悟空-wukong
+│   │   │   │   │   ├── imageUSB.zip
+│   │   │   │   │   ├── imageUSB使用说明.png
+│   │   │   │   │   └── wukong_icraft_v2.1_4in1_sd_image.rar
+│   │   │   │   └── 研发-demo
+│   │   │   │       ├── Demo板_ubuntu_rootfs
+│   │   │   │       │   ├── fmqlmp_ubuntu_image_icraft2.1.rar
+│   │   │   │       │   ├── fmqlmp_ubuntu_rootfs_icraft2.1.tar.gz
+│   │   │   │       │   ├── 使用说明.txt
+│   │   │   │       │   └── 登录账户级密码.txt
+│   │   │   │       └── Demo板_ubuntu_SD镜像
+│   │   │   │           ├── 7100ai_icraft2.1_sd_image_16G.rar
+│   │   │   │           ├── imageUSB.exe
+│   │   │   │           ├── imageUSB使用说明.png
+│   │   │   │           └── 登录账户级密码.txt
+│   │   │   ├── 参考实现
+│   │   │   │   ├── 悟空-wukong
+│   │   │   │   │   ├── 4in1+HDMI显示_DEMO
+│   │   │   │   │   │   ├── 4in1_PLin_runtimeapp_20230518.zip
+│   │   │   │   │   │   ├── wukong_icraft_v2.1_hdmi_4in1_demo_vivado_prj.rar
+│   │   │   │   │   │   └── 使用说明.txt
+│   │   │   │   │   └── 单路PLIN+VPU编码参考实现
+│   │   │   │   │       ├── runtimeapp_by-plin-vpu-demo_20230418.zip
+│   │   │   │   │       ├── wukong_trd_v1_01.7z
+│   │   │   │   │       └── 使用说明.txt
+│   │   │   │   └── 研发-demo
+│   │   │   │       ├── 4in1+sHDMI显示参考实现
+│   │   │   │       │   └── runtimeapp
+│   │   │   │       │       └── 4in1_PLin_runtimeapp_20230518.zip
+│   │   │   │       ├── PLIN+sHDMI显示参考实现
+│   │   │   │       │   ├── FPGA工程
+│   │   │   │       │   │   ├── PLIN_sHDMI_20230324.rar
+│   │   │   │       │   │   └── readme.txt
+│   │   │   │       │   ├── runtimeapp
+│   │   │   │       │   │   └── runtimeapp_by-plin-display-sHDMI-demo_20230411.zip
+│   │   │   │       │   ├── 位流
+│   │   │   │       │   │   └── BOOT20230324.zip
+│   │   │   │       │   └── 文档
+│   │   │   │       │       └── PLIN+sHDMI显示的参考实现说明书_v1.0.pdf
+│   │   │   │       ├── 单路PLIN+VPU编码参考实现
+│   │   │   │       │   ├── FPGA工程
+│   │   │   │       │   │   ├── FPGA_Prj_by-plin-vpu-demo_20230106.rar
+│   │   │   │       │   │   ├── 更新记录.txt
+│   │   │   │       │   │   └── 版本23112901
+│   │   │   │       │   │       ├── one_input_23112901.zip
+│   │   │   │       │   │       └── readme.txt
+│   │   │   │       │   ├── runtimeapp
+│   │   │   │       │   │   ├── runtimeapp_by-plin-vpu-demo_20230411.zip
+│   │   │   │       │   │   ├── runtimeapp_by-plin-vpu-demo_20230418.zip
+│   │   │   │       │   │   └── 更新记录.txt
+│   │   │   │       │   ├── 位流
+│   │   │   │       │   │   ├── BOOT20230106.zip
+│   │   │   │       │   │   ├── BOOT20230414.zip
+│   │   │   │       │   │   └── BOOT23112901.zip
+│   │   │   │       │   └── 文档
+│   │   │   │       │       ├── PLIN+VPU编码参考实现说明书_v1.1.pdf
+│   │   │   │       │       └── PLIN+VPU编码参考实现说明书_v1.2.pdf
+│   │   │   │       └── 多路PLIN+VPU编码参考实现
+│   │   │   │           ├── FPGA工程
+│   │   │   │           │   ├── 更新记录.txt
+│   │   │   │           │   └── 版本23112904
+│   │   │   │           │       ├── mult_input_23112904.zip
+│   │   │   │           │       └── readme.txt
+│   │   │   │           ├── runtimeapp
+│   │   │   │           │   ├── runtimeapp_by-multisrc-plin-vpu-demo_20230411.zip
+│   │   │   │           │   ├── runtimeapp_by-multisrc-plin-vpu-demo_20230417.zip
+│   │   │   │           │   └── 更新记录.txt
+│   │   │   │           ├── 位流
+│   │   │   │           │   ├── BOOT20230412.zip
+│   │   │   │           │   ├── BOOT20230414.zip
+│   │   │   │           │   └── BOOT23112904.zip
+│   │   │   │           └── 文档
+│   │   │   │               ├── VPU说明书_v1.0.pdf
+│   │   │   │               ├── 多路PLIN+VPU编码参考实现说明书_v1.0.pdf
+│   │   │   │               └── 多路PLIN+VPU编码参考实现说明书_v1.1.pdf
+│   │   │   ├── 对外发布清单.docx
+│   │   │   ├── 小工具包
+│   │   │   │   ├── IcraftModelAnalyzer.zip
+│   │   │   │   ├── IcraftUI.zip
+│   │   │   │   └── JsonVisualizer.zip
+│   │   │   ├── 更新日志.txt
+│   │   │   └── 裸机
+│   │   │       ├── 悟空-wukong
+│   │   │       │   └── 100TAIBareMetal2.1_1011.zip
+│   │   │       ├── 研发-demo
+│   │   │       │   └── 100TAIBareMetal2.1_0411.zip
+│   │   │       ├── 裸机BM工程推理结果同仿真结果对比分析方法.pdf
+│   │   │       └── 裸机工程寄存器列表.pdf
+│   │   ├── v2.2
+│   │   │   ├── 2.2发布清单.docx
+│   │   │   ├── Icraft-Setup
+│   │   │   │   └── V2.2.0
+│   │   │   │       ├── 01_必须依次安装之_第一个安装包_Rely_Setup_1.0.3【Icraft2.x双击安装该版本】.7z
+│   │   │   │       ├── 02_必须依次安装之_第二个安装包_Icraft_Setup_2.2.0.7z
+│   │   │   │       ├── 03_必须依次安装之_第三个安装包_Customop_Setup_2.2.0-0.7z
+│   │   │   │       └── 安装说明.txt
+│   │   │   ├── Icraft-Tutorial
+│   │   │   │   └── Icraft_2.2_tutorial.pdf
+│   │   │   ├── Icraft_文档
+│   │   │   │   └── APPN6002_Icraft_v2_用户手册_v2.2.pdf
+│   │   │   ├── Icraft源代码
+│   │   │   │   └── icraft-runtime-raw_code.cpp
+│   │   │   ├── linux适配
+│   │   │   │   ├── NPU的Linux适配说明.docx
+│   │   │   │   └── udmabuf-master.zip
+│   │   │   ├── ModelZoo
+│   │   │   │   ├── AI网络模型相关资料使用及下载方法_v2.0.pdf
+│   │   │   │   ├── icraft_2.2.0_modelzoo.7z
+│   │   │   │   └── modelzoo_Docker.7z
+│   │   │   ├── 参考实现
+│   │   │   │   ├── 悟空开发板-单芯片
+│   │   │   │   │   ├── 单路PLIN+pHDMI显示参考实现
+│   │   │   │   │   │   ├── FPGA工程
+│   │   │   │   │   │   │   ├── 更新记录.txt
+│   │   │   │   │   │   │   └── 版本23112901_one_input_wk_display
+│   │   │   │   │   │   │       ├── one_input_wk_display_23112901.zip
+│   │   │   │   │   │   │       └── readme.txt
+│   │   │   │   │   │   ├── runtimeapp
+│   │   │   │   │   │   │   └── runtimeapp_by-plin-phdmi-demo_20230816-Icraft-2_2_0.zip
+│   │   │   │   │   │   ├── 位流
+│   │   │   │   │   │   │   └── BOOT23112901.zip
+│   │   │   │   │   │   └── 文档
+│   │   │   │   │   │       └── PLIN+HDMI显示参考实现说明书_v1.0.pdf
+│   │   │   │   │   ├── 单路PLIN+VPU编码参考实现
+│   │   │   │   │   │   ├── FPGA工程
+│   │   │   │   │   │   │   ├── 更新记录.txt
+│   │   │   │   │   │   │   └── 版本23112901_one_input_wk_yuv
+│   │   │   │   │   │   │       ├── one_input_wk_yuv_23112901.zip
+│   │   │   │   │   │   │       └── readme.txt
+│   │   │   │   │   │   ├── runtimeapp
+│   │   │   │   │   │   │   └── runtimeapp_by-plin-vpu-demo_20230816-Icraft-2_2_0.zip
+│   │   │   │   │   │   ├── 位流
+│   │   │   │   │   │   │   └── BOOT23112901.zip
+│   │   │   │   │   │   └── 文档
+│   │   │   │   │   │       └── PLIN+VPU编码参考实现说明书_v1.3.pdf
+│   │   │   │   │   ├── 单路PLIN四分屏显示参考实现
+│   │   │   │   │   │   ├── FPGA工程
+│   │   │   │   │   │   │   ├── 更新记录.txt
+│   │   │   │   │   │   │   └── 版本23112901_one_input_wk_display
+│   │   │   │   │   │   │       ├── one_input_wk_display_23112901.zip
+│   │   │   │   │   │   │       └── readme.txt
+│   │   │   │   │   │   ├── runtimeapp
+│   │   │   │   │   │   │   └── 4in1_PLin_runtimeapp_20231208_Icraft-2_2_0.zip
+│   │   │   │   │   │   ├── 位流
+│   │   │   │   │   │   │   └── BOOT23112901.zip
+│   │   │   │   │   │   └── 文档
+│   │   │   │   │   └── 多路PLIN+VPU编码参考实现
+│   │   │   │   │       ├── FPGA工程
+│   │   │   │   │       │   ├── 更新记录.txt
+│   │   │   │   │       │   └── 版本23112904_mult_input_wk
+│   │   │   │   │       │       ├── mult_input_wk_23112904.zip
+│   │   │   │   │       │       └── readme.txt
+│   │   │   │   │       ├── runtimeapp
+│   │   │   │   │       │   └── runtimeapp_by-multisrc-plin-vpu-demo_20230816-Icraft-2_2_0.zip
+│   │   │   │   │       ├── 位流
+│   │   │   │   │       │   └── BOOT23112904.zip
+│   │   │   │   │       └── 文档
+│   │   │   │   │           └── 多路PLIN+VPU编码参考实现说明书_v1.2.pdf
+│   │   │   │   └── 悟空开发板-多芯片
+│   │   │   │       └── Host_IN的多PCIe加速卡的参考实现
+│   │   │   │           ├── FPGA工程
+│   │   │   │           │   └── 版本23120801_oneinput
+│   │   │   │           │       └── oneinput.rar
+│   │   │   │           ├── runtimeapp
+│   │   │   │           │   └── PCIE_Hostin_runtimeapp_20231208_Icraft-2_2_0.zip
+│   │   │   │           ├── 位流
+│   │   │   │           │   └── BOOT23120801.zip
+│   │   │   │           └── 文档
+│   │   │   │               └── Host_IN的多PCIe加速卡参考设计说明书_v1.0.pdf
+│   │   │   ├── 各版本使用变更说明.txt
+│   │   │   ├── 小工具包
+│   │   │   │   ├── IcraftModelAnalyzer.zip
+│   │   │   │   ├── IcraftUI.zip
+│   │   │   │   └── JsonVisualizer.zip
+│   │   │   ├── 更新日志.txt
+│   │   │   └── 系统生态
+│   │   │       ├── linux_ubuntu
+│   │   │       │   ├── imageUSB.exe
+│   │   │       │   ├── imageUSB使用说明.png
+│   │   │       │   └── wukong_icraft_v2.2_1in1_sd_image.rar
+│   │   │       ├── 天脉3
+│   │   │       │   ├── host_diff.zip
+│   │   │       │   ├── target_diff.zip
+│   │   │       │   ├── workspace_multisrc_plin_vpu.zip
+│   │   │       │   └── 说明文档.docx
+│   │   │       ├── 系统生态情况说明.pdf
+│   │   │       ├── 翼辉SylixOS
+│   │   │       │   ├── boot
+│   │   │       │   │   ├── BOOT.bin
+│   │   │       │   │   ├── bspfmql100.bin
+│   │   │       │   │   ├── bspfmql100.dtb
+│   │   │       │   │   ├── imageUSB.exe
+│   │   │       │   │   ├── imageUSB使用说明.png
+│   │   │       │   │   └── yihui_disk_image.7z
+│   │   │       │   ├── deps.7z
+│   │   │       │   ├── test.7z
+│   │   │       │   └── 使用说明README.rar
+│   │   │       ├── 裸机
+│   │   │       │   └── 裸机BM工程推理结果同仿真结果对比分析方法.pdf
+│   │   │       └── 锐华Reworks
+│   │   │           ├── boot.7z
+│   │   │           ├── deps.zip
+│   │   │           ├── img.7z
+│   │   │           ├── test.7z
+│   │   │           └── 使用说明README.md
+│   │   ├── v3.0.2
+│   │   │   ├── AI网络模型相关资料使用及下载方法_v2.0.pdf
+│   │   │   ├── Icraft安装包
+│   │   │   │   └── Icraft_v3.0.2
+│   │   │   │       ├── CustomOp_3.0.2_arm64.deb
+│   │   │   │       ├── CustomOp_Setup_v3.0.2.exe
+│   │   │   │       ├── Icraft_3.0.2_arm64.deb
+│   │   │   │       ├── icraft-3.0.2-cp38-none-any.whl
+│   │   │   │       ├── icraft-3.0.2-cp38-none-win_amd64.whl
+│   │   │   │       ├── Icraft_Setup_v3.0.2.exe
+│   │   │   │       └── 使用说明README.md
+│   │   │   ├── 参考实现
+│   │   │   │   └── 悟空开发板
+│   │   │   │       ├── 单芯片参考设计
+│   │   │   │       │   ├── 单路PLIN+pHDMI显示参考实现.7z
+│   │   │   │       │   ├── 单路PLIN+VPU编码参考实现.7z
+│   │   │   │       │   ├── 单路PLIN四分屏多网络参考实现.7z
+│   │   │   │       │   ├── 多路PLIN+VPU编码参考实现.7z
+│   │   │   │       │   ├── 更新日志.txt
+│   │   │   │       │   └── 附：CustomOP集合位流（仅供常温下软件Demo测试用）.7z
+│   │   │   │       └── 多芯片参考设计
+│   │   │   │           └── Host_IN的多PCIe加速卡的参考实现
+│   │   │   ├── 发布通知
+│   │   │   │   └── 复旦微AI_Icraft工具更新（v3.0.2）发布通知.pdf
+│   │   │   ├── 更新说明
+│   │   │   │   └── 更新日志.txt
+│   │   │   └── 系统生态
+│   │   │       └── linux_ubuntu
+│   │   ├── v3.1.2
+│   │   │   ├── AI网络模型相关资料使用及下载方法_v2.0.pdf
+│   │   │   ├── Icraft安装包
+│   │   │   │   └── Icraft_v3.1.2
+│   │   │   │       ├── CustomOp_3.1.2_arm64.deb
+│   │   │   │       ├── CustomOp_Setup_v3.1.2.exe
+│   │   │   │       ├── Icraft_3.1.2_arm64.deb
+│   │   │   │       ├── icraft-3.1.2-cp38-none-any.whl
+│   │   │   │       ├── icraft-3.1.2-cp38-none-win_amd64.whl
+│   │   │   │       ├── Icraft_Setup_v3.1.2.exe
+│   │   │   │       └── 使用说明README.md
+│   │   │   ├── modelZoo
+│   │   │   │   └── wukong_icraft3.1.1_sd_image.rar
+│   │   │   ├── 参考实现
+│   │   │   │   └── 悟空开发板
+│   │   │   │       ├── 单芯片参考设计
+│   │   │   │       │   ├── 单路PLIN+pHDMI显示参考实现
+│   │   │   │       │   │   └── 24030104
+│   │   │   │       │   │       ├── FPGA工程
+│   │   │   │       │   │       │   └── one_input_wk_display_24030104.zip
+│   │   │   │       │   │       ├── runtimeapp
+│   │   │   │       │   │       │   └── runtimeapp_PLin_pHdmi_20240417_Icraft3_1_1.zip
+│   │   │   │       │   │       ├── 位流
+│   │   │   │       │   │       │   └── one_input_wk_display_24030104.zip
+│   │   │   │       │   │       └── 文档
+│   │   │   │       │   │           └── PLIN+pHDMI显示参考实现说明书_v3.1.0_u1.pdf
+│   │   │   │       │   ├── 单路PLIN+VPU编码参考实现
+│   │   │   │       │   │   └── 24030104
+│   │   │   │       │   │       ├── FPGA工程
+│   │   │   │       │   │       │   └── one_input_wk_yuv_24030104.zip
+│   │   │   │       │   │       ├── runtimeapp
+│   │   │   │       │   │       │   └── runtimeapp_PLin_Vpu_20240417_Icraft3_1_1.zip
+│   │   │   │       │   │       ├── 位流
+│   │   │   │       │   │       │   └── one_input_wk_yuv_24030104.zip
+│   │   │   │       │   │       └── 文档
+│   │   │   │       │   │           └── PLIN+VPU编码参考实现说明书_v3.1.0_u1.pdf
+│   │   │   │       │   ├── 单路PLIN四分屏多网络参考实现
+│   │   │   │       │   │   └── 24030104
+│   │   │   │       │   │       ├── FPGA工程
+│   │   │   │       │   │       │   └── one_input_wk_display_24030104.zip
+│   │   │   │       │   │       ├── runtimeapp
+│   │   │   │       │   │       │   └── runtimeapp_4in1_PLin__20240417_Icraft3_1_1.zip
+│   │   │   │       │   │       ├── 位流
+│   │   │   │       │   │       │   └── one_input_wk_display_24030104.zip
+│   │   │   │       │   │       └── 文档
+│   │   │   │       │   │           └── PLIN四分屏多网络参考实现说明书_v3.1.0_u1.pdf
+│   │   │   │       │   ├── 多路PLIN+VPU编码参考实现
+│   │   │   │       │   │   └── 24030104
+│   │   │   │       │   │       ├── FPGA工程
+│   │   │   │       │   │       │   └── mult_input_wk_24030104.zip
+│   │   │   │       │   │       ├── runtimeapp
+│   │   │   │       │   │       │   └── runtimeapp_Multisrc_PLin_Vpu__20240417_Icraft3_1_1.zip
+│   │   │   │       │   │       ├── 位流
+│   │   │   │       │   │       │   └── mult_input_wk_24030104.zip
+│   │   │   │       │   │       └── 文档
+│   │   │   │       │   │           └── 多路PLIN+VPU编码参考实现说明书_v3.1.0_u1.pdf
+│   │   │   │       │   ├── 更新日志.txt
+│   │   │   │       │   └── 附：CustomOP集合位流（仅供软件Demo测试用）
+│   │   │   │       │       └── 24030104
+│   │   │   │       │           ├── FPGA工程
+│   │   │   │       │           │   └── one_input_wk_display_custop_24030104.zip
+│   │   │   │       │           ├── 位流
+│   │   │   │       │           │   └── one_input_wk_display_custop_24030104.zip
+│   │   │   │       │           └── 文档
+│   │   │   │       │               └── 硬算子技术手册
+│   │   │   │       │                   ├── AI_Mate_DetPost硬算子技术手册_v1.0.pdf
+│   │   │   │       │                   ├── AI_Mate_dwdc模块技术手册_v1.0.pdf
+│   │   │   │       │                   ├── AI_Mate_ImageMake硬算子技术手册_v1.0.pdf
+│   │   │   │       │                   ├── AI_Mate_NearestUpsample硬算子技术手册_v1.0.pdf
+│   │   │   │       │                   ├── AI_Mate_NMS硬算子技术手册_v1.0.pdf
+│   │   │   │       │                   └── AI_Mate_Norm_Softmax硬算子技术手册_v1.0.pdf
+│   │   │   │       └── 多芯片参考设计
+│   │   │   │           └── Host_IN的多PCIe加速卡的参考实现
+│   │   │   ├── 发布通知
+│   │   │   │   └── 复旦微AI_Icraft工具更新（v3.1.2）发布通知.pdf
+│   │   │   └── 系统生态
+│   │   │       └── linux
+│   │   │           ├── buildroot
+│   │   │           │   ├── imageUSB.exe
+│   │   │           │   ├── imageUSB使用说明.png
+│   │   │           │   └── wk_icraft3.1.1_buildroot_sd_image.rar
+│   │   │           ├── icraft3.1.1_linux交叉编译环境
+│   │   │           │   └── Linux交叉编译环境下载和使用方法.png
+│   │   │           └── ubuntu20.4
+│   │   │               ├── ubuntu_rootfs
+│   │   │               │   ├── FAT_image_icraft3.1.1.tar.gz
+│   │   │               │   ├── ubuntu20.4_icraft3.1.1_rootfs.cpio.gz
+│   │   │               │   └── 使用说明.txt
+│   │   │               └── ubuntu镜像文件
+│   │   │                   ├── imageUSB.exe
+│   │   │                   ├── imageUSB烧写镜像说明.png
+│   │   │                   ├── wukong_icraft3.1.1_sd_image.rar
+│   │   │                   └── 系统登录.txt
+│   │   ├── v3.31
+│   │   │   ├── Icraft_v3.31（100TAI正式版）发布清单.txt
+│   │   │   ├── Icraft安装包
+│   │   │   │   ├── CustomOp_3.31.0_amd64.deb
+│   │   │   │   ├── CustomOp_3.31.0_arm64.deb
+│   │   │   │   ├── CustomOp_Setup_v3.31.0.exe
+│   │   │   │   ├── Icraft_3.31.0_amd64.deb
+│   │   │   │   ├── Icraft_3.31.0_arm64.deb
+│   │   │   │   ├── icraft-3.31.0-cp38-none-manylinux2014_aarch64.whl
+│   │   │   │   ├── icraft-3.31.0-cp38-none-manylinux2014_x86_64.whl
+│   │   │   │   ├── icraft-3.31.0-cp38-none-win_amd64.whl
+│   │   │   │   ├── IcraftMdzThirdParty.deb
+│   │   │   │   ├── IcraftMdz_ThirdParty_v0.1.exe
+│   │   │   │   ├── Icraft_Setup_v3.31.0.exe
+│   │   │   │   └── 使用说明.md
+│   │   │   ├── 参考实现
+│   │   │   │   ├── 100TAI参考设计寄存器列表说明_v3.31_u0.pdf
+│   │   │   │   ├── BOOT_readme.txt
+│   │   │   │   ├── 四芯板卡
+│   │   │   │   │   └── Host_IN参考设计_弱Host版本
+│   │   │   │   │       └── 25060601
+│   │   │   │   │           ├── FPGA工程
+│   │   │   │   │           │   └── by4chip_host_in_25060601.zip
+│   │   │   │   │           ├── runtimeapp
+│   │   │   │   │           │   └── runtimeapp_PCIE_HostIn_20250722_icraft_3_31_0.zip
+│   │   │   │   │           ├── 位流
+│   │   │   │   │           │   └── BOOT_4CHIP_Host_IN_25060601.zip
+│   │   │   │   │           └── 文档
+│   │   │   │   │               └── Host_IN参考实现说明书_v3.31.0_u0.pdf
+│   │   │   │   ├── 悟空开发板
+│   │   │   │   │   ├── PSIN_INT16参考实现
+│   │   │   │   │   │   └── 25060601
+│   │   │   │   │   │       ├── runtimeapp
+│   │   │   │   │   │       │   └── runtimeapp_PSIn_20250722_icraft_3_31_0.zip
+│   │   │   │   │   │       └── 文档
+│   │   │   │   │   │           └── PSIN_int16参考实现说明书_v3.31.0_u0.pdf
+│   │   │   │   │   ├── WK单板_Host_IN参考设计_弱Host版本
+│   │   │   │   │   │   └── 25060601
+│   │   │   │   │   │       ├── FPGA工程
+│   │   │   │   │   │       │   └── bywk_host_in_25060601.zip
+│   │   │   │   │   │       ├── runtimeapp
+│   │   │   │   │   │       │   └── runtimeapp_readme.txt
+│   │   │   │   │   │       └── 位流
+│   │   │   │   │   │           └── BOOT_WK_Host_IN_25060601.zip
+│   │   │   │   │   ├── 单路PLIN+pHDMI显示参考实现
+│   │   │   │   │   │   └── 25060601
+│   │   │   │   │   │       ├── FPGA工程
+│   │   │   │   │   │       │   └── bywk_one_display_25060601.zip
+│   │   │   │   │   │       ├── runtimeapp
+│   │   │   │   │   │       │   └── runtimeapp_PLin_pHdmi_20250722_icraft_3_31_0.zip
+│   │   │   │   │   │       ├── 位流
+│   │   │   │   │   │       │   └── BOOT_单路PLIN+pHDMI_25060601.zip
+│   │   │   │   │   │       └── 文档
+│   │   │   │   │   │           └── PLIN+pHDMI显示参考实现说明书_v3.31.0_u0.pdf
+│   │   │   │   │   ├── 单路PLIN+VPU编码_MIG_axi接口参考实现
+│   │   │   │   │   │   └── 25060601
+│   │   │   │   │   │       ├── FPGA工程
+│   │   │   │   │   │       │   └── bywk_one_input_axi_25060601.zip
+│   │   │   │   │   │       ├── 位流
+│   │   │   │   │   │       │   └── BOOT_单路PLIN+VPU编码_MIG_axi接口_25060601.zip
+│   │   │   │   │   │       └── 文档
+│   │   │   │   │   │           └── 单路PLIN+VPU编码_MIG_axi接口参考实现说明书_v3.31.0_u0.pdf
+│   │   │   │   │   ├── 单路PLIN+VPU编码参考实现
+│   │   │   │   │   │   └── 25060601
+│   │   │   │   │   │       ├── FPGA工程
+│   │   │   │   │   │       │   └── bywk_one_input_native_25060601.zip
+│   │   │   │   │   │       ├── runtimeapp
+│   │   │   │   │   │       │   └── runtimeapp_PLin_Vpu_20250722_icraft_3_31_0.zip
+│   │   │   │   │   │       ├── 位流
+│   │   │   │   │   │       │   └── BOOT_单路PLIN+VPU编码_25060601.zip
+│   │   │   │   │   │       └── 文档
+│   │   │   │   │   │           └── 单路PLIN+VPU编码参考实现说明书_v3.31.0_u0.pdf
+│   │   │   │   │   ├── 单路PLIN四分屏多网络参考实现
+│   │   │   │   │   │   └── 25060601
+│   │   │   │   │   │       ├── FPGA工程
+│   │   │   │   │   │       │   └── 参考单路PLIN+pHDMI显示参考实现.txt
+│   │   │   │   │   │       ├── runtimeapp
+│   │   │   │   │   │       │   └── runtimeapp_4in1_PLin_20250722_icraft_3_31_0.zip
+│   │   │   │   │   │       ├── 位流
+│   │   │   │   │   │       │   └── BOOT_单路PLIN+pHDMI_25060601.zip
+│   │   │   │   │   │       └── 文档
+│   │   │   │   │   │           └── PLIN四分屏多网络参考实现说明书_v3.31.0_u0.pdf
+│   │   │   │   │   ├── 多路PLIN+VPU编码参考实现
+│   │   │   │   │   │   └── 25060601
+│   │   │   │   │   │       ├── FPGA工程
+│   │   │   │   │   │       │   └── bywk_mult_input_25060601.zip
+│   │   │   │   │   │       ├── runtimeapp
+│   │   │   │   │   │       │   └── runtimeapp_Multisrc_PLin_Vpu_20250722_icraft_3_31_0.zip
+│   │   │   │   │   │       ├── 位流
+│   │   │   │   │   │       │   └── BOOT_多路PLIN+VPU编码_25060601.zip
+│   │   │   │   │   │       └── 文档
+│   │   │   │   │   │           └── 多路PLIN+VPU编码参考实现说明书_v3.31.0_u0.pdf
+│   │   │   │   │   ├── 多路PLIN+两路网络摄像头参考设计
+│   │   │   │   │   │   └── 25060601
+│   │   │   │   │   │       ├── FPGA工程
+│   │   │   │   │   │       │   └── bywk_mult_yuv420_25060601.zip
+│   │   │   │   │   │       ├── runtimeapp
+│   │   │   │   │   │       │   └── runtimeapp_WebCam_Vpu_20250722_icraft_3_31_0.zip
+│   │   │   │   │   │       ├── 位流
+│   │   │   │   │   │       │   └── BOOT_多路PLIN+两路网络摄像头_25060601.zip
+│   │   │   │   │   │       └── 文档
+│   │   │   │   │   │           └── 多路PLIN+两路网络摄像头编解码参考实现说明书_v3.31.0_u0.pdf
+│   │   │   │   │   └── 附：CustomOP集合位流（仅供软件Demo测试用）
+│   │   │   │   │       └── 25060601
+│   │   │   │   │           ├── FPGA工程
+│   │   │   │   │           │   ├── bywk_one_display_custop0_25060601.zip
+│   │   │   │   │           │   ├── bywk_one_display_custop1_25060601.zip
+│   │   │   │   │           │   └── bywk_one_display_custop2_25060601.zip
+│   │   │   │   │           └── 位流
+│   │   │   │   │               ├── BOOT_custop0_25060601.zip
+│   │   │   │   │               ├── BOOT_custop1_25060601.zip
+│   │   │   │   │               ├── BOOT_custop2_25060601.zip
+│   │   │   │   │               └── customop_readme.txt
+│   │   │   │   └── 更新日志_25060601.txt
+│   │   │   ├── 发布通知
+│   │   │   │   └── 复旦微AI_Icraft工具更新（v3.31.0_FMQL100TAI）发布通知.pdf
+│   │   │   └── 系统生态
+│   │   │       ├── Linux
+│   │   │       │   ├── buildroot
+│   │   │       │   │   ├── FAT_image_icraft3.31.zip
+│   │   │       │   │   ├── icraft3.31_rootfs.cpio.gz
+│   │   │       │   │   └── 使用说明.txt
+│   │   │       │   ├── Linux交叉编译环境
+│   │   │       │   │   └── Linux交叉编译环境下载和使用方法.png
+│   │   │       │   └── ubuntu20.4
+│   │   │       │       ├── ubuntu_rootfs
+│   │   │       │       │   ├── FAT_image_icraft3.31.zip
+│   │   │       │       │   ├── icraft3.31_ubuntuFs.cpio.gz
+│   │   │       │       │   └── 使用说明.txt
+│   │   │       │       └── ubuntu镜像文件
+│   │   │       │           ├── imageUSB.exe
+│   │   │       │           ├── imageUSB烧写镜像说明.png
+│   │   │       │           ├── wk_icraft3.31_unbuntu_sd_Image.rar
+│   │   │       │           └── 系统登录.txt
+│   │   │       └── 裸机
+│   │   │           ├── 100TAIBareMetal_IAR9.20.4_20250717.rar
+│   │   │           └── 100TAIBareMetal_IAR9.30.1_20250717.zip
+│   │   ├── v3.33.1
+│   │   │   ├── 30TAI
+│   │   │   │   ├── 参考实现
+│   │   │   │   │   └── 悟净开发板
+│   │   │   │   │       ├── 单路PLIN+pHDMI（外置detpost）参考实现
+│   │   │   │   │       │   └── 25122301
+│   │   │   │   │       │       ├── FPGA工程
+│   │   │   │   │       │       │   └── zg_one_display_25122301_detpost.rar
+│   │   │   │   │       │       ├── runtimeapp
+│   │   │   │   │       │       │   ├── fpai_demo_package_26010502.md5
+│   │   │   │   │       │       │   ├── fpai_demo_package_26010502.txt
+│   │   │   │   │       │       │   └── fpai_demo_package_26010502.zip
+│   │   │   │   │       │       ├── 位流
+│   │   │   │   │       │       │   └── BOOT_25122301_单路PLIN+pHDMI（外置detpost）.zip
+│   │   │   │   │       │       └── 文档
+│   │   │   │   │       │           └── 30TAI_单路PLIN+pHDMI显示（外置detpost）参考实现说明书_v3.33.1_u0.pdf
+│   │   │   │   │       └── 单路PLIN+VPU编码_MIG_axi接口（外置detpost）参考实现
+│   │   │   │   │           └── 25122301
+│   │   │   │   │               ├── FPGA工程
+│   │   │   │   │               │   └── zg_one_input_axi_25122301_detpost.rar
+│   │   │   │   │               ├── runtimeapp
+│   │   │   │   │               │   ├── fpai_demo_package_26010501.md5
+│   │   │   │   │               │   ├── fpai_demo_package_26010501.txt
+│   │   │   │   │               │   └── fpai_demo_package_26010501.zip
+│   │   │   │   │               ├── 位流
+│   │   │   │   │               │   └── BOOT_25122301_单路PLIN+VPU编码_MIG_axi接口（外置detpost）.zip
+│   │   │   │   │               └── 文档
+│   │   │   │   │                   └── 30TAI_单路PLIN+VPU编码（外置detpost）参考实现说明书_v3.33.1_u0.pdf
+│   │   │   │   └── 裸机
+│   │   │   │       └── BareMetal-v5_3.33.1.7z
+│   │   │   ├── 30TAI智能应用开发指导手册.pdf
+│   │   │   ├── Icraft安装包
+│   │   │   │   ├── CustomOp_3.33.1_amd64.deb
+│   │   │   │   ├── CustomOp_3.33.1_onchip.deb
+│   │   │   │   ├── CustomOp_Setup_v3.33.1.exe
+│   │   │   │   ├── Icraft_3.33.1_amd64.deb
+│   │   │   │   ├── icraft-3.33.1-cp38-none-manylinux2014_aarch64.whl
+│   │   │   │   ├── icraft-3.33.1-cp38-none-manylinux2014_x86_64.whl
+│   │   │   │   ├── icraft-3.33.1-cp38-none-win_amd64.whl
+│   │   │   │   ├── Icraft_3.33.1_onchip.deb
+│   │   │   │   ├── IcraftMdzThirdParty.deb
+│   │   │   │   ├── IcraftMdz_ThirdParty_v0.2.exe
+│   │   │   │   ├── Icraft_Setup_v3.33.1.exe
+│   │   │   │   ├── md5sum.txt
+│   │   │   │   └── readme.md
+│   │   │   ├── 发布通知
+│   │   │   │   ├── 复旦微AI_Icraft工具更新（v3.33.1）发布通知-FMQL100TAI.pdf
+│   │   │   │   └── 复旦微AI_Icraft工具更新（v3.33.1）发布通知-FMQL30TAI.pdf
+│   │   │   └── 系统生态
+│   │   │       └── linux
+│   │   │           ├── Linux交叉编译环境
+│   │   │           │   └── Linux交叉编译环境下载和使用方法.png
+│   │   │           └── ubuntu20.4
+│   │   │               └── ubuntu镜像文件
+│   │   │                   ├── imageUSB.exe
+│   │   │                   ├── imageUSB烧写镜像说明.png
+│   │   │                   ├── ubuntu20.4_icraft33.1_sd_image.rar
+│   │   │                   ├── 系统登录.txt
+│   │   │                   └── 镜像使用说明.txt
+│   │   ├── v3.6.2
+│   │   │   ├── AI网络模型相关资料使用及下载方法_v2.0.pdf
+│   │   │   ├── Icraft安装包
+│   │   │   │   └── Icraft_v3.6.2
+│   │   │   │       ├── CustomOp_3.6.2_arm64.deb
+│   │   │   │       ├── CustomOp_Setup_v3.6.2.exe
+│   │   │   │       ├── Icraft_3.6.2_arm64.deb
+│   │   │   │       ├── icraft-3.6.2-cp38-none-manylinux2014_aarch64.whl
+│   │   │   │       ├── icraft-3.6.2-cp38-none-win_amd64.whl
+│   │   │   │       ├── Icraft_Setup_v3.6.2.exe
+│   │   │   │       └── 使用说明.md
+│   │   │   ├── 参考实现
+│   │   │   │   ├── 四芯板卡
+│   │   │   │   │   └── 多芯片参考设计
+│   │   │   │   │       └── Host_IN参考设计
+│   │   │   │   │           └── 24090904
+│   │   │   │   │               ├── FPGA工程
+│   │   │   │   │               │   └── host_in_wk_24090904.zip
+│   │   │   │   │               ├── runtimeapp
+│   │   │   │   │               │   └── runtimeapp_PCIE_HostIn_20240920_Icraft3_6_2.zip
+│   │   │   │   │               ├── 位流
+│   │   │   │   │               │   └── BOOT_host_in.zip
+│   │   │   │   │               └── 文档
+│   │   │   │   │                   └── Host_IN参考实现说明书_v3.6.2_u1.pdf
+│   │   │   │   ├── 悟空开发板
+│   │   │   │   │   └── 单芯片参考设计
+│   │   │   │   │       ├── 单路PLIN+pHDMI显示参考实现
+│   │   │   │   │       │   └── 24090904
+│   │   │   │   │       │       ├── FPGA工程
+│   │   │   │   │       │       │   └── one_input_wk_display_24090904.zip
+│   │   │   │   │       │       ├── runtimeapp
+│   │   │   │   │       │       │   └── runtimeapp_PLin_pHdmi_20240920_Icraft3_6_2.zip
+│   │   │   │   │       │       ├── 位流
+│   │   │   │   │       │       │   └── BOOT_one_display.zip
+│   │   │   │   │       │       └── 文档
+│   │   │   │   │       │           └── PLIN+pHDMI显示参考实现说明书_v3.6.2_u1.pdf
+│   │   │   │   │       ├── 单路PLIN+VPU编码参考实现
+│   │   │   │   │       │   └── 24090904
+│   │   │   │   │       │       ├── FPGA工程
+│   │   │   │   │       │       │   └── one_input_wk_yuv_24090904.zip
+│   │   │   │   │       │       ├── runtimeapp
+│   │   │   │   │       │       │   └── runtimeapp_PLin_Vpu_20240920_Icraft3_6_2.zip
+│   │   │   │   │       │       ├── 位流
+│   │   │   │   │       │       │   └── BOOT_one_yuv.zip
+│   │   │   │   │       │       └── 文档
+│   │   │   │   │       │           └── PLIN+VPU编码参考实现说明书_v3.6.2_u1.pdf
+│   │   │   │   │       ├── 单路PLIN四分屏多网络参考实现
+│   │   │   │   │       │   └── 24090904
+│   │   │   │   │       │       ├── FPGA工程
+│   │   │   │   │       │       │   └── one_input_wk_display_24090904.zip
+│   │   │   │   │       │       ├── runtimeapp
+│   │   │   │   │       │       │   └── runtimeapp_4in1_PLin_20240920_Icraft3_6_2.zip
+│   │   │   │   │       │       ├── 位流
+│   │   │   │   │       │       │   └── BOOT_one_display.zip
+│   │   │   │   │       │       └── 文档
+│   │   │   │   │       │           └── PLIN四分屏多网络参考实现说明书_v3.6.2_u1.pdf
+│   │   │   │   │       └── 多路PLIN+VPU编码参考实现
+│   │   │   │   │           └── 24090904
+│   │   │   │   │               ├── FPGA工程
+│   │   │   │   │               │   └── mult_input_wk_24090904.zip
+│   │   │   │   │               ├── runtimeapp
+│   │   │   │   │               │   └── runtimeapp_Multisrc_PLin_Vpu_20240920_Icraft3_6_2.zip
+│   │   │   │   │               ├── 位流
+│   │   │   │   │               │   └── BOOT_mult_input.zip
+│   │   │   │   │               └── 文档
+│   │   │   │   │                   └── 多路PLIN+VPU编码参考实现说明书_v3.6.2_u1.pdf
+│   │   │   │   ├── 悟空开发板-裸机
+│   │   │   │   │   └── 100TAIBareMetal_icraft3.6.2_0914.zip
+│   │   │   │   └── 更新日志.txt
+│   │   │   ├── 发布通知
+│   │   │   │   └── 复旦微AI_Icraft工具更新（v3.6.2_）发布通知.pdf
+│   │   │   └── 系统生态
+│   │   │       ├── linux
+│   │   │       │   ├── buildroot
+│   │   │       │   │   ├── FAT_image_icraft3.6.2.tar.gz
+│   │   │       │   │   ├── icraft3.6.2_buildroot_rootfs.cpio.gz
+│   │   │       │   │   └── 使用说明.txt
+│   │   │       │   ├── icraft3.6.2_linux交叉编译环境
+│   │   │       │   │   └── Linux交叉编译环境下载和使用方法.png
+│   │   │       │   └── ubuntu20.4
+│   │   │       │       ├── ubuntu_rootfs
+│   │   │       │       └── ubuntu镜像文件
+│   │   │       │           ├── imageUSB.exe
+│   │   │       │           ├── imageUSB烧写镜像说明.png
+│   │   │       │           ├── md5.txt
+│   │   │       │           ├── wukong_icraft_v3.6.2_ubuntu_sd_image.rar
+│   │   │       │           └── 系统登录.txt
+│   │   │       └── 裸机
+│   │   │           ├── Icraft_v3_裸机开发说明书_v3_20250408.doc
+│   │   │           └── 建议使用3.7.1版本裸机
+│   │   ├── v3.7.1
+│   │   │   ├── AI网络模型相关资料使用及下载方法_v2.0.pdf
+│   │   │   ├── Icraft安装包
+│   │   │   │   └── Icraft_v3.7.1
+│   │   │   │       ├── CustomOp_3.7.1_arm64.deb
+│   │   │   │       ├── CustomOp_Setup_v3.7.1.exe
+│   │   │   │       ├── Icraft_3.7.1_arm64.deb
+│   │   │   │       ├── icraft-3.7.1-cp38-none-manylinux2014_aarch64.whl
+│   │   │   │       ├── icraft-3.7.1-cp38-none-win_amd64.whl
+│   │   │   │       ├── Icraft_Setup_v3.7.1.exe
+│   │   │   │       └── 使用说明_README.md
+│   │   │   ├── 参考实现
+│   │   │   │   ├── 100TAI参考设计寄存器列表_v3.7.1_u0.pdf
+│   │   │   │   ├── 四芯板卡
+│   │   │   │   │   └── Host_IN参考设计_弱Host版本
+│   │   │   │   │       └── 24102404
+│   │   │   │   │           ├── FPGA工程
+│   │   │   │   │           │   └── host_in_wk_24102404.zip
+│   │   │   │   │           ├── runtimeapp
+│   │   │   │   │           │   └── runtimeapp_PCIE_HostIn_20241226_icraft_3_7_1.zip
+│   │   │   │   │           ├── 位流
+│   │   │   │   │           │   └── BOOT_4chip_hostin_24102404.zip
+│   │   │   │   │           └── 文档
+│   │   │   │   │               └── Host_IN参考实现说明书_v3.7.0_u1.pdf
+│   │   │   │   ├── 悟空开发板
+│   │   │   │   │   └── 单芯片参考设计
+│   │   │   │   │       ├── 单路PLIN+pHDMI显示参考实现
+│   │   │   │   │       │   └── 24102404
+│   │   │   │   │       │       ├── FPGA工程
+│   │   │   │   │       │       │   └── one_input_wk_display_24102404.zip
+│   │   │   │   │       │       ├── runtimeapp
+│   │   │   │   │       │       │   └── runtimeapp_PLin_pHdmi_20241226_icraft_3_7_1.zip
+│   │   │   │   │       │       ├── 位流
+│   │   │   │   │       │       │   └── BOOT_单路_hdmi_24102404.zip
+│   │   │   │   │       │       └── 文档
+│   │   │   │   │       │           └── PLIN+pHDMI显示参考实现说明书_v3.7.0_u1.pdf
+│   │   │   │   │       ├── 单路PLIN+VPU编码参考实现
+│   │   │   │   │       │   └── 24102404
+│   │   │   │   │       │       ├── FPGA工程
+│   │   │   │   │       │       │   └── one_input_wk_yuv_24102404.zip
+│   │   │   │   │       │       ├── runtimeapp
+│   │   │   │   │       │       │   └── runtimeapp_PLin_Vpu_20250103_icraft_3_7_1.zip
+│   │   │   │   │       │       ├── 位流
+│   │   │   │   │       │       │   └── BOOT_单路_VPU_24102404.zip
+│   │   │   │   │       │       └── 文档
+│   │   │   │   │       │           └── PLIN+VPU编码参考实现说明书_v3.7.0_u1.pdf
+│   │   │   │   │       ├── 单路PLIN四分屏多网络参考实现
+│   │   │   │   │       │   └── 24102404
+│   │   │   │   │       │       ├── FPGA工程
+│   │   │   │   │       │       │   └── one_input_wk_display_24102404.zip
+│   │   │   │   │       │       ├── runtimeapp
+│   │   │   │   │       │       │   └── runtimeapp_4in1_PLin_20241226_icraft_3_7_1.zip
+│   │   │   │   │       │       ├── 位流
+│   │   │   │   │       │       │   └── BOOT_单路_hdmi_24102404.zip
+│   │   │   │   │       │       └── 文档
+│   │   │   │   │       │           └── PLIN四分屏多网络参考实现说明书_v3.7.0_u1.pdf
+│   │   │   │   │       ├── 多路PLIN+VPU编码参考实现
+│   │   │   │   │       │   └── 24102404
+│   │   │   │   │       │       ├── FPGA工程
+│   │   │   │   │       │       │   └── mult_input_wk_24102404.zip
+│   │   │   │   │       │       ├── runtimeapp
+│   │   │   │   │       │       │   └── runtimeapp_Multisrc_PLin_Vpu_20241226_icraft_3_7_1.zip
+│   │   │   │   │       │       ├── 位流
+│   │   │   │   │       │       │   └── BOOT_多路_24102404.zip
+│   │   │   │   │       │       └── 文档
+│   │   │   │   │       │           └── 多路PLIN+VPU编码参考实现说明书_v3.7.0_u1.pdf
+│   │   │   │   │       ├── 多路PLIN+两路网络摄像头参考设计
+│   │   │   │   │       │   └── 24102404
+│   │   │   │   │       │       ├── FPGA工程
+│   │   │   │   │       │       │   └── mult_yuv420_wk_24102404.zip
+│   │   │   │   │       │       ├── runtimeapp
+│   │   │   │   │       │       │   └── runtimeapp_WebCam_Vpu_20250603_icraft_3_7_1.zip
+│   │   │   │   │       │       ├── 位流
+│   │   │   │   │       │       │   └── BOOT_多路Webcam_24102404.zip
+│   │   │   │   │       │       └── 文档
+│   │   │   │   │       │           └── 多路PLIN+两路网络摄像头编解码参考实现说明书_v3.7.1_u1.pdf
+│   │   │   │   │       └── 附：CustomOP集合位流（仅供软件Demo测试用）
+│   │   │   │   │           └── 24102404
+│   │   │   │   │               ├── FPGA工程
+│   │   │   │   │               │   ├── one_input_wk_display_custop0_24102404.zip
+│   │   │   │   │               │   ├── one_input_wk_display_custop1_24102404.zip
+│   │   │   │   │               │   └── one_input_wk_display_custop2_24102404.zip
+│   │   │   │   │               └── 位流
+│   │   │   │   │                   ├── custop0.zip
+│   │   │   │   │                   ├── custop1.zip
+│   │   │   │   │                   ├── custop2.zip
+│   │   │   │   │                   └── readme.txt
+│   │   │   │   ├── 更新日志.txt
+│   │   │   │   └── 研发开发板
+│   │   │   │       └── 单芯片参考设计
+│   │   │   │           └── 附：CustomOP集合位流（仅供软件Demo测试用）
+│   │   │   │               └── 24102404
+│   │   │   │                   └── 位流
+│   │   │   │                       ├── custop0_YF.zip
+│   │   │   │                       ├── custop1_YF.zip
+│   │   │   │                       ├── custop2_YF.zip
+│   │   │   │                       └── readme.txt
+│   │   │   ├── 发布通知
+│   │   │   │   └── 复旦微AI_Icraft工具更新（v3.7.1_）发布通知.pdf
+│   │   │   └── 系统生态
+│   │   │       ├── Linux
+│   │   │       │   ├── buildroot
+│   │   │       │   │   ├── FAT_image_icraft3.7.1.tar.gz
+│   │   │       │   │   ├── icraft3.7.1_buildrootfs.zip
+│   │   │       │   │   └── 使用说明.txt
+│   │   │       │   ├── Linux交叉编译环境
+│   │   │       │   │   └── Linux交叉编译环境下载和使用方法.png
+│   │   │       │   └── ubuntu20.4
+│   │   │       │       ├── ubuntu_rootfs
+│   │   │       │       │   ├── FAT_image_icraft3.7.1.tar.gz
+│   │   │       │       │   ├── ubuntu20.04.4_icraft3.7.1_rootfs.cpio.gz
+│   │   │       │       │   └── 使用说明.txt
+│   │   │       │       └── ubuntu镜像文件
+│   │   │       │           ├── imageUSB.exe
+│   │   │       │           ├── imageUSB烧写镜像说明.png
+│   │   │       │           ├── wk_icraft3.7.1_unbuntu_sd_Image.rar
+│   │   │       │           └── 系统登录.txt
+│   │   │       └── 裸机
+│   │   │           ├── 100TAIBareMetal_IAR9.20.4_1225.zip
+│   │   │           ├── 100TAIBareMetal_IAR9.30.1_1225.zip
+│   │   │           └── Icraft_v3_裸机开发说明书_v3_20250408.doc
+│   │   ├── 复旦微AI_Icraft工具更新（v3.33.1）发布通知-FMQL100TAI.pdf
+│   │   ├── 复旦微AI_Icraft工具更新（v3.33.1）发布通知-FMQL30TAI.pdf
+│   │   └── 特别声明_v3.33.1之前的版本仅能在100TAI下使用.txt
+│   ├── 03_FPAI应用开发教程资料
+│   │   ├── 01_7100AI补丁
+│   │   │   └── JFMQL100TAI芯片位流打patch说明.docx
+│   │   ├── 100TAI_Test_Tops_Demo.zip
+│   │   ├── 100TAI开发FAQ文档_v1.1.pdf
+│   │   ├── 1_精度问题定位与分析.pptx
+│   │   ├── 2_复旦微PSOC开发介绍20230717.ppt
+│   │   ├── 4_FPAI逻辑开发流程简介及参考设计.pptx
+│   │   ├── 6_深入icraft编译器.pptx
+│   │   ├── FPGA_Lab说明.pdf
+│   │   ├── icraft_v2.x资料
+│   │   │   ├── 100AI小白上手.docx
+│   │   │   ├── 100ai平台YoloV5s模型训练编译部署初次体验记录.pdf
+│   │   │   ├── 100TAI的YoloV3使用方法.pdf
+│   │   │   ├── BY平台YOLO模型部署过程详解.pdf
+│   │   │   └── JFMQL100TAI_PL_in视频+VPU编码_demo移植总结（外发）.pdf
+│   │   ├── JFMQL100TAI900芯片的开发流程V03.pdf
+│   │   ├── 悟空开发板入门教程_20250412.pdf
+│   │   ├── 神经网络开发&部署入门教程_20250414.pdf
+│   │   └── 神经网络开发&部署入门教程_20250414.zip
+│   ├── 04_100AI资料-说明（逐步增加）-2024-04-10.pdf
+│   ├── 04_modelzoo
+│   ├── 05_Linux应用开发交叉编译环境VMware虚拟机
+│   │   ├── ubutun20.4_交叉编译虚拟机.zip
+│   │   ├── VMware.rar
+│   │   └── 交叉编译虚拟机使用方法.docx
+│   ├── 06_临时（谨慎下载）
+│   │   ├── 250218_plddr16.zip
+│   │   ├── 250423_hostin_wk单板.zip
+│   │   ├── AI_Mate_0425.zip
+│   │   ├── Icraft_Setup_3.31.4@@01-27^18-58
+│   │   │   ├── commit_id.ini
+│   │   │   ├── CustomOp
+│   │   │   │   ├── customop.DetPost.dll
+│   │   │   │   └── customop.DetPost.pdb
+│   │   │   ├── CustomOp_Setup_v3.31.4.exe
+│   │   │   ├── icraft-3.31.4-cp38-none-win_amd64.whl
+│   │   │   ├── Icraft_Setup_3.31.4@@01-27^18-58
+│   │   │   │   ├── DecoderDLL
+│   │   │   │   │   ├── customop.RGBADecoder.dll
+│   │   │   │   │   ├── customop.RGBADecoder.pdb
+│   │   │   │   │   ├── customop.RGBDDecoder.dll
+│   │   │   │   │   └── customop.RGBDDecoder.pdb
+│   │   │   │   └── Icraft_Setup_3.31.4@@01-27^18-58
+│   │   │   │       └── windows-x64-release
+│   │   │   │           └── bin
+│   │   │   │               ├── buyi_codegen.pdb
+│   │   │   │               ├── byzg-code.pdb
+│   │   │   │               ├── byzg-task.pdb
+│   │   │   │               ├── caffe2_nvrtc_ic.dll
+│   │   │   │               ├── cudadefault.dll
+│   │   │   │               └── cudnn_adv_train64_8.dll
+│   │   │   └── Icraft_Setup_v3.31.4.exe
+│   │   ├── Icraft_Setup_5.2.0@@01-27^09-10-llmgenai_30tai.zip
+│   │   ├── Icraft_Setup_5.2.0@@02-09^09-07-llmgenai_30tai.zip
+│   │   ├── Icraft_v3.31.4.rar
+│   │   ├── icraft_v3.31_demo_20250718.zip
+│   │   ├── mult_input_wk_custop2_24102404
+│   │   │   ├── mult_input_wk_custop2_24102404.zip
+│   │   │   └── 捕获.PNG
+│   │   ├── one_input_wk_display_24030104_32ddr.zip
+│   │   ├── one_in_wk_dis_24010404_tim.zip
+│   │   ├── RefDesign_Multi_PLIN_VPU_ACoreOS_0419.zip
+│   │   ├── Sylixos_icraft_3x_demo_workspace_20250307.zip
+│   │   ├── tm3_653_workspace_psin_plin_icraft_3x_20250117.zip
+│   │   ├── tm3_workspace_psin_demo_icraft_3x_20250108.zip
+│   │   ├── v3.6.3.zip
+│   │   └── 网络摄像头+pHDMI参考实现
+│   │       └── runtimeapp_WebCam_pHdmi_20240516_Icraft3_0_1.zip
+│   ├── 07_参考设计FPGA工程bug修复
+│   │   └── 20230928
+│   │       ├── bug_fix.rar
+│   │       └── FPGA工程中axi_to_mna模块bug修复说明.docx
+│   └── 08_悟空板_PL_demo
+│       └── sdi_v3.rar
+├── 05_A7
+│   ├── A7的IBIS模型
+│   │   ├── artix7.ibs
+│   │   ├── jfmk50.pkg
+│   │   ├── jfmk50t2.pkg
+│   │   ├── jfmk50t4.pkg
+│   │   ├── jfmp130.pkg
+│   │   ├── jfmp130t4.pkg
+│   │   └── jfmp130t8.pkg
+│   ├── JFMK50
+│   │   ├── BSDL文件
+│   │   │   └── jfm7a50t_csg324.bsd
+│   │   ├── DEMO_board
+│   │   │   ├── 50.pdf
+│   │   │   ├── base.pdf
+│   │   │   ├── FM50&130_base_DEMO.xlsx
+│   │   │   ├── FM50_DEMO.xlsx
+│   │   │   └── 国产器件联系方式.png
+│   │   ├── Pin_delay
+│   │   │   └── JFM_50T_FFG324_Pindelay.xlsx
+│   │   ├── 三维模型
+│   │   │   └── JFMK50.STEP
+│   │   ├── 原理图库和PCB库
+│   │   │   ├── 324PCBLIB.rar
+│   │   │   └── 324schlib.rar
+│   │   ├── 开发相关文档
+│   │   │   ├── JFMK50系列FPGA封装和管脚定义_V1.3.pdf
+│   │   │   ├── JFMK50系列软件开发流程V2.8.0.pdf
+│   │   │   ├── JFMK50系列软件开发流程V2.9.1.pdf
+│   │   │   └── JFMK50转ID操作.pdf
+│   │   └── 硬件设计检查
+│   │       └── 复旦微FMK50设计检查V1.8.pdf
+│   ├── JFMK50T2
+│   │   ├── 5.3.1.4
+│   │   │   ├── IP_PATCH工具使用说明_V5.3.1.4.pdf
+│   │   │   └── JFM_Kits.zip
+│   │   ├── pcb库
+│   │   │   ├── fbga256.dra
+│   │   │   ├── fbga256.psm
+│   │   │   └── JFMK50T2_pcb走线参考.zip
+│   │   ├── Pin_delay
+│   │   │   └── JFMK50T2_Pin_delay.xlsx
+│   │   ├── 三维模型
+│   │   │   └── JFMK50T2.STEP
+│   │   ├── 原理图
+│   │   │   ├── JFMK50T2_DEMO_V2.pdf
+│   │   │   ├── JFMK50T2EF64-BOM.xlsx
+│   │   │   ├── 国产器件联系方式.png
+│   │   │   └── 复旦微FMK50设计检查V1.8.pdf
+│   │   ├── 参考设计
+│   │   │   └── JFMK50T2EF64_GKK_20230505.zip
+│   │   ├── 开发相关文档
+│   │   │   └── JFMK50系列软件开发流程V2.9.1.pdf
+│   │   └── 符号库
+│   │       └── FMK50T2_FMK50T2EF64.zip
+│   ├── JFMK50T4
+│   │   ├── BSDL文件
+│   │   │   └── jfm7a50t_fgg484.bsd
+│   │   ├── DEMO_board
+│   │   │   ├── FMP50T4-BOM.xlsx
+│   │   │   ├── JFMK50T4_DEMO.pdf
+│   │   │   └── 国产器件联系方式.png
+│   │   ├── DEMO_project
+│   │   │   ├── HDMIForJ50T4.rar
+│   │   │   ├── ibert_7series_gtx_10g_ex.rar
+│   │   │   ├── mig_7series_0_ex.zip
+│   │   │   ├── net_test.rar
+│   │   │   ├── sdi_test.rar
+│   │   │   └── xdma_x1_ex.rar
+│   │   ├── Pin_delay
+│   │   │   └── JFM_50T_FFG484_Pindelay.xlsx
+│   │   ├── 三维模型
+│   │   │   └── JFMK50T4.STEP
+│   │   ├── 原理图库和PCB库
+│   │   │   ├── 484pcblib.rar
+│   │   │   └── fmk50_50t4.rar
+│   │   ├── 开发相关文档
+│   │   │   ├── FMK50系列FPGA封装和管脚定义_V1.3.pdf
+│   │   │   ├── JFMK50系列软件开发流程V2.8.0.pdf
+│   │   │   ├── JFMK50系列软件开发流程V2.9.1.pdf
+│   │   │   └── JFMK50转ID操作.pdf
+│   │   └── 硬件设计检查
+│   │       └── 复旦微FMK50设计检查V1.8.pdf
+│   ├── JFMP130
+│   │   ├── DEMO_board
+│   │   │   ├── 100_130.pdf
+│   │   │   ├── base.pdf
+│   │   │   ├── FM130_DEMO.xlsx
+│   │   │   ├── FM50&130_base_DEMO.xlsx
+│   │   │   └── 国产器件联系方式.png
+│   │   ├── DEMO_project
+│   │   │   └── mig_7series_0_ex_ila.rar
+│   │   └── 原理图库和PCB库
+│   │       ├── 324bga-08p-cc-1w126a.dra
+│   │       ├── 324bga-08p-cc-1w126a.psm
+│   │       ├── 324.OLB
+│   │       └── readme.txt
+│   ├── JFMP130T4
+│   │   ├── DEMO_board
+│   │   │   ├── JFMP130T4-BOM.xlsx
+│   │   │   ├── JFMP130T4_DEMO.pdf
+│   │   │   └── 国产器件联系方式.png
+│   │   ├── DEMO_project
+│   │   │   └── 示例工程
+│   │   │       └── 迁移示例
+│   │   │           ├── hdmi_in_out.rar
+│   │   │           ├── ibert_7series_gt_ex.rar
+│   │   │           ├── mig_7series_0_ex.rar
+│   │   │           ├── net_test.rar
+│   │   │           ├── sdi_hdmi.rar
+│   │   │           ├── uart_led.rar
+│   │   │           ├── xadc.rar
+│   │   │           └── xdma_ip_ex.rar
+│   │   └── 原理图库和PCB库
+│   │       ├── JFMP130T4_PCB_LIB.zip
+│   │       └── JFMP130T4_SCH_LIB.zip
+│   └── JFMP130T8
+│       ├── JFMP130T工程.rar
+│       ├── pin_map&pin_delay
+│       │   └── JFMP130引脚说明.xlsx
+│       └── 原理图库和PCB库
+│           ├── 676.OLB
+│           ├── fgg676.dra
+│           ├── fgg676.psm
+│           └── readme.txt
+├── 07_JFM9系列
+│   ├── Demo板资料
+│   │   ├── rf2p_demo板资料
+│   │   │   ├── RF2P_DEMO
+│   │   │   │   ├── Clock
+│   │   │   │   │   ├── FMSH_RFDC_CLOCK.exe
+│   │   │   │   │   ├── LMK04208_CLKin0_10M_out_all_122M88Hz.txt
+│   │   │   │   │   ├── LMX2594_clkin_122M88_clkout_245M76Hz.txt
+│   │   │   │   │   ├── LMX2594_clkin_122M88_clkout_5000MHz.txt
+│   │   │   │   │   └── LMX2594_clkin_122M88_clkout_6400MHz.txt
+│   │   │   │   ├── RF2P_Demo板时钟配置方式.docx
+│   │   │   │   ├── test_bit_5g
+│   │   │   │   │   ├── usp_rf_data_converter_0_example_design.bit
+│   │   │   │   │   └── usp_rf_data_converter_0_example_design.ltx
+│   │   │   │   ├── ticspro
+│   │   │   │   │   └── ticspro.zip
+│   │   │   │   ├── 原理图
+│   │   │   │   │   ├── RF2P_DEMO_20250826.pdf
+│   │   │   │   │   ├── RFVU2P_RF子板.pdf
+│   │   │   │   │   └── 丝印图
+│   │   │   │   │       ├── RF2P_DEMO_20250923_BOTTOM.pdf
+│   │   │   │   │       └── RF2P_DEMO_20250923_TOP.pdf
+│   │   │   │   └── 开发板使用流程简述.doc
+│   │   │   └── 开发
+│   │   │       ├── hw_server
+│   │   │       │   ├── hw_server_2022_1.exe
+│   │   │       │   └── hw_server使用说明.doc
+│   │   │       ├── RF1P2P开发资料索引20251211.docx
+│   │   │       └── 复微JFMRFVU1P&JFMRFVU2P器件VIVADO开发流程1.1.docx
+│   │   ├── rf3p_demo板资料
+│   │   │   ├── 1._RFU001软件安装和板级配置.pptx
+│   │   │   ├── 2._RF3P时钟配置说明_v1_1.pdf
+│   │   │   ├── 3._9系列开发环境介绍.pptx
+│   │   │   ├── 4._RFU001_RFDC设计测试.pptx
+│   │   │   ├── 5._DDR4使用说明.docx
+│   │   │   ├── 5._DDR4使用说明.pdf
+│   │   │   ├── 6._rfvu3p_demo_ibert_test.pdf
+│   │   │   ├── nb2231_rf3p_daughter_board_20230424.pdf
+│   │   │   ├── RFV110_RF3P_DEMO_BOARD.pdf
+│   │   │   ├── RFV110_RF3P_DEMO_TOP_BOTTOM.pdf
+│   │   │   ├── rfvu3p_demo_ibert_test_v1_2.pdf
+│   │   │   └── 参考设计
+│   │   │       ├── caui4_fec_x1y1.rar
+│   │   │       └── ddr4_0_ex.zip
+│   │   ├── RF4P开发
+│   │   │   ├── FMAP2901-FMZQ系列产品-开发平台基础教程（v1.10）.pdf
+│   │   │   ├── RF4P开发资料索引20251222.docx
+│   │   │   ├── RF4P过渡开发方案（随时更新）.txt
+│   │   │   └── 复微JFMZQ52DR器件VIVADO测试工程开发流程V1.0.pdf
+│   │   └── vu3p_demo_对外对外资料文件_20250515
+│   │       ├── JFM9VU3P_DEMO板_硬件说明书_20241024.pdf
+│   │       ├── vu3p_demo_board_v1_1_sch_20241014.pdf
+│   │       ├── 国产DDR_参数文件
+│   │       │   └── ddr4_list.csv
+│   │       ├── 对外bom
+│   │       │   ├── 2025军品手册-北京晶宇兴.pdf
+│   │       │   └── VU3P_DEMO_BOARD_V1_1_20240812_外发BOM.xlsx
+│   │       ├── 板卡装配丝印pdf
+│   │       │   ├── adb.pdf
+│   │       │   └── adt.pdf
+│   │       └── 板卡部分xdc
+│   │           └── ddr_rld.xdc
+│   ├── IBIS_AMI
+│   │   ├── IBIS_AMI_9.zip
+│   │   ├── kintexuplus9.ibs
+│   │   ├── pkg
+│   │   │   ├── jfm9ku11pe1517.pkg
+│   │   │   ├── jfm9ku6pd900.pkg
+│   │   │   ├── jfm9rfvu1p.pkg
+│   │   │   ├── jfm9rfvu2p.pkg
+│   │   │   ├── jfm9rfvu3p.pkg
+│   │   │   ├── jfm9rfvu4p.pkg
+│   │   │   ├── jfm9rfvu9p.pkg
+│   │   │   ├── jfm9vu13pa2577.pkg
+│   │   │   ├── jfm9vu13pb2104.pkg
+│   │   │   ├── jfm9vu3pc1517.pkg
+│   │   │   ├── jfm9vu9pa2104.pkg
+│   │   │   └── jfm9vu9pb2104.pkg
+│   │   └── virtexuplus9.ibs
+│   ├── JFM9KU11P
+│   │   ├── JFM11P1517_Pindelay.xlsx
+│   │   ├── JFM11P1517开发板用户手册_V1.0.pdf
+│   │   ├── JFM9KU11P1517_DEMO_20240814.pdf
+│   │   ├── vivado开发流程
+│   │   │   ├── hw_server_2022_1_251201.zip
+│   │   │   └── 复微JFMKU11P器件VIVADO开发流程V1.2.pdf
+│   │   ├── vulture2025_alpha
+│   │   │   ├── 111_虚拟机.zip
+│   │   │   ├── FMSH_Vulture_2025.1_beta_CentOS7_5013_2026-01-07_17-26-44.tar.gz
+│   │   │   ├── FMSH_Vulture_2025.1_beta_CentOS7_5147_2026-01-27_16-15-58.tar.gz
+│   │   │   ├── Vulture2025.1_release_5013版更新说明.docx
+│   │   │   └── Vulture2025.1_release_5147版更新说明.docx
+│   │   ├── vulture文档_release
+│   │   │   ├── FM9_FPGA原语手册.pdf
+│   │   │   ├── Vulture_HWDT_TCL_Commands.pdf
+│   │   │   ├── Vulture开发套件使用手册.pdf
+│   │   │   ├── Vulture开发套件指令介绍.pdf
+│   │   │   ├── Vulture开发套件设计分析使用手册.pdf
+│   │   │   └── Vulture软件安装指导手册.pdf
+│   │   └── 封装
+│   │       ├── JFM9KU11P.OLB
+│   │       └── PCB_LIB.rar
+│   ├── JFM9KU6P
+│   │   ├── vivado开发流程
+│   │   │   ├── hw_server_2022_1_251201.zip
+│   │   │   └── 复微JFMKU6P器件VIVADO开发流程V1.0.pdf
+│   │   └── 硬件
+│   │       ├── demo原理图
+│   │       │   └── JFM9KU6P_DEMO.pdf
+│   │       ├── pindelay
+│   │       │   └── JFM9KU6P_Pin delay.xlsx
+│   │       └── 封装
+│   │           ├── JFM6PD900lib.zip
+│   │           └── JFM9KU5P900.OLB
+│   ├── JFM9RFVU3P
+│   │   ├── pindelay
+│   │   │   └── JFM9RFVU3P_Pindelay.xlsx
+│   │   ├── pinmap
+│   │   │   ├── JFM9RFVU3P5G_FCBGAF1517_管脚分布图_V01_230814_.xlsx
+│   │   │   └── JFM9RFVU3P_FCBGAF1517_管脚分布图_V02_221214_.xlsx
+│   │   ├── RF3P硬件设计简介0507.pdf
+│   │   ├── RF测试
+│   │   │   ├── JFMTR1901_RF3P_RFDC模块测试报告.pdf
+│   │   │   └── RF部分功耗数据.pdf
+│   │   ├── sip
+│   │   │   ├── DS110-JFM9RFVU3P管芯应用指南.pdf
+│   │   │   ├── DS111-JFM9RFVU3P5G管芯应用指南.pdf
+│   │   │   ├── JFM9RFVU3P5G_netlist_V03_220803.xlsx
+│   │   │   ├── JFM9RFVU3P_netlist_V02_220803.xlsx
+│   │   │   └── JFM9RFVU3P电容要求.docx
+│   │   ├── symbol
+│   │   │   ├── JFM9RFVU3P-FCBGA1517.OLB
+│   │   │   ├── JFM9RFVU3P-FCBGA1517-Symbol.rar
+│   │   │   └── readme.txt
+│   │   └── 仿真
+│   │       ├── JFM9RFVU3P热仿真报告.pdf
+│   │       └── RF3P_ADDA_S参数.zip
+│   ├── JFM9RFVU9P
+│   │   ├── RFDC测试
+│   │   │   └── JFMTR1902_RF9P_RFDC模块测试报告.pdf
+│   │   └── 硬件
+│   │       ├── pindelay
+│   │       │   └── JFM9RFVU9P2577_PinDelay.xlsx
+│   │       ├── pinmap
+│   │       │   └── JFM9RFVU9PG2577_Pin_Map.xlsx
+│   │       ├── symbol
+│   │       │   ├── JFM9RFVU9P_FCBGA2577原理图库.zip
+│   │       │   └── PCB库
+│   │       │       └── BGA-2577P.zip
+│   │       ├── 原理图
+│   │       │   ├── 不参考FM时钟方案
+│   │       │   │   └── JFM9RFVU9P-TEST.pdf
+│   │       │   └── 参考FM时钟方案
+│   │       │       └── RF9P_G2577_TEST.pdf
+│   │       ├── 热仿真
+│   │       │   └── JFM9RFVU9P G2577热阻仿真报告.pdf
+│   │       └── 结构
+│   │           └── FE2312COWOS-U01_POD 20240116.pdf
+│   ├── JFM9VU13P
+│   │   ├── 宇航VU13P_RFVU3P_RS02参考原理图
+│   │   │   └── JFM9_DEMO_20240525.pdf
+│   │   ├── 开发板测试demo
+│   │   │   ├── cmac.zip
+│   │   │   ├── DDR4.zip
+│   │   │   ├── IBERT.zip
+│   │   │   ├── InterLaken.zip
+│   │   │   ├── PCIE.zip
+│   │   │   ├── power.zip
+│   │   │   ├── spi.zip
+│   │   │   └── SW_LED.zip
+│   │   ├── 测试
+│   │   │   ├── JFM9VU13P_A2577核心IP测试报告V0.1_外发.pdf
+│   │   │   └── JFM9VU13PB2104核心IP测试报告V0.1_外发.pdf
+│   │   ├── 硬件
+│   │   │   ├── pindelay
+│   │   │   │   ├── JFM9VU13P2577_pin_delay对外.xlsx
+│   │   │   │   └── JFM9VU13PB2104_Pindelay_对外.xlsx
+│   │   │   ├── pinmap
+│   │   │   │   ├── JFM9VU13PB2104.xlsx
+│   │   │   │   └── JFM9VU13PB2104_XMC_BGA_data（1）.zip
+│   │   │   ├── symbol
+│   │   │   │   ├── JFM9VU13PA2577.zip
+│   │   │   │   └── vu13p2104_symbol-package.rar
+│   │   │   ├── 热仿真
+│   │   │   │   ├── JFM9VU13P A2577热阻仿真报告.pdf
+│   │   │   │   ├── JFM9VU13P B2104热阻仿真报告52.5.pdf
+│   │   │   │   └── JFM9VU13P B2104热阻仿真报告55.pdf
+│   │   │   └── 结构
+│   │   │       ├── JFM9VU13PA2577_POD.pdf
+│   │   │       ├── JFM9VU13PB2104_525X525_POD.pdf
+│   │   │       └── JFM9VU13PB2104_55X55_POD.pdf
+│   │   └── 硬件原理图
+│   │       └── VU13P_DEMO.pdf
+│   ├── JFM9VU3P
+│   │   └── 硬件
+│   │       ├── PCB模型
+│   │       │   └── vu3p.zip
+│   │       ├── pindelay
+│   │       │   └── JFM9VU3P_Pindelay.xlsx
+│   │       ├── pinlist
+│   │       │   └── jfmvu3p_pinlis.txt
+│   │       ├── SIP
+│   │       │   ├── JFM9VU3PC1517（FE2213）_FCBGA1517_netlist_V02_2023_06_26_16_00_50.xlsx
+│   │       │   └── JFM9VU3P电容要求.pdf
+│   │       └── 封装
+│   │           ├── FCBGA1517_FOOTPRINT.zip
+│   │           ├── JFM9VU3P_SCH.zip
+│   │           └── JFM9VU3P型PIN脚说明.pdf
+│   ├── JFM9VU9P
+│   │   └── 硬件
+│   │       ├── JFM9VU9PA2104
+│   │       │   ├── pindelay
+│   │       │   │   └── JFM9VU9PA2104_Pindelay对外.xlsx
+│   │       │   ├── pinmap
+│   │       │   │   └── JFM9VU9PA2104_Pin_Map.xlsx
+│   │       │   ├── symbol
+│   │       │   │   └── VU9P_A2104.zip
+│   │       │   ├── 热仿真
+│   │       │   │   └── JFM9VU9P A2104热阻仿真报告.pdf
+│   │       │   └── 结构
+│   │       │       └── NTG.4614.BGA-2104P_V1_00.pdf
+│   │       └── JFM9VU9PB2104
+│   │           ├── pindelay
+│   │           │   └── JFM9VU9PB2104_pindelay对外.xlsx
+│   │           ├── pinmap
+│   │           │   └── JFM9VU9PB2104_Pin_Map.xlsx
+│   │           ├── symbol
+│   │           │   └── JFM9VU9PB2104.OLB
+│   │           ├── 热仿真
+│   │           │   └── JFM9VU9P B2104热阻仿真报告.pdf
+│   │           └── 结构
+│   │               └── NTG.4178.BGA-2104P_V1_01.pdf
+│   ├── JFMRFVU1P
+│   │   ├── 1.4.7_temp
+│   │   │   └── JFM_Kits.7z
+│   │   └── 硬件
+│   │       └── 器件封装库
+│   │           └── JFM9RFVU1P5G_20260211.zip
+│   ├── JFMRFVU2P
+│   │   ├── 测试
+│   │   │   ├── JFM9RFVU2P5GF1517核心IP测试报告V0.1_外发.pdf
+│   │   │   └── JFMTR1903_RF2P_RFDC模块测试报告.pdf
+│   │   └── 硬件
+│   │       ├── JFM9RFVU2P硬件设计指南_20260324.pdf
+│   │       ├── pindelay
+│   │       │   └── JFM9RF2P_5G_pindelay.xlsx
+│   │       ├── readme.txt
+│   │       └── RF2Plib
+│   │           ├── PCBlib
+│   │           │   ├── c25.pad
+│   │           │   ├── soc_1517_1mm_iron_r90.dra
+│   │           │   └── soc_1517_1mm_iron_r90.psm
+│   │           └── SCHlib
+│   │               └── JFM2P1517.OLB
+│   ├── JFMRFVU4P
+│   │   ├── 1.4.8.1
+│   │   │   ├── 2022.1_new.zip
+│   │   │   ├── JFM_Kits.zip
+│   │   │   └── 复微JFMRFVU4P&_JFMZQ51DR&JFMZQ52DR&_JFMZQ68DR器件VIVADO开发流程V1.0.pdf
+│   │   ├── IP
+│   │   │   ├── DFE_CFR_IP核使用说明书.docx
+│   │   │   ├── DFE_DUC_DDC_MIXER_IP核使用说明书.docx
+│   │   │   ├── DFE_Equalizer_IP核使用说明书.docx
+│   │   │   ├── DFE_FFT_IP核使用说明书.docx
+│   │   │   ├── LDPC_Decoder_IP核使用说明书.docx
+│   │   │   ├── LDPC_Encoder_IP核使用说明书.docx
+│   │   │   ├── Polar_Decoder_IP核使用说明书.docx
+│   │   │   └── Polar_Encoder_IP核使用说明书.docx
+│   │   ├── RFVU4P5G_68DR_52DR开发流程_新_real.zip
+│   │   └── 硬件
+│   │       ├── pindelay
+│   │       │   └── JFM9RFVU4P1517_PinMap&Pindelay对外.xlsx
+│   │       ├── 兼容说明
+│   │       │   ├── JFM9RFVU3P5G与JFM9RFVU4P5G芯片差异说明_20251009.docx
+│   │       │   └── JFM9RFVU3P与JFM9RFVU4P芯片差异说明_20251009.docx
+│   │       └── 库
+│   │           └── JFM9RFVU4P5G.zip
+│   ├── rfdc_release
+│   │   ├── 0_IP
+│   │   │   └── readme.txt
+│   │   ├── 1_Demo_Project
+│   │   │   ├── 0_Demo_Design
+│   │   │   │   ├── 0_VivadoWorks
+│   │   │   │   │   └── demo_5g_ex.zip
+│   │   │   │   ├── 1_VitisWorks
+│   │   │   │   │   └── VitisWorks.zip
+│   │   │   │   └── 2_ELF
+│   │   │   ├── 1_MTS_Design
+│   │   │   │   ├── 04826_mts_1966M08.tcs
+│   │   │   │   ├── mts_multichip_project.zip
+│   │   │   │   └── RFDC-MTS功能使用说明v1.0.pdf
+│   │   │   ├── 2_NCO_Demo
+│   │   │   │   ├── mts_nco_ex.zip
+│   │   │   │   └── RFDC-NCO跳频DEMO设计.pdf
+│   │   │   └── 3_Fast_Cal_demo
+│   │   │       ├── fast_cal_ex.zip
+│   │   │       └── RFADC预加载方案测试_.pdf
+│   │   ├── 2_RF_Analyzer
+│   │   │   ├── LabVIEW.zip
+│   │   │   └── RF_Analyzer_20231211.zip
+│   │   ├── 3_Clock_Config_Tool
+│   │   │   └── RF3P_Clock_Config_1.5.zip
+│   │   ├── 4_Document
+│   │   │   ├── adda_delay.xlsx
+│   │   │   ├── ADDA延迟.pdf
+│   │   │   ├── JFM9RF3P_ADC校正部分延迟说明.pdf
+│   │   │   ├── nb2231_rf3p_demo_20250806.pdf
+│   │   │   ├── pg269-rf-data-converter.pdf
+│   │   │   ├── RF3P时钟配置说明_v1_3.pdf
+│   │   │   ├── RFADC校准方案.pdf
+│   │   │   ├── RFAnalyzer_Tutorial.pdf
+│   │   │   ├── RF_Analyzer功能说明文档_对外.pdf
+│   │   │   ├── RFDC-MTS工程设计说明.pdf
+│   │   │   ├── RFDC-NCO跳频DEMO设计.pdf
+│   │   │   ├── RFDC上电初始化时间.pdf
+│   │   │   ├── RFDC演示视频.mp4
+│   │   │   ├── RFSoC_Frequency_Planner_Quick_Start_Guide.pdf
+│   │   │   ├── Thumbs.db
+│   │   │   └── ug1309-rf-data-converter-interface.pdf
+│   │   ├── 5_RFDC说明及问题总结.pdf
+│   │   ├── changeLog.xlsx
+│   │   ├── JFM9RFVU3P_V03发布通知.pdf
+│   │   └── Thumbs.db
+│   ├── superdsp_release
+│   │   ├── readme.txt
+│   │   └── superdsp_release.rar
+│   ├── 兼容进口参考
+│   │   ├── 9系列进口兼容参考.zip
+│   │   └── 频谱规划
+│   │       ├── RFSoC_FP_installer_2p0_04_15_2022
+│   │       │   └── RFSoC_FP_installer_2p0.exe
+│   │       ├── RFSoC_Frequency_Planner_Quick_Start_Guide_WtMkX.pdf
+│   │       └── 复微RFDC频谱规划.pdf
+│   └── 补丁与烧写工具
+│       ├── IP补丁
+│       │   ├── 9系列开发环境介绍.pptx
+│       │   ├── rf2p临时
+│       │   │   ├── JFM_Kits.zip
+│       │   │   └── readme.txt
+│       │   ├── V1.3.5
+│       │   │   ├── IP_PATCH_9Series工具使用说明_1.3.5.pdf
+│       │   │   └── JFM_Kits.zip
+│       │   ├── V1.4.4
+│       │   │   ├── IP_PATCH_9Series工具使用说明.pdf
+│       │   │   └── JFM_Kits.zip
+│       │   ├── V1.4.5
+│       │   │   ├── IP_PATCH_9Series工具使用说明.pdf
+│       │   │   └── JFM_Kits.zip
+│       │   ├── V1.4.6
+│       │   │   ├── IP_PATCH_9Series工具使用说明.pdf
+│       │   │   └── JFM_Kits.zip
+│       │   └── V1.4.8
+│       │       ├── IP_PATCH_9Series工具使用说明_v1_4_8.pdf
+│       │       ├── JFM_Kits_new.zip
+│       │       └── 复旦微FPGA补丁包发布通知_V1.4.8.pdf
+│       └── 位流补丁与烧写
+│           ├── FMSH_Vulture_HWDT_beta_202602031640_3137.rar
+│           ├── JFM9VU13P位流补丁流程_V2.pdf
+│           ├── JFM9VU3P位流补丁升级说明.pdf
+│           └── 解压密码.txt
+├── 08_PSOC
+│   ├── 01_7系列PSOC
+│   │   ├── 01_FMQL-青龙系列（A7）
+│   │   │   ├── 01_基础入门教程-必看
+│   │   │   │   ├── 00_FMAP2701-APPN101-FMQL系列开发平台基础教程-配套demo工程-基于AG102-v1.8.zip
+│   │   │   │   ├── 00_FMAP2701-FMQL系列产品-开发平台基础教程-基于AG102开发板（v1.13）-原appn101.pdf
+│   │   │   │   ├── 01_FMAP2702-FMQL系列产品-PROCISE使用教程-基于AG102开发板（v1.01）-原appn102.pdf
+│   │   │   │   ├── 02_FMAP2703-FMQL系列产品-PROCISE_from_Vivado使用教程-基于AG102开发板（v1.01）-原appn103.pdf
+│   │   │   │   ├── 03_FMAP2704-APPN104-FMQL系列开发平台Linux应用教程-配套demo工程-基于AG102.rar
+│   │   │   │   ├── 03_FMAP2704-FMQL系列产品-开发平台Linux应用教程-基于AG102开发板（v1.09）-原appn104.pdf
+│   │   │   │   ├── FMQL15T485芯片的开发流程V01.pdf
+│   │   │   │   ├── JFMQL15T485芯片的开发流程V01.pdf
+│   │   │   │   └── JFMQL45T900芯片的开发流程V01.pdf
+│   │   │   ├── 02_参考资料汇总
+│   │   │   │   ├── 02_FMQL系列开发差异说明V1.2.pdf
+│   │   │   │   ├── 03_QL10~QL45系列PSOC入门资料详细说明-v2.5.pdf
+│   │   │   │   ├── 04_cortex-a7使用cache注意事项.pdf
+│   │   │   │   ├── 04_青龙系列psoc各个芯片版本如何区分-v1.0.xlsx
+│   │   │   │   ├── 05_FMQL网络调试.pptx
+│   │   │   │   ├── 06_UART的使用问题.pdf
+│   │   │   │   ├── 06_提高psoc启动速度-尝试用JFM25F128A-flash测试-包含bit流app-v1.5（新版本PSOC的pcap最高支持45M-以此文档为准-2024-03-14）.pdf
+│   │   │   │   ├── 07_FMQL系列PL的重配置.zip
+│   │   │   │   ├── 08_jlink_xvc仅用级联jtag实现ql45系列ps和pl联调的新方法.zip
+│   │   │   │   ├── 97_flashloader-Buglist&错误排查手册（FMQL系列）-v1.05.pdf
+│   │   │   │   ├── 98_Linux下实时性能探究.pdf
+│   │   │   │   ├── 99_U-boot_and_Linux_user_guide.pdf
+│   │   │   │   ├── linux-faq汇总-v1.14.pdf
+│   │   │   │   ├── 汇总工程
+│   │   │   │   │   ├── AMP相关配套工程
+│   │   │   │   │   │   ├── amp_cpux4四核裸跑固化
+│   │   │   │   │   │   │   └── readme-4cores-amp.txt
+│   │   │   │   │   │   ├── amp-linux-baremetal-demo
+│   │   │   │   │   │   │   ├── ql45_demo_amp_bit.rar
+│   │   │   │   │   │   │   └── traditional_AMP_240401（研发提供基于研发demo板开发的）.rar
+│   │   │   │   │   │   ├── fmql45_amp_i-jet（ijet仿真器调试amp的demo工程）-v2.0.rar
+│   │   │   │   │   │   ├── IAR9_ijet_debug_4_cores
+│   │   │   │   │   │   │   └── 20220213_7045_Amp_4Core.rar
+│   │   │   │   │   │   ├── linux-baremetal-ipi-demo
+│   │   │   │   │   │   │   ├── amp_cpu1_sgi.zip
+│   │   │   │   │   │   │   ├── bsp20210816-amp-baremetal.zip
+│   │   │   │   │   │   │   └── readme.txt
+│   │   │   │   │   │   ├── linux-baremetal-scu-cache
+│   │   │   │   │   │   │   └── fmql45_amp_scu_share_ddr_v2_0714.zip
+│   │   │   │   │   │   ├── linux_dual_freertos_amp.zip
+│   │   │   │   │   │   ├── Linux_freertos_amp.zip
+│   │   │   │   │   │   ├── linux_pl_lwip_amp_v1.0.rar
+│   │   │   │   │   │   ├── ql45_iar_jlink_debug_2core.zip
+│   │   │   │   │   │   ├── ql7045_amp_scu_share_ddr_dma_ipi_v2_20230524.rar
+│   │   │   │   │   │   ├── ql7045_amp_scu_share_ddr_v4_ijet_20240510.rar
+│   │   │   │   │   │   └── template_amp_4_cores_2023
+│   │   │   │   │   │       ├── Multicore_amp_demo.zip
+│   │   │   │   │   │       └── 裸机多核移植-amp-demo-v1.1.pdf
+│   │   │   │   │   ├── axi-16550-linux-baremetal-demo
+│   │   │   │   │   │   ├── linux-AXI-6550测试例子.pdf
+│   │   │   │   │   │   ├── linux测试代码
+│   │   │   │   │   │   │   └── uart_test.c
+│   │   │   │   │   │   ├── procise
+│   │   │   │   │   │   │   ├── axi_16550.rar
+│   │   │   │   │   │   │   └── bootfile
+│   │   │   │   │   │   │       ├── 111.bif
+│   │   │   │   │   │   │       └── BOOT.bin
+│   │   │   │   │   │   └── vivado
+│   │   │   │   │   │       └── vivado.rar
+│   │   │   │   │   ├── bumblebee-大黄蜂-开发板
+│   │   │   │   │   │   ├── linux-axi-intc
+│   │   │   │   │   │   │   └── bumblebee_axi_intc.rar
+│   │   │   │   │   │   ├── 综合测试工程
+│   │   │   │   │   │   │   ├── bumblebee_89_all_in_one2_v1.1-20230426.rar
+│   │   │   │   │   │   │   └── readme-下载站工程路径.txt
+│   │   │   │   │   │   └── 裸跑
+│   │   │   │   │   ├── GP_DDR_full_demo_pl_ddr_50MHz（psoc的MIG的用GP接口访问的vivdao-demo）.zip
+│   │   │   │   │   ├── qspi启动独立和级联模式烧写和在线反复调试app
+│   │   │   │   │   │   ├── cascade
+│   │   │   │   │   │   │   ├── ql45_lnx_20210527.rar
+│   │   │   │   │   │   │   └── 级联模式flash烧写和IAR反复调试app测试-v1.3.pdf
+│   │   │   │   │   │   └── independent
+│   │   │   │   │   │       ├── ql45_lnx_20210527.rar
+│   │   │   │   │   │       └── 独立模式flash烧写和IAR反复调试app测试-v1.2.pdf
+│   │   │   │   │   ├── readme-汇总工程说明和更新!!!!!!!!!!!!!!!!!.txt
+│   │   │   │   │   ├── 三个demo板配套工程-可用于裸跑和linux测试
+│   │   │   │   │   │   ├── fmql10_vivado_procise_axi_gpio_demo
+│   │   │   │   │   │   │   ├── linux-led-7010-vivado.zip
+│   │   │   │   │   │   │   └── ql10_linux_from_vivado.zip
+│   │   │   │   │   │   ├── fmql45_pcie_vivado_procise_axi_gpio_demo
+│   │   │   │   │   │   │   ├── fmql45_pcie_board_linux_axi_gpio_images.zip
+│   │   │   │   │   │   │   ├── fmql45_pcie_procise.zip
+│   │   │   │   │   │   │   └── fmql45_pcie_vivado.zip
+│   │   │   │   │   │   └── fmql45_vivado_procise_axi_gpio_demo
+│   │   │   │   │   │       ├── fmql45-linux-led-vivado.zip
+│   │   │   │   │   │       ├── ql45_lnx_2023_0626.rar
+│   │   │   │   │   │       ├── readme_ql45_lnx.txt
+│   │   │   │   │   │       └── SocketTest.zip
+│   │   │   │   │   ├── 汇总工程-freertos相关
+│   │   │   │   │   │   └── freertos_lwip
+│   │   │   │   │   │       ├── bumblebee_lwip_rtos_V1.3（更新）.zip
+│   │   │   │   │   │       ├── FreeRTOS上移植LWIP过程-v1.1.pdf
+│   │   │   │   │   │       └── ql20_lwip_rtos_v1.2（old）.zip
+│   │   │   │   │   ├── 汇总工程-linux相关
+│   │   │   │   │   │   ├── axi_ethernet_sgmii
+│   │   │   │   │   │   │   └── 20220713_AxiEtnernetSgmii.zip
+│   │   │   │   │   │   ├── fmql45-pcie-1000BASE-X.zip
+│   │   │   │   │   │   ├── fmql-xvc
+│   │   │   │   │   │   │   └── 基于FMQL的XVC使用.zip
+│   │   │   │   │   │   ├── gmii2rgmii-demo
+│   │   │   │   │   │   │   └── 20220328-gmii2rgmii-ok.rar
+│   │   │   │   │   │   ├── linux-axi-canfd
+│   │   │   │   │   │   │   └── 20230610_CanFd.rar
+│   │   │   │   │   │   ├── linux_cache_range（linux预留大内存软件刷cache保证一致性的例子）.zip
+│   │   │   │   │   │   ├── linux-i2c
+│   │   │   │   │   │   │   └── gpio-I2c.zip
+│   │   │   │   │   │   ├── linux_neon_app
+│   │   │   │   │   │   │   └── linux_neon.zip
+│   │   │   │   │   │   ├── linux-pcie-demo
+│   │   │   │   │   │   │   └── ch2_6_linux_hdmi_ila_ok_pei_demo_board.rar
+│   │   │   │   │   │   ├── linux-xadc
+│   │   │   │   │   │   │   ├── ag102_demo.rar
+│   │   │   │   │   │   │   └── bumblebee.rar
+│   │   │   │   │   │   ├── linux下axi-dma测试工程
+│   │   │   │   │   │   │   ├── axidmatest
+│   │   │   │   │   │   │   │   ├── ql10
+│   │   │   │   │   │   │   │   │   ├── axi_dma_loop_sg.zip
+│   │   │   │   │   │   │   │   │   ├── ql10_axi_dma.zip
+│   │   │   │   │   │   │   │   │   ├── ql10-linux-axi-dma-images.zip
+│   │   │   │   │   │   │   │   │   └── readme.txt
+│   │   │   │   │   │   │   │   └── ql45
+│   │   │   │   │   │   │   │       ├── AXI_DMA_LOOP_SG_single.zip
+│   │   │   │   │   │   │   │       ├── AXI_DMA_LOOP_SG.zip
+│   │   │   │   │   │   │   │       ├── linux_axi_dma.zip
+│   │   │   │   │   │   │   │       └── readme.txt
+│   │   │   │   │   │   │   └── FMQL45_AXIHP（linux下的4路axi
+│   │   │   │   │   │   └── psoc-fmql20-gpio-interrupt
+│   │   │   │   │   │       └── linux系统下PSOC中断功能测试-配套demo工程.zip
+│   │   │   │   │   └── 汇总工程-裸跑相关
+│   │   │   │   │       ├── axi_bram_baremetal_demo
+│   │   │   │   │       │   ├── procise.rar
+│   │   │   │   │       │   └── vivado.rar
+│   │   │   │   │       ├── axi_can
+│   │   │   │   │       │   ├── bbe_canfd.rar
+│   │   │   │   │       │   └── bbe_vvd_canfd.xpr.zip
+│   │   │   │   │       ├── axi_hdmi
+│   │   │   │   │       │   ├── bare_HDMI.rar
+│   │   │   │   │       │   ├── BOOT.bin
+│   │   │   │   │       │   │   ├── BOOT.bin
+│   │   │   │   │       │   │   ├── bootBin.bif
+│   │   │   │   │       │   │   ├── FSBL.out
+│   │   │   │   │       │   │   ├── hdmi_wrapper.bit
+│   │   │   │   │       │   │   └── PeripheralTest.out
+│   │   │   │   │       │   └── vivado2018.3.rar
+│   │   │   │   │       ├── axi_pcie
+│   │   │   │   │       │   └── pcie_test_zc706.zip
+│   │   │   │   │       ├── baremetal_app_shell
+│   │   │   │   │       │   └── HelloWorld.zip
+│   │   │   │   │       ├── ddr-less
+│   │   │   │   │       │   ├── non-xip
+│   │   │   │   │       │   │   ├── axi_sram_app_non_xip_v2.0.zip
+│   │   │   │   │       │   │   └── FSBL-optimize-size.zip
+│   │   │   │   │       │   └── xip
+│   │   │   │   │       │       ├── ql45_fsbl_only_xip_spansion.zip
+│   │   │   │   │       │       └── ql45_xip_spansion.zip
+│   │   │   │   │       ├── FMQL45Demo板AXI_UARTLITE调试记录-配套工程
+│   │   │   │   │       │   └── FMQL45Demo板AXI_UARTLITE调试记录-配套工程
+│   │   │   │   │       │       ├── AXI_UART-procise-20210804-ok.rar
+│   │   │   │   │       │       ├── AXI_UART-vivado-20210803-ok.rar
+│   │   │   │   │       │       └── serialportutility501.rar
+│   │   │   │   │       ├── FMQL45Demo板AXI_UARTLITE调试记录-配套工程.zip
+│   │   │   │   │       ├── FMQL45_开发板JTAG详细使用说明_配套DEMO工程.7z
+│   │   │   │   │       ├── fsbl移植spi配置5396的示意工程
+│   │   │   │   │       │   └── FSBL-2023-3-13.zip
+│   │   │   │   │       ├── IAR_axi_gpio中断
+│   │   │   │   │       │   ├── AXI_GPIO中断例子.pdf
+│   │   │   │   │       │   ├── procise
+│   │   │   │   │       │   │   ├── axi_gpio_int.rar
+│   │   │   │   │       │   │   └── bootfile
+│   │   │   │   │       │   │       └── 111.bif
+│   │   │   │   │       │   └── vivado
+│   │   │   │   │       │       └── axi_gpio_int.rar
+│   │   │   │   │       ├── IAR_CPP_project
+│   │   │   │   │       │   └── ql45_procise_220624_cpp.zip
+│   │   │   │   │       ├── iar_from_vivado_axi_dma_demo（裸跑axi
+│   │   │   │   │       │   ├── ql45_axi_dma.zip
+│   │   │   │   │       │   └── vivado-2018-1-axi-dma-ql45.zip
+│   │   │   │   │       ├── iar_neon_demo
+│   │   │   │   │       │   └── iar_neon.zip
+│   │   │   │   │       ├── littlefs
+│   │   │   │   │       │   └── FMQL45_emmc_fat_littlefs_demo.zip
+│   │   │   │   │       ├── lwip
+│   │   │   │   │       │   ├── bumblebee-demo-lwip-axi-ethernet
+│   │   │   │   │       │   │   ├── AXIEthernet在裸机下的LWIP移植v2.pdf
+│   │   │   │   │       │   │   ├── axi_ethernet裸跑LWIP移植过程补充说明参考-v1.0.pdf
+│   │   │   │   │       │   │   ├── bbep_axieth20240914.zip
+│   │   │   │   │       │   │   ├── bbev0606.zip
+│   │   │   │   │       │   │   └── readme-updated-log.pdf
+│   │   │   │   │       │   ├── bumblebee-lwip.rar
+│   │   │   │   │       │   ├── lwip-dual-eth
+│   │   │   │   │       │   │   ├── bumblebee_lwip_dual.rar
+│   │   │   │   │       │   │   └── fmql10_lwip_dual_v1.1.rar
+│   │   │   │   │       │   ├── lwip-firmware-secure-update
+│   │   │   │   │       │   │   ├── ql45_lwip_rtos_tftp_fatfs_iap_v2.zip
+│   │   │   │   │       │   │   └── tftpd64.464.zip
+│   │   │   │   │       │   ├── lwIp_ftp-V1.0.rar
+│   │   │   │   │       │   ├── lwip-two-stage-update
+│   │   │   │   │       │   │   ├── NetAssist_.zip
+│   │   │   │   │       │   │   └── ql45_udp_load.zip
+│   │   │   │   │       │   ├── ql45_lnx_20220624_mac_loop_v2.rar
+│   │   │   │   │       │   ├── SDK-20220816-RTL8211E-loopback-ok.zip
+│   │   │   │   │       │   └── SocketTest-网络测试工具.zip
+│   │   │   │   │       ├── multiboot
+│   │   │   │   │       │   ├── FMQL45-multiboot.rar
+│   │   │   │   │       │   └── PSOC_MultiBoot实现简易方法-v1.0.pdf
+│   │   │   │   │       ├── peripheralTest_support_yt8521_mac_and_phy_loopback.rar
+│   │   │   │   │       ├── pl2ps_intr_16_to_19_demo
+│   │   │   │   │       │   └── pl2psPPI中断测试验证_20220523.rar
+│   │   │   │   │       ├── ps-dma
+│   │   │   │   │       │   └── psdma_test_v2.zip
+│   │   │   │   │       ├── ps-gpio-interrupt-demo
+│   │   │   │   │       │   └── ps_gpio_int.zip
+│   │   │   │   │       ├── psoc裸跑低功耗demo
+│   │   │   │   │       │   ├── mbbe_pro_lowpower.zip
+│   │   │   │   │       │   └── readme-psoc-powersave.txt
+│   │   │   │   │       ├── ps-usb
+│   │   │   │   │       │   ├── Usb_Device.rar
+│   │   │   │   │       │   └── usb-host.rar
+│   │   │   │   │       ├── ql45_arm_alignment_demo.zip
+│   │   │   │   │       ├── ql45_led_emio_demo（ps
+│   │   │   │   │       ├── ql45_lnx_intr_embeded（裸跑中断嵌套测试工程）.zip
+│   │   │   │   │       ├── sd_emmc_fatfs_demo
+│   │   │   │   │       │   └── FMQL45_emmc_fat_bare_demo_V1_1.rar
+│   │   │   │   │       ├── uart_test.zip
+│   │   │   │   │       ├── watchdog-interrupt
+│   │   │   │   │       │   └── WDT_test.rar
+│   │   │   │   │       ├── 中断响应延时测试
+│   │   │   │   │       │   └── pl_ps_irq_latency.zip
+│   │   │   │   │       ├── 中断重入demo
+│   │   │   │   │       │   ├── fmql45-linux-led-vivado.7z
+│   │   │   │   │       │   └── ql45_lnx_intr_embeded.7z
+│   │   │   │   │       ├── 利用multiboot功能切换app-即主备份切换
+│   │   │   │   │       │   └── multiboot_example1.rar
+│   │   │   │   │       ├── 固件升级相关demo
+│   │   │   │   │       │   ├── ssbl_boot_update_firmware
+│   │   │   │   │       │   │   └── ssbl-文档和demo合并说明.txt
+│   │   │   │   │       │   ├── uart_update_firmware
+│   │   │   │   │       │   │   └── FMQL45_update_qspi_demo_v2.1.rar
+│   │   │   │   │       │   └── 分离加载bit和app的代码参考
+│   │   │   │   │       │       └── load_separate_v4.zip
+│   │   │   │   │       └── 裸机HAL层驱动封装系列之I2C
+│   │   │   │   │           └── hal_i2c.zip
+│   │   │   │   ├── 汇总文档
+│   │   │   │   │   ├── 100TAI相关
+│   │   │   │   │   │   ├── amp
+│   │   │   │   │   │   ├── linux
+│   │   │   │   │   │   │   └── Linux下u-dma-buf的armv8页表属性初步分析-v2.0.pdf
+│   │   │   │   │   │   ├── readme-100TAI.txt
+│   │   │   │   │   │   └── 裸跑
+│   │   │   │   │   │       └── JFM100TAI900-IAR自带的jtag扫链小工具使用方法_v1.1.pdf
+│   │   │   │   │   ├── arm官方文档
+│   │   │   │   │   │   ├── arm_arm_ARMv7-A_ARMv7-R_DDI0406_2007.pdf
+│   │   │   │   │   │   ├── ARM_Generic_Interrupt_Controller_Architecture_Specification_Ver_2.0.pdf
+│   │   │   │   │   │   ├── armv8
+│   │   │   │   │   │   │   ├── DDI0470K_cci400_r1p5_trm.pdf
+│   │   │   │   │   │   │   ├── DDI0471B_gic400_r0p1_trm.pdf
+│   │   │   │   │   │   │   ├── DDI0480F_coresight_soc_r3p1_trm.pdf
+│   │   │   │   │   │   │   ├── DDI0487A_j_armv8_arm.pdf
+│   │   │   │   │   │   │   ├── DDI0500G_cortex_a53_trm.pdf
+│   │   │   │   │   │   │   ├── DDI0502G_cortex_a53_fpu_trm.pdf
+│   │   │   │   │   │   │   ├── DDI0557A_b_armv8_1_supplement.pdf
+│   │   │   │   │   │   │   ├── DEN0022C_Power_State_Coordination_Interface.pdf
+│   │   │   │   │   │   │   ├── DEN0024-ARM_Cortex-A_Series_Programmers_Guide_for_ARMv8-A.pdf
+│   │   │   │   │   │   │   ├── DEN0024A_v8_architecture_PG.pdf
+│   │   │   │   │   │   │   ├── IHI0022E_amba_axi_and_ace_protocol_spec.pdf
+│   │   │   │   │   │   │   ├── IHI0055C_beta_aapcs64-Procedure_Call_Standard_for_the_ARM_64bit_Architecture.pdf
+│   │   │   │   │   │   │   ├── IHI0062C_system_mmu_architecture_specification.pdf
+│   │   │   │   │   │   │   ├── IHI0062D_c_system_mmu_architecture_specification.pdf
+│   │   │   │   │   │   │   ├── IHI0069C_gic_architecture_specification.pdf
+│   │   │   │   │   │   │   ├── readme-armv8.txt
+│   │   │   │   │   │   │   └── trustzone
+│   │   │   │   │   │   │       ├── ARM_DEN0028B_SMC_Calling_Convention.pdf
+│   │   │   │   │   │   │       ├── armv8
+│   │   │   │   │   │   │       │   └── aarch64-monitor-2013-04.tar.bz2
+│   │   │   │   │   │   │       └── PRD29-GENC-009492C_trustzone_security_whitepaper.pdf
+│   │   │   │   │   │   ├── Cortex-A7_MPCore_Software_Developers_Errata_Notice_v14.pdf
+│   │   │   │   │   │   ├── DAI228A_DMA_on_SMP_systems.pdf
+│   │   │   │   │   │   ├── DDI0388I_cortex_a9_r4p1_trm.pdf
+│   │   │   │   │   │   ├── DDI0407I_cortex_a9_mpcore_r4p1_trm.pdf
+│   │   │   │   │   │   ├── DDI0462F_cortex_a7_neon_mpe_r0p5_trm.pdf
+│   │   │   │   │   │   ├── DDI0463F_cortex_a7_fpu_r0p5_trm.pdf
+│   │   │   │   │   │   ├── DDI0464F_cortex_a7_mpcore_r0p5_trm.pdf
+│   │   │   │   │   │   ├── DEN0013D_cortex_a_series_PG.pdf
+│   │   │   │   │   │   ├── DEN0018A_neon_programmers_guide_en.pdf
+│   │   │   │   │   │   ├── DHT0008A_arm_synchronization_primitives.pdf
+│   │   │   │   │   │   ├── IHI0022E_amba_axi_and_ace_protocol_spec.pdf
+│   │   │   │   │   │   └── IHI0042E_aapcs.pdf
+│   │   │   │   │   ├── cortex-A7算力简单说明.pdf
+│   │   │   │   │   ├── freertos-相关
+│   │   │   │   │   │   ├── freertos_lwip
+│   │   │   │   │   │   │   └── FreeRTOS上移植LWIP过程-v1.1.pdf
+│   │   │   │   │   │   ├── FreeRTOS_Reference_Manual_V10.0.0.pdf
+│   │   │   │   │   │   ├── FreeRTOS内存管理浅谈_20220531.pdf
+│   │   │   │   │   │   └── freertos-在线调试和固化相关文档-v1.2.pdf
+│   │   │   │   │   ├── linux-faq汇总相关补充文档
+│   │   │   │   │   │   ├── 20210816-shell-pl-dtsi-patch
+│   │   │   │   │   │   │   └── Linux-sdk-20210816-devicetree-shell-patch.zip
+│   │   │   │   │   │   ├── appn104-from-vivado流程补充说明（v1.7）_.pdf
+│   │   │   │   │   │   ├── axi_bram的pl设备树编译出错解决办法演示
+│   │   │   │   │   │   │   ├── 应急处理方法
+│   │   │   │   │   │   │   │   ├── DeviceTree
+│   │   │   │   │   │   │   │   │   └── FM_QL_hw_platform
+│   │   │   │   │   │   │   │   │       ├── ps_init.c
+│   │   │   │   │   │   │   │   │       ├── ps_init.h
+│   │   │   │   │   │   │   │   │       └── system-top.dts
+│   │   │   │   │   │   │   │   ├── hdf生成pl.dtsi编译报错的一个案例分析-v1.0.pdf
+│   │   │   │   │   │   │   │   ├── pl.dtsi
+│   │   │   │   │   │   │   │   ├── system-user.dtsi
+│   │   │   │   │   │   │   │   └── test-bram-external-frequency.hdf
+│   │   │   │   │   │   │   └── 脚本修复的方法
+│   │   │   │   │   │   │       ├── get_pldts.sh
+│   │   │   │   │   │   │       ├── PL侧设备树包含特殊数据类型的处理.pdf
+│   │   │   │   │   │   │       └── test-bram-external-frequency.hdf
+│   │   │   │   │   │   ├── axi-dma-linux
+│   │   │   │   │   │   │   ├── axi-dma-linux说明-v1.3.pdf
+│   │   │   │   │   │   │   └── ql10~ql45之udma-buf
+│   │   │   │   │   │   │       ├── u-dma-buf_2023-07-10.pdf
+│   │   │   │   │   │   │       ├── udmabuf-master.zip
+│   │   │   │   │   │   │       └── u-dma-buf_test.c
+│   │   │   │   │   │   ├── buildroot-文件系统修改
+│   │   │   │   │   │   │   ├── buildroot升级三方库.pdf
+│   │   │   │   │   │   │   ├── dhcp
+│   │   │   │   │   │   │   │   └── PSOC通过DHCP获取IP-定制buildroot.pdf
+│   │   │   │   │   │   │   ├── nologin
+│   │   │   │   │   │   │   │   └── readme-nologin.txt
+│   │   │   │   │   │   │   ├── qt-demo
+│   │   │   │   │   │   │   │   ├── dl.tar.gz
+│   │   │   │   │   │   │   │   ├── FMQL_基于linux的QT开发环境搭建V1_2.pdf
+│   │   │   │   │   │   │   │   ├── fmsh.tar.gz
+│   │   │   │   │   │   │   │   ├── qt_demo
+│   │   │   │   │   │   │   │   └── readme.txt
+│   │   │   │   │   │   │   ├── readme-rootfs.txt
+│   │   │   │   │   │   │   ├── rootfs-21-12-15.zip
+│   │   │   │   │   │   │   ├── sftp
+│   │   │   │   │   │   │   │   └── linux下支持设备支持SFTP[安全文件传输协议]-定制buidroot.pdf
+│   │   │   │   │   │   │   ├── vsftp
+│   │   │   │   │   │   │   │   ├── readme-vsftp.txt
+│   │   │   │   │   │   │   │   └── vsftpd.conf
+│   │   │   │   │   │   │   ├── watchdog
+│   │   │   │   │   │   │   │   ├── image.ub
+│   │   │   │   │   │   │   │   ├── readme-watchdog.txt
+│   │   │   │   │   │   │   │   └── rootfs.cpio.gz
+│   │   │   │   │   │   │   ├── 启动脚本
+│   │   │   │   │   │   │   │   ├── readme-启动脚本.txt
+│   │   │   │   │   │   │   │   └── S90mmcsh
+│   │   │   │   │   │   │   └── 网卡配置
+│   │   │   │   │   │   │       └── readme-网卡.txt
+│   │   │   │   │   │   ├── device-tree-overlay
+│   │   │   │   │   │   │   ├── dto_v1.1.zip
+│   │   │   │   │   │   │   └── fmql45-devicetree-overlay使用说明_v1.1.pdf
+│   │   │   │   │   │   ├── ethernet相关
+│   │   │   │   │   │   │   ├── 20210816-axi-ethernet-patch
+│   │   │   │   │   │   │   │   └── FMQL-Linux-SDK-20210816和20201022_AXI_Ethernet补丁使用说明v1.1.pdf
+│   │   │   │   │   │   │   ├── axi-ethernet
+│   │   │   │   │   │   │   │   ├── AXI_Ethernet出sgmii测试_V2.0.pdf
+│   │   │   │   │   │   │   │   └── AXI_Ethernet出sgmii调试要点记录.pdf
+│   │   │   │   │   │   │   ├── bcm5396相关调试文档
+│   │   │   │   │   │   │   │   ├── PSOC与JEM5396间SGMII网络调试总结-20230302.pdf
+│   │   │   │   │   │   │   │   ├── PSOC与JEM5396间SGMII网络调试总结-20230302-u-boot-add-cmd
+│   │   │   │   │   │   │   │   │   ├── fmql-20230227-add-spi_5396-cmd.tar.bz2
+│   │   │   │   │   │   │   │   │   └── fmqlmp-20230207-add-spi_5396-cmd.tar.bz2
+│   │   │   │   │   │   │   │   ├── readme-spi-bcm.txt
+│   │   │   │   │   │   │   │   ├── source_files.zip
+│   │   │   │   │   │   │   │   └── uboot里移植bcm5396初始化代码-v1.0.pdf
+│   │   │   │   │   │   │   ├── FMQL45GMAC组播配置要点-v1.1.pdf
+│   │   │   │   │   │   │   ├── FMQL网络调试.pptx
+│   │   │   │   │   │   │   ├── linux-net-multicast
+│   │   │   │   │   │   │   │   ├── arm_client_mc
+│   │   │   │   │   │   │   │   ├── arm_server_mc
+│   │   │   │   │   │   │   │   ├── client_mc.c
+│   │   │   │   │   │   │   │   ├── linux-net-multicast.pdf
+│   │   │   │   │   │   │   │   └── server_mc.c
+│   │   │   │   │   │   │   ├── linux-网络-多网口冗余bond使用说明
+│   │   │   │   │   │   │   │   └── linux之bond实现多网口热备.pdf
+│   │   │   │   │   │   │   ├── 以太网phy驱动
+│   │   │   │   │   │   │   │   ├── Linux&uboot下YT8511网络PHY驱动移植-fmsh-port.zip
+│   │   │   │   │   │   │   │   ├── Linux&u-boot下YT8511网络PHY驱动移植-v1.0.pdf
+│   │   │   │   │   │   │   │   ├── Ps_gmac_Fixed-link_phy的简单分析_v1.2.pdf
+│   │   │   │   │   │   │   │   └── 盛科sk21101驱动及手册.zip
+│   │   │   │   │   │   │   └── 网口调试指南-补充.pdf
+│   │   │   │   │   │   ├── FMQL_Linux_SDK虚拟机安装方法示例v1.6.pdf
+│   │   │   │   │   │   ├── gpio相关
+│   │   │   │   │   │   │   ├── axi-gpio
+│   │   │   │   │   │   │   │   ├── axi-gpio-key
+│   │   │   │   │   │   │   │   │   ├── debug-axi-gpio-key.txt
+│   │   │   │   │   │   │   │   │   └── DeviceTree.zip
+│   │   │   │   │   │   │   │   └── gpio-xilinx.c
+│   │   │   │   │   │   │   ├── linux下gpio编号确定方法及使用方法_v1.0.pdf
+│   │   │   │   │   │   │   ├── ps-gpio-external-interrupt
+│   │   │   │   │   │   │   │   ├── linux下gpio中断.zip
+│   │   │   │   │   │   │   │   └── readme.txt
+│   │   │   │   │   │   │   └── psoc-fmql20-gpio-interrupt
+│   │   │   │   │   │   │       └── linux系统下PSOC中断功能测试_v1.0.docx
+│   │   │   │   │   │   ├── HP-re-enable
+│   │   │   │   │   │   │   ├── 20200304-HP-patches
+│   │   │   │   │   │   │   │   ├── 0001-fix-devcfg-fix-HP-interface-issue-after-reconfigure-from20200304.patch
+│   │   │   │   │   │   │   │   ├── fix-HP-interface-issue-after-reconfigure-u-boot-from20200304.patch
+│   │   │   │   │   │   │   │   └── readme-devcfg.txt
+│   │   │   │   │   │   │   ├── config_debug_bit.sh
+│   │   │   │   │   │   │   ├── fmql45开发板linux在线加载bit和ps联合调试说明-v1.1.pdf
+│   │   │   │   │   │   │   ├── pl_access_tool_hp_re_enable
+│   │   │   │   │   │   │   ├── pl_access_tool_hp_re_enable.c
+│   │   │   │   │   │   │   └── readme-hp-re-enable.txt
+│   │   │   │   │   │   ├── jlink-load-uboot
+│   │   │   │   │   │   │   ├── JLink_Windows_V672.zip
+│   │   │   │   │   │   │   ├── u-boot-jlink-jtag-load
+│   │   │   │   │   │   │   │   ├── fsbl.bin
+│   │   │   │   │   │   │   │   ├── qspi_jlink_exe_DDR_uart.bat
+│   │   │   │   │   │   │   │   ├── qspi_jlink_exe_ocm_uart_CommandFile.jlink
+│   │   │   │   │   │   │   │   ├── readme.txt
+│   │   │   │   │   │   │   │   └── u-boot.bin
+│   │   │   │   │   │   │   └── 启动vx-uboot-linux
+│   │   │   │   │   │   │       ├── JLINK_commander_使用说明-20220620.rar
+│   │   │   │   │   │   │       └── JLINK_commander使用说明v1.2-20220620.pdf
+│   │   │   │   │   │   ├── linkpack
+│   │   │   │   │   │   │   ├── build.rar
+│   │   │   │   │   │   │   └── PSOC实现Linpack测试-v1.0.pdf
+│   │   │   │   │   │   ├── linux-amp
+│   │   │   │   │   │   │   ├── 06_IAR调试AMP操作说明-理论说明-v1.7.pdf
+│   │   │   │   │   │   │   ├── linux+freertos双系统调试记录-v1.1.pdf
+│   │   │   │   │   │   │   ├── linux_pl_lwip_amp-v1.0.pdf
+│   │   │   │   │   │   │   ├── linux+单双freertos调试记录-v1.2.pdf
+│   │   │   │   │   │   │   └── Linux_裸跑双系统Scu数据共享_v1.0.pdf
+│   │   │   │   │   │   ├── linux-emmc使用入门
+│   │   │   │   │   │   │   └── EMMC扩展QSPI_Flash启动存储案例_v1.0.pdf
+│   │   │   │   │   │   ├── linux-fclk
+│   │   │   │   │   │   │   └── fclk-linux-动态管理分析-v1.2.pdf
+│   │   │   │   │   │   ├── linux-fpga
+│   │   │   │   │   │   │   ├── 01_PSOC_PR_Demo工程演示-v1.0.pdf
+│   │   │   │   │   │   │   ├── 02_psoc_pr_demo.zip
+│   │   │   │   │   │   │   └── readme-PR-新版本说明.txt
+│   │   │   │   │   │   ├── linux-i2c
+│   │   │   │   │   │   │   ├── i2c-master-slave动态切换
+│   │   │   │   │   │   │   │   ├── linux-i2c-master-slave-动态切换-v1.0.pdf
+│   │   │   │   │   │   │   │   └── linux-std-i2c-ql45-add-fix-for-compile.rar
+│   │   │   │   │   │   │   └── 基于大黄蜂实现GPIO_模拟I2C功能-v1.0.pdf
+│   │   │   │   │   │   ├── linux-ps-uart-baud
+│   │   │   │   │   │   │   ├── 8250_port.c
+│   │   │   │   │   │   │   └── readme-baud.txt
+│   │   │   │   │   │   ├── linux-qspi
+│   │   │   │   │   │   │   ├── jffs2-flashed-image-26M
+│   │   │   │   │   │   │   │   ├── BOOT.bin
+│   │   │   │   │   │   │   │   ├── image.ub
+│   │   │   │   │   │   │   │   ├── readme.txt
+│   │   │   │   │   │   │   │   └── rootfs.img
+│   │   │   │   │   │   │   ├── jffs2调试分享
+│   │   │   │   │   │   │   │   ├── psoc_linux_qspi_jffs2调试案例分享_v1.0.pdf
+│   │   │   │   │   │   │   │   └── spi-nor-n25q256.c
+│   │   │   │   │   │   │   ├── jfm25q256注意事项-v1.9.pdf
+│   │   │   │   │   │   │   └── 两片qspi_flash并行测试v1.0.pdf
+│   │   │   │   │   │   ├── linux-spi
+│   │   │   │   │   │   │   └── spi-linux-baremetal-mio-emio-v1.3.pdf
+│   │   │   │   │   │   ├── linux-suspend
+│   │   │   │   │   │   │   ├── Linux电源管理功能使用说明.pdf
+│   │   │   │   │   │   │   └── Linux_电源管理功能测试情况说明-v1.0.pdf
+│   │   │   │   │   │   ├── linux-uart
+│   │   │   │   │   │   │   ├── linux-uart-app
+│   │   │   │   │   │   │   │   ├── readme-serial-tty.txt
+│   │   │   │   │   │   │   │   └── uart_test.c
+│   │   │   │   │   │   │   └── UART的使用问题.pdf
+│   │   │   │   │   │   ├── linux-xadc
+│   │   │   │   │   │   │   ├── xadc-linux-v2.2.pdf
+│   │   │   │   │   │   │   └── xadc-v1系列（不推荐了）
+│   │   │   │   │   │   │       └── linux-xadc-v3.rar
+│   │   │   │   │   │   ├── linux内核启动死机排查
+│   │   │   │   │   │   │   └── Linux内核启动异常-v1.0.pdf
+│   │   │   │   │   │   ├── linux应用程序调试
+│   │   │   │   │   │   │   ├── petalinux-zc706-tcf-agent
+│   │   │   │   │   │   │   │   └── tcf-agent
+│   │   │   │   │   │   │   ├── prebuilt_linux_app_debug_rootfs.zip
+│   │   │   │   │   │   │   ├── readme-linux应用程序调试.txt
+│   │   │   │   │   │   │   ├── S55tcf-agent
+│   │   │   │   │   │   │   ├── tcf-agent-1.7.0
+│   │   │   │   │   │   │   │   └── agent
+│   │   │   │   │   │   │   └── 引用动态库设置和在线调试-v2.0.pdf
+│   │   │   │   │   │   ├── opencv-4.40移植
+│   │   │   │   │   │   │   └── opencv4.40交叉编译笔记.pdf
+│   │   │   │   │   │   ├── patches-for-bsp20220223-bsp解压必须先打补丁
+│   │   │   │   │   │   │   ├── bsp提取方法和patch简介.png
+│   │   │   │   │   │   │   └── readme.txt
+│   │   │   │   │   │   ├── pl设备树编译出错一个案例
+│   │   │   │   │   │   │   ├── readme.txt
+│   │   │   │   │   │   │   ├── test-bram-external-frequency.hdf
+│   │   │   │   │   │   │   ├── 应急处理方法
+│   │   │   │   │   │   │   │   ├── DeviceTree
+│   │   │   │   │   │   │   │   │   └── FM_QL_hw_platform
+│   │   │   │   │   │   │   │   │       ├── ps_init.c
+│   │   │   │   │   │   │   │   │       ├── ps_init.h
+│   │   │   │   │   │   │   │   │       └── system-top.dts
+│   │   │   │   │   │   │   │   ├── hdf生成pl.dtsi编译报错的一个案例分析-v1.0.pdf
+│   │   │   │   │   │   │   │   ├── pl.dtsi
+│   │   │   │   │   │   │   │   └── system-user.dtsi
+│   │   │   │   │   │   │   └── 脚本修复的方法
+│   │   │   │   │   │   │       ├── get_pldts.sh
+│   │   │   │   │   │   │       └── PL侧设备树包含特殊数据类型的处理.pdf
+│   │   │   │   │   │   ├── rt-patch
+│   │   │   │   │   │   │   ├── patch-4.14.59-rt37.patch.gz
+│   │   │   │   │   │   │   ├── readme-rt-patch.txt
+│   │   │   │   │   │   │   ├── RT_PATCH测试-v1.2.pdf
+│   │   │   │   │   │   │   ├── usleep时延验证-v1.1.pdf
+│   │   │   │   │   │   │   └── usleep测试代码
+│   │   │   │   │   │   │       ├── usleeptest
+│   │   │   │   │   │   │       └── usleep.zip
+│   │   │   │   │   │   ├── u-boot用法
+│   │   │   │   │   │   │   └── u-boot常用命令详解_v1_0.pdf
+│   │   │   │   │   │   ├── 关于FCLKRESET在裸跑bsp和linux_bsp下使能的说明.pdf
+│   │   │   │   │   │   └── 基于FMQL的XVC使用.pdf
+│   │   │   │   │   ├── pl调试文档
+│   │   │   │   │   │   ├── axi-canfd
+│   │   │   │   │   │   │   ├── Canfd_IP核在裸机下测试-v1.0.pdf
+│   │   │   │   │   │   │   ├── pg223-canfd-v2.pdf
+│   │   │   │   │   │   │   ├── pg223-canfd-v3.pdf
+│   │   │   │   │   │   │   ├── PSOC支持CanFd测试_V2.1.pdf
+│   │   │   │   │   │   │   └── xilinx_can.c
+│   │   │   │   │   │   ├── axi-canfd.rar
+│   │   │   │   │   │   ├── AXI_GPIO中断例子.pdf
+│   │   │   │   │   │   ├── FMQL45Demo板AXI_UARTLITE调试记录v1.2.pdf
+│   │   │   │   │   │   ├── FMQL45的IBERT核调测要点_V1.1.pdf
+│   │   │   │   │   │   ├── fmql_nvme基于linux应用V1_0.pdf
+│   │   │   │   │   │   ├── fmql_pl_pcie_rc.pdf
+│   │   │   │   │   │   ├── hdmi-baremetal
+│   │   │   │   │   │   │   ├── HDMI裸机工程移植及测试.pdf
+│   │   │   │   │   │   │   └── J-LINK_IAR调试过程中出现CPU_is_not_halted,Abort_debug_session.pdf
+│   │   │   │   │   │   ├── linux-AXI-16550测试例子.pdf
+│   │   │   │   │   │   ├── linux-axi-intc
+│   │   │   │   │   │   │   ├── （bumblebee）Linux下axi-intc驱动-v2.0.pdf
+│   │   │   │   │   │   │   └── pg099-axi-intc-v4.1.pdf
+│   │   │   │   │   │   ├── linux下gmii2rgmii-v1.4.pdf
+│   │   │   │   │   │   ├── PSOC_GPHP问题调试经验总结-V1.0.pdf
+│   │   │   │   │   │   ├── 关于FCLKRESET在裸跑bsp和linux_bsp下使能的说明.pdf
+│   │   │   │   │   │   └── 裸跑-AXI-16550测试例子.pdf
+│   │   │   │   │   ├── psoc高低温checklist
+│   │   │   │   │   │   ├── fsbl加入分区数据checksum的方法.pdf
+│   │   │   │   │   │   └── PSOC高低温下PS串口无打印或者部分打印排查分析checklist.pdf
+│   │   │   │   │   ├── 复旦微PSOC平台QSPI_FLASH_FAQ汇总_20230427_v1.pdf
+│   │   │   │   │   ├── 安全启动调试文档
+│   │   │   │   │   │   ├── PSOC安全启动案例-陈亮.pdf
+│   │   │   │   │   │   └── 复旦微PSOC产品安全启动案_2022_0517.pdf
+│   │   │   │   │   ├── 汇总文档更新记录.txt
+│   │   │   │   │   ├── 烧写和IAR在线反复烧写和调试裸跑应用程序
+│   │   │   │   │   │   ├── 推荐的最新方法
+│   │   │   │   │   │   │   ├── jlink使用mac脚本反复调试ps
+│   │   │   │   │   │   │   │   ├── cstartup.s
+│   │   │   │   │   │   │   │   ├── init.mac
+│   │   │   │   │   │   │   │   └── jlink使用mac脚本反复调试ps.pdf
+│   │   │   │   │   │   │   └── 反复调试_procise固化fsbl
+│   │   │   │   │   │   │       ├── procise反复固化flash教程-v.1.0.pdf
+│   │   │   │   │   │   │       ├── program_flash_fsbl（新版本20220622以后得procise已经不需要替换了）
+│   │   │   │   │   │   │       │   └── FSBL_fmql_a7_qspi_06_22_1240.out
+│   │   │   │   │   │   │       ├── readme.txt
+│   │   │   │   │   │   │       ├── software复位反复调试CPU程序-v1.0.pdf
+│   │   │   │   │   │   │       └── system_top_platform
+│   │   │   │   │   │   │           ├── FM_QL_bsp
+│   │   │   │   │   │   │           │   ├── bootloader
+│   │   │   │   │   │   │           │   │   ├── cstartup.s
+│   │   │   │   │   │   │           │   │   ├── exception_handler.c
+│   │   │   │   │   │   │           │   │   └── exception_handler.h
+│   │   │   │   │   │   │           │   └── libsrc
+│   │   │   │   │   │   │           │       └── gicps_v1_0
+│   │   │   │   │   │   │           │           └── fmsh_gic.c
+│   │   │   │   │   │   │           └── FreeRTOS
+│   │   │   │   │   │   │               └── Demo
+│   │   │   │   │   │   │                   └── RTOSDemo
+│   │   │   │   │   │   │                       └── main.c
+│   │   │   │   │   │   ├── 独立模式flash烧写和IAR反复调试app测试-v1.2.pdf
+│   │   │   │   │   │   ├── 独立模式qspi启动调试方法_调试在线下载bit.pdf
+│   │   │   │   │   │   └── 级联模式flash烧写和IAR反复调试app测试-v1.3.pdf
+│   │   │   │   │   └── 裸跑-faq汇总相关补充文档
+│   │   │   │   │       ├── amp
+│   │   │   │   │       │   ├── 06_IAR调试AMP操作说明-理论说明-v1.7.pdf
+│   │   │   │   │       │   ├── a7_ddr_fix_resethandler.icf
+│   │   │   │   │       │   ├── amp_bare_metal_ddr-v1.0-实际操作.pdf
+│   │   │   │   │       │   ├── amp-IAR-Ijet-configuration-v1.5.pdf
+│   │   │   │   │       │   ├── amp多核同步及数据共享初步研究-v1.0.pdf
+│   │   │   │   │       │   ├── cpu0启动cpu1方法.pdf
+│   │   │   │   │       │   ├── fmsh_psoc.ProbeConfig
+│   │   │   │   │       │   ├── IAR_debug调试两个核-v1.1.pdf
+│   │   │   │   │       │   ├── IAR里A7的页表修改DDR大小的方法_V1.0.pdf
+│   │   │   │   │       │   ├── i-jet仿真器使用说明.pdf
+│   │   │   │   │       │   ├── 使用I-jet进行4核在线调试-v1.1.pdf
+│   │   │   │   │       │   ├── 如何升级amp工程-v1.0.pdf
+│   │   │   │   │       │   ├── 新版PSOC独立模式I-jet调试说明.pdf
+│   │   │   │   │       │   └── 裸机多核移植-amp-demo-v1.1.pdf
+│   │   │   │   │       ├── armv7架构相关
+│   │   │   │   │       │   ├── cortex-a7使用cache注意事项.pdf
+│   │   │   │   │       │   ├── IAR演示arm非对齐访问-v1.2.pdf
+│   │   │   │   │       │   ├── IAR里A7的页表修改DDR大小的方法_V1.0.pdf
+│   │   │   │   │       │   └── 页表属性说明
+│   │   │   │   │       │       ├── cpu1页表基本概念和关闭L2_cache.pdf
+│   │   │   │   │       │       └── readme.txt
+│   │   │   │   │       ├── baremetal_app_shell
+│   │   │   │   │       │   └── psoc裸跑串口shell命令行移植说明.pdf
+│   │   │   │   │       ├── can
+│   │   │   │   │       │   ├── can过滤规则.pdf
+│   │   │   │   │       │   ├── fmsh_can_example_real_hardware.c
+│   │   │   │   │       │   └── PeripheralTest.c
+│   │   │   │   │       ├── clock
+│   │   │   │   │       │   ├── FCLK_PLL计算-v1.0.pdf
+│   │   │   │   │       │   ├── ql100（ql45类似）_sdmmc时钟计算_20250923193345.pdf
+│   │   │   │   │       │   └── ql45_CPU主频和DDR频率计算.pdf
+│   │   │   │   │       ├── ddr-less
+│   │   │   │   │       │   ├── non-xip
+│   │   │   │   │       │   │   ├── fsbl在没有ddr时的OCM空间优化_v1.0.pdf
+│   │   │   │   │       │   │   └── 利用二级boot实现裸机程序运行在AXI_SRAM的说明-v1.1.pdf
+│   │   │   │   │       │   └── xip
+│   │   │   │   │       │       └── XIP模式启动说明-v1.0.pdf
+│   │   │   │   │       ├── flashloader_Buglist&错误排查手册（FMQL系列）.pdf
+│   │   │   │   │       ├── fpga-load
+│   │   │   │   │       │   └── PSOC_bit加载异常汇总-v1.0.pdf
+│   │   │   │   │       ├── gmac-lwip
+│   │   │   │   │       │   ├── axi-ethernet
+│   │   │   │   │       │   │   ├── AXI_Ethernet在裸机下的LWIP移植v2.pdf
+│   │   │   │   │       │   │   └── axi_ethernet裸跑LWIP移植过程补充说明参考-v1.0.pdf
+│   │   │   │   │       │   ├── FMQL45GMAC组播配置要点-v1.1.pdf
+│   │   │   │   │       │   ├── FMQL_LWIP说明文档.pdf
+│   │   │   │   │       │   ├── FMQL网络调试.pptx
+│   │   │   │   │       │   ├── lwip双网口适配修改说明-v1.2.pdf
+│   │   │   │   │       │   ├── LWIP支持收发UDP组播报文修改-v1.0.pdf
+│   │   │   │   │       │   ├── SocketTest-网络测试工具.zip
+│   │   │   │   │       │   ├── 基于UDP的网络升级bit和app的demo.pdf
+│   │   │   │   │       │   ├── 新板卡硬件网卡测试方法-v1.1.pdf
+│   │   │   │   │       │   ├── 网络在线升级版本工程说明文档-v2.pdf
+│   │   │   │   │       │   ├── 裸机实现FTP下载及测试说明-V1.0.pdf
+│   │   │   │   │       │   └── 裸跑app跳转需要注意的事项_参考成熟的uboot做法
+│   │   │   │   │       │       └── uboot跳转linux前对现场处理的说明.pdf
+│   │   │   │   │       ├── i2c
+│   │   │   │   │       │   ├── FMQL45Demo板EMIO_I2C调试记录V1.3.pdf
+│   │   │   │   │       │   └── 关于I2C的SCL高低电平周期数参数配置的说明V1.1.pdf
+│   │   │   │   │       ├── IAR-使用文档
+│   │   │   │   │       │   ├── FMQL45_IAR下驱动库的创建和使用_V1.1.pdf
+│   │   │   │   │       │   ├── IAR-8.11.2-cpp测试说明_v1.0.pdf
+│   │   │   │   │       │   ├── IAR下app的静态和动态堆栈分析方法_v1.0.pdf
+│   │   │   │   │       │   ├── IAR修改app工程名操作步骤_v1.0.pdf
+│   │   │   │   │       │   ├── IAR如何连接调试固化后运行的程序-v1.1.pdf
+│   │   │   │   │       │   ├── IAR的C代码获取链接脚本icf段的开始地址、结束地址及大小.pdf
+│   │   │   │   │       │   ├── IAR监控内存的方法-V1.1.pdf
+│   │   │   │   │       │   ├── IAR裸跑程序运行在DDR上调试步骤-v1.4.pdf
+│   │   │   │   │       │   ├── IAR调试PSOC-JTAG_Chain配置说明.pdf
+│   │   │   │   │       │   ├── IAR里A7的页表修改DDR大小的方法_V1.0.pdf
+│   │   │   │   │       │   └── 工程中定义未初始化大数组导致启动时间较长的问题-v1.0.pdf
+│   │   │   │   │       ├── icf
+│   │   │   │   │       │   ├── HelloWorld.zip
+│   │   │   │   │       │   ├── readme-icf.txt
+│   │   │   │   │       │   └── 如何把代码数据放到高128KB的OCM例子.png
+│   │   │   │   │       ├── jtag独立模式使用ila说明文档
+│   │   │   │   │       │   ├── 新版PSOC独立模式I-jet调试说明.pdf
+│   │   │   │   │       │   ├── 新版本psoc的fsbl级联切独立的说明和代码
+│   │   │   │   │       │   │   ├── 新版本FMQL45T900、JFMQL20芯片JTAG独立模式切换方法说明_v3.0_20230328.pdf
+│   │   │   │   │       │   │   ├── 新版本psoc的fsbl级联切独立的说明和代码.zip
+│   │   │   │   │       │   │   └── 新版本psoc的软件切独立jtag模式重要说明-v1.4.pdf
+│   │   │   │   │       │   └── 老版本psoc独立模式用说明和demo
+│   │   │   │   │       │       ├── demo工程路径.txt
+│   │   │   │   │       │       └── 老版本fmql45和fmql10_开发板JTAG详细使用说明-v1.9.pdf
+│   │   │   │   │       ├── multiboot
+│   │   │   │   │       │   └── PSOC_MultiBoot实现简易方法-v1.0.pdf
+│   │   │   │   │       ├── pl2ps_intr_16_to_19
+│   │   │   │   │       │   └── pl2psPPI中断裸机测试验证.pdf
+│   │   │   │   │       ├── ps-dma
+│   │   │   │   │       │   └── PS_DMA测试代码的问题.pdf
+│   │   │   │   │       ├── ps-usb
+│   │   │   │   │       │   └── PSOC单板做U盘接入调试机.pdf
+│   │   │   │   │       ├── qspi
+│   │   │   │   │       │   ├── jfm25q256注意事项-v1.9.pdf
+│   │   │   │   │       │   ├── littlefs
+│   │   │   │   │       │   │   └── littleFS文件系统移植.pdf
+│   │   │   │   │       │   ├── SDK-20210819-unlock-flash.rar
+│   │   │   │   │       │   ├── 多片PSOC_JTAG级联下使用procise烧写和回读操作步骤.pdf
+│   │   │   │   │       │   ├── 如何实现PS异常挂死后系统快速恢复.pdf
+│   │   │   │   │       │   ├── 新版本PSOC对Flash-4字节地址模式和3字节地址模式下高地址段支持测试-v1.0.pdf
+│   │   │   │   │       │   └── 浅析qspi_flash的3字节和4字节地址模式.pdf
+│   │   │   │   │       ├── sd_emmc_fatfs_demo
+│   │   │   │   │       │   └── 裸机sdmmc上移植FAT32文件系统及测试说明.pdf
+│   │   │   │   │       ├── spi
+│   │   │   │   │       │   ├── fsbl移植spi驱动步骤-v1.1.pdf
+│   │   │   │   │       │   └── spi-linux-baremetal-mio-emio-v1.3.pdf
+│   │   │   │   │       ├── ttc
+│   │   │   │   │       │   └── debug-ttc-v1.1.pdf
+│   │   │   │   │       ├── 中断响应延时测试
+│   │   │   │   │       │   └── PSOC中断响应时间测试记录-v1.0.pdf
+│   │   │   │   │       ├── 中断重入demo说明
+│   │   │   │   │       │   └── 中断重入测试方法.pdf
+│   │   │   │   │       ├── 关于FCLKRESET在裸跑bsp和linux_bsp下使能的说明.pdf
+│   │   │   │   │       ├── 固件升级相关demo说明
+│   │   │   │   │       │   ├── seperately_load_bit_app
+│   │   │   │   │       │   │   └── Load_Separate说明_v4.pdf
+│   │   │   │   │       │   ├── ssbl_boot_upate_firmware_multiboot
+│   │   │   │   │       │   │   ├── readme-update-2025-8-18.txt
+│   │   │   │   │       │   │   ├── ssbl_V_2_3.rar
+│   │   │   │   │       │   │   └── SSBL_V2_3使用指南.pdf
+│   │   │   │   │       │   └── uart_update_firmware
+│   │   │   │   │       │       └── 串口在线升级固件程序demo工程及使用说明V1.3.pdf
+│   │   │   │   │       └── 裸跑启动时间测试和优化
+│   │   │   │   │           ├── fmql20启动时间优化和测试结果.pdf
+│   │   │   │   │           ├── fmql45启动时间优化和测试结果.pdf
+│   │   │   │   │           ├── 提高psoc启动速度-尝试用JFM25F128A-flash测试-包含bit流app-v1.5.pdf
+│   │   │   │   │           └── 提高psoc启动速度方案v1.2.pdf
+│   │   │   │   ├── 补充demo
+│   │   │   │   │   ├── 00_裸跑
+│   │   │   │   │   │   └── 01_裸跑app跳转需要注意的事项_参考成熟的uboot做法
+│   │   │   │   │   │       └── uboot跳转linux前对现场处理的说明.pdf
+│   │   │   │   │   ├── 01_linux
+│   │   │   │   │   │   └── 01_two_gmac_sfp_gtx_shared_clock
+│   │   │   │   │   │       ├── dual_sfp_one_gtclk.zip
+│   │   │   │   │   │       └── QL45_双GMAC出SFP_GTX共用时钟.pdf
+│   │   │   │   │   └── 02_脚本工具
+│   │   │   │   │       └── 00_bootgen-auto（自动调用bootgen打包boot.bin）.rar
+│   │   │   │   └── 裸跑-faq汇总-v1.19.pdf
+│   │   │   ├── 03_硬件设计要点说明
+│   │   │   │   ├── 00_FMQL15&20&45（新版本）原理图功能点CheckList_20250529.pdf
+│   │   │   │   ├── 00_FMQL45&10（老版本）原理图功能点CheckList_20250529.pdf
+│   │   │   │   ├── 01_JTAG级联PCB布线推荐.pdf
+│   │   │   │   ├── 02_PSOC下电时序不满足设计要求导致QSPI_Flash被误写的机理说明.pdf
+│   │   │   │   ├── 02_PSOC器件上下电设计指导-v1.0.pdf
+│   │   │   │   ├── 03_Flash支持列表（高可靠）-外发-20220307.xlsx
+│   │   │   │   ├── 03_关于PSOC_7系列_SD_EMIO_接口25MHz说明.pdf
+│   │   │   │   ├── 03_新版本FMQL45T900、JFMQL20芯片JTAG独立模式切换方法说明_v3.0_20230328.pdf
+│   │   │   │   └── 99_PSOC芯片JTAG独立模式切换方法说明_v4.0_20240124.pdf
+│   │   │   ├── 10_JFMQL10
+│   │   │   │   ├── 10_硬件资料
+│   │   │   │   │   ├── 02_Pin_delay.zip
+│   │   │   │   │   ├── 03_FMQL10S400-三维（3D）模型.STEP
+│   │   │   │   │   ├── 03_封装库.zip
+│   │   │   │   │   ├── 04_FMSH_PSOC_bsdl_all_28nm_2024_0515.zip
+│   │   │   │   │   ├── 05_FMQL_IBIS_20250305.zip
+│   │   │   │   │   └── 11_FMQL10S400-节壳热阻.pdf
+│   │   │   │   ├── 11_开发板原理图-子母板-AG101
+│   │   │   │   │   ├── PL管脚约束
+│   │   │   │   │   │   └── FMQL10_demo板管脚约束.txt
+│   │   │   │   │   ├── 丝印层
+│   │   │   │   │   │   ├── FMQL10S400核心板_silktop_bottom.pdf
+│   │   │   │   │   │   └── FMQL扩展板_silktop_bottom.pdf
+│   │   │   │   │   └── 原理图
+│   │   │   │   │       ├── FMQL10_DEMO_核心板.pdf
+│   │   │   │   │       └── FMQL_DEMO扩展板.pdf
+│   │   │   │   ├── 12_开发板裸跑工程
+│   │   │   │   ├── 13_开发板linux工程
+│   │   │   │   └── 14_开发板用户手册
+│   │   │   ├── 11_JFMQL15
+│   │   │   │   ├── 11_硬件资料
+│   │   │   │   │   ├── 02_Pin_delay_24_11_11_updated.zip
+│   │   │   │   │   ├── 03_JFMQL15T485_封装库_20240816.zip
+│   │   │   │   │   ├── 04_JFMQL15T485芯片的开发流程_2024_04_22.pdf
+│   │   │   │   │   ├── 05_FMQL_IBIS_20250305.zip
+│   │   │   │   │   └── 06_FMSH_PSOC_bsdl_all_28nm_2024_0515.zip
+│   │   │   │   ├── 12_开发板原理图
+│   │   │   │   │   ├── spiderman2.0版本SD卡相关问题说明.pdf
+│   │   │   │   │   ├── SpiderMan_V2.0_bom.xlsx
+│   │   │   │   │   ├── spiderman_原理图V2.2_20240826.pdf
+│   │   │   │   │   └── 国产器件联系方式.png
+│   │   │   │   └── 13_蜘蛛侠板（spiderman）参考工程
+│   │   │   │       ├── 02_裸跑相关
+│   │   │   │       │   ├── 01_lwip
+│   │   │   │       │   │   ├── Spidermam2.0_Lwip调试记录-v1.0.pdf
+│   │   │   │       │   │   └── Spiderman2.0_Lwip.rar
+│   │   │   │       │   ├── 02_microblaze
+│   │   │   │       │   │   ├── 7系列PSOC调试MicroBlaze完美方案之hwdef大法_V1.1.pdf
+│   │   │   │       │   │   └── spiderman_MB_pl_clk_20250427.rar
+│   │   │   │       │   └── 03_pl_ip
+│   │   │   │       │       └── 01_axi_i2c
+│   │   │   │       │           └── Axi_i2c_eeprom.rar
+│   │   │   │       ├── 03_linux相关
+│   │   │   │       │   ├── 01_ps
+│   │   │   │       │   └── 02_pl
+│   │   │   │       │       ├── 01_axi_dma
+│   │   │   │       │       │   ├── axidma-vvd.rar
+│   │   │   │       │       │   ├── axidma简化版本驱动说明.pdf
+│   │   │   │       │       │   ├── dma-proxy.rar
+│   │   │   │       │       │   └── dma-test.rar
+│   │   │   │       │       └── 02_pcie_rc_nvme
+│   │   │   │       │           ├── spiderman_nvme_240328.7z
+│   │   │   │       │           └── 蜘蛛侠板PCIE_RC_模式挂载nvme硬盘V1.1.pdf
+│   │   │   │       ├── 04_amp_demo相关
+│   │   │   │       ├── 05_linux综合测试demo
+│   │   │   │       │   ├── spiderman_02_base-20230308.rar
+│   │   │   │       │   ├── spiderman_03_axi-ethernet_20230308.rar
+│   │   │   │       │   ├── spiderman_04_miscellaneous_20230309.rar
+│   │   │   │       │   ├── spiderman_05_hdmi_2023028-hdmi-display-ok.rar
+│   │   │   │       │   └── spiderman_06_hdmi-axi-iic-20230301-hdmi-display-ok.zip
+│   │   │   │       └── 06_出厂测试镜像和测试说明
+│   │   │   │           ├── prcs-23.1-ip-patch-5.2.0-bsp-20220223
+│   │   │   │           │   ├── hdmi_BOOT.bin
+│   │   │   │           │   ├── hdmi_image.ub
+│   │   │   │           │   ├── misc_BOOT.bin
+│   │   │   │           │   └── misc_image.ub
+│   │   │   │           ├── prcs-23.2.1-ip-patch-5.3.0-bsp-20230801
+│   │   │   │           │   └── spiderman_all_in_one_20240308.7z
+│   │   │   │           └── spiderman2.0验证-v1.0.pdf
+│   │   │   ├── 12_JFMQL20
+│   │   │   │   ├── 01_硬件资料
+│   │   │   │   │   ├── 02_Pin_delay.zip
+│   │   │   │   │   ├── 03_FMQL20_封装库.zip
+│   │   │   │   │   ├── 03_JFMQL20S484-N-三维（3D）模型.STEP
+│   │   │   │   │   ├── 04_FMQL_IBIS_20250305.zip
+│   │   │   │   │   └── 05_FMSH_PSOC_bsdl_all_28nm_2024_0515.zip
+│   │   │   │   ├── 02_开发板原理图
+│   │   │   │   │   ├── 01_AG102系列子母板
+│   │   │   │   │   │   ├── Demo_FMQL20核心板_外发（AG102子卡）.pdf
+│   │   │   │   │   │   ├── FMQL_DEMO扩展板（AG102底板）.pdf
+│   │   │   │   │   │   └── PL管脚约束
+│   │   │   │   │   │       ├── FMQL20s484_demo板管脚约束_PL DDR3.ucf
+│   │   │   │   │   │       └── FMQL20s484_demo板管脚约束.txt
+│   │   │   │   │   └── 02_honeybee（小蜜蜂）原理图
+│   │   │   │   │       ├── v2.0
+│   │   │   │   │       │   ├── FMQL20S400_484_FUNCTION-底板V2.0-20231201.pdf
+│   │   │   │   │       │   ├── FMQL20S400_CORE-核心板V2.0-20240826.pdf
+│   │   │   │   │       │   └── FMQL20S484_CORE-核心板V2.0-20240826.pdf
+│   │   │   │   │       └── v3.0
+│   │   │   │   │           ├── HoneyBee_FMQL20S400_Core_V3.0.pdf
+│   │   │   │   │           ├── HoneyBee_FMQL20S400_Core_V3.0.xlsx
+│   │   │   │   │           ├── HoneyBee_FMQL20S484_Core_V3.0.pdf
+│   │   │   │   │           ├── HoneyBee_FMQL20S484_Core_V3.0.xlsx
+│   │   │   │   │           ├── HoneyBee_Function_V3.0.pdf
+│   │   │   │   │           ├── HoneyBee_Function_V3.0.xlsx
+│   │   │   │   │           └── 国产器件联系方式.png
+│   │   │   │   ├── 03_小蜜蜂（honeybee）7020Demo板
+│   │   │   │   │   ├── 02_484封装-linux_demo
+│   │   │   │   │   │   ├── honeybee_04_base_gmac0_phy2_sgmii_over_lvds_20231219.rar
+│   │   │   │   │   │   ├── honeybee_99_all_in_one_20231218.rar
+│   │   │   │   │   │   └── readme-honeybee_99_all_in_one_20231218_.txt
+│   │   │   │   │   └── 03_484封装-裸跑_freertos_demo
+│   │   │   │   │       ├── 01_裸跑
+│   │   │   │   │       └── 02_freertos
+│   │   │   │   │           ├── HoneyBee_FreeRTOS_gmac0测试.pdf
+│   │   │   │   │           └── HoneyBee_FreeRTOS_Lwip_demo2.rar
+│   │   │   │   └── 04_AG系列ql20子母板
+│   │   │   │       ├── 01_裸跑
+│   │   │   │       └── 02_linux
+│   │   │   │           ├── 01_xenomai移植和测试
+│   │   │   │           │   ├── bin.zip
+│   │   │   │           │   ├── Linux下xenomai的应用（基于7020）.pdf
+│   │   │   │           │   ├── patch.zip
+│   │   │   │           │   ├── xenomai-3.1.zip
+│   │   │   │           │   └── xenomai_procise.rar
+│   │   │   │           ├── 02_ps
+│   │   │   │           └── 03_pl_ip
+│   │   │   │               └── 01_axi-canfd
+│   │   │   │                   ├── 20230610_CanFd.rar
+│   │   │   │                   ├── PSOC支持CanFd测试_V2.1.pdf
+│   │   │   │                   └── xilinx_can.c
+│   │   │   ├── 13_FMQL45
+│   │   │   │   ├── 10_硬件资料
+│   │   │   │   │   ├── 02_Pin_delay_FMQL45T900.zip
+│   │   │   │   │   ├── 03_FMQL45T900-三维（3D）模型.STEP
+│   │   │   │   │   ├── 03_封装库.zip
+│   │   │   │   │   ├── 04_FMSH_PSOC_bsdl_all_28nm_2024_0515.zip
+│   │   │   │   │   ├── 05_FMQL_IBIS_20250305.zip
+│   │   │   │   │   ├── 06_Pin_delay_FMQL45T676_Flighttime.rar
+│   │   │   │   │   ├── 11_FMQL45T900-节壳热阻.pdf
+│   │   │   │   │   └── 7_FMQL45T676库文件.zip
+│   │   │   │   ├── 11_开发板原理图
+│   │   │   │   │   ├── PCIE板-AG103
+│   │   │   │   │   │   ├── PL管脚约束
+│   │   │   │   │   │   │   └── FMQL45_PCIE_demo板管脚约束.xdc
+│   │   │   │   │   │   ├── 丝印层
+│   │   │   │   │   │   │   └── FMQL45T900PCIE-silktop_bottom.pdf
+│   │   │   │   │   │   └── 原理图
+│   │   │   │   │   │       └── FMQL45T900PCIE_20210917.pdf
+│   │   │   │   │   ├── 大黄蜂板-Bumblebee
+│   │   │   │   │   │   ├── 01_V1版
+│   │   │   │   │   │   │   ├── Bumblebee_v1_20220508_BOTTOM_位号图.pdf
+│   │   │   │   │   │   │   ├── Bumblebee_v1_20220508.pdf
+│   │   │   │   │   │   │   └── Bumblebee_v1_20220508_TOP_位号图.pdf
+│   │   │   │   │   │   ├── 02_V3版
+│   │   │   │   │   │   │   ├── Bumblebee_V3.0_20240826.pdf
+│   │   │   │   │   │   │   ├── BUMBLEBEE_V3.0_bom.xlsx
+│   │   │   │   │   │   │   └── 国产器件联系方式.png
+│   │   │   │   │   │   ├── 03_Bumblebee开发板硬件使用手册V1.1.pdf
+│   │   │   │   │   │   └── 注意bumblebeeV1与V3的硬件差异，J38定义不同.txt
+│   │   │   │   │   └── 子母板-AG102
+│   │   │   │   │       ├── PL管脚约束
+│   │   │   │   │       │   ├── FMQL45_demo板管脚约束_PL_DDR3.ucf
+│   │   │   │   │       │   └── FMQL45_demo板管脚约束.txt
+│   │   │   │   │       ├── 丝印层
+│   │   │   │   │       │   ├── FMQL45T900核心板_silktop_bottom.pdf
+│   │   │   │   │       │   └── FMQL扩展板_silktop_bottom.pdf
+│   │   │   │   │       └── 原理图
+│   │   │   │   │           ├── FMQL45_DEMO_核心板（AG102子卡）.pdf
+│   │   │   │   │           └── FMQL_DEMO扩展板（AG102底板）.pdf
+│   │   │   │   ├── 12_子母板（AG102）参考工程
+│   │   │   │   │   ├── 00_SD卡恢复出厂设置
+│   │   │   │   │   │   ├── FMQL45T900开发板SD卡恢复出厂设置教程.pdf
+│   │   │   │   │   │   ├── imageUSB.exe
+│   │   │   │   │   │   └── sd_image_20211214.rar
+│   │   │   │   │   ├── 01_AG102-FMQL45T900开发板用户手册_V1.3.pdf
+│   │   │   │   │   ├── 01_裸跑_Demo
+│   │   │   │   │   │   └── 01_ql45-multiboot-golden-fsbl-must-lay-in-first-16MB
+│   │   │   │   │   │       ├── FMQL45-multiboot.rar
+│   │   │   │   │   │       └── PSOC_MultiBoot实现简易方法-v1.0.pdf
+│   │   │   │   │   ├── 02_linux_Demo
+│   │   │   │   │   └── 03_amp_Demo
+│   │   │   │   │       └── 01_linux_baremetal_amp
+│   │   │   │   │           └── traditional_AMP_240401（研发提供基于研发demo板开发的）.rar
+│   │   │   │   ├── 13_大黄蜂板（bumblebee）参考工程
+│   │   │   │   │   ├── 00_Bumblebee开发板硬件使用手册参考路径.txt
+│   │   │   │   │   ├── 02_裸跑_补充demo
+│   │   │   │   │   │   ├── 00_独立jtag模式调试阶段使用demo
+│   │   │   │   │   │   │   ├── bumblebee-bram-ila使用说明-v1.0.pdf
+│   │   │   │   │   │   │   └── vvd_bram.rar
+│   │   │   │   │   │   ├── 01_gmac
+│   │   │   │   │   │   │   └── 00_lwip-tcp-udp-test-application
+│   │   │   │   │   │   │       └── lwip_tcp_udp_test.7z
+│   │   │   │   │   │   ├── 03_裸跑低功耗demo
+│   │   │   │   │   │   │   └── readme-裸跑低功耗demo.txt
+│   │   │   │   │   │   ├── 04_ps_i2c_rtc_e2prom
+│   │   │   │   │   │   │   ├── fmsh_i2c_example.c
+│   │   │   │   │   │   │   └── ps_i2c_裸跑demo简要说明.txt
+│   │   │   │   │   │   └── 99_pl-axi-ip
+│   │   │   │   │   │       ├── 01_axi-ethernet
+│   │   │   │   │   │       │   └── demo路径.txt
+│   │   │   │   │   │       ├── 02_axi_vdma
+│   │   │   │   │   │       │   └── ql45-vdma-demo.zip
+│   │   │   │   │   │       ├── 03_axi_cdma
+│   │   │   │   │   │       │   ├── mbbe_pro_axi_cdma_hp_ddr.zip
+│   │   │   │   │   │       │   └── my_bbe_vvd.xpr.zip
+│   │   │   │   │   │       └── 04_axi_16550
+│   │   │   │   │   │           ├── axi-uart_16550.zip
+│   │   │   │   │   │           ├── axi-uart_裸机回环测试.pdf
+│   │   │   │   │   │           └── pg143-axi-uart16550.pdf
+│   │   │   │   │   ├── 03_linux_补充demo
+│   │   │   │   │   │   ├── 01_ps
+│   │   │   │   │   │   │   ├── 01_bumblebee_linux_ps_gmac
+│   │   │   │   │   │   │   │   ├── 01_gpio_mdio
+│   │   │   │   │   │   │   │   │   ├── gpio模拟mdio时序.dsl
+│   │   │   │   │   │   │   │   │   ├── images.zip
+│   │   │   │   │   │   │   │   │   ├── prs_z7045_gpio_mdio.zip
+│   │   │   │   │   │   │   │   │   └── 大黄蜂linux下gpio模拟mdio.pdf
+│   │   │   │   │   │   │   │   └── 02_gmac1_sgmii_phy_utp
+│   │   │   │   │   │   │   │       ├── EMAC1使用1G2.5G_Ethernet_PCSPMA_IP出SGMII功能调试笔记-230325.pdf
+│   │   │   │   │   │   │   │       └── gmac1出Sgmii-v1.0.zip
+│   │   │   │   │   │   │   ├── 02_bumblebee_linux_qspi_ubi
+│   │   │   │   │   │   │   │   ├── build.zip
+│   │   │   │   │   │   │   │   ├── readme-ubi.txt
+│   │   │   │   │   │   │   │   ├── system-top.dts
+│   │   │   │   │   │   │   │   └── ubi测试log.txt
+│   │   │   │   │   │   │   └── 03_bumblebee_rndis_host_and_device
+│   │   │   │   │   │   │       ├── 7020ag102_usb_device_rndis_upgrade_29804_2023.2.1.zip
+│   │   │   │   │   │   │       ├── 7020image.zip
+│   │   │   │   │   │   │       ├── 7045bumblebee_host_usb_rndis_upgrade_29804_2023.2.1.zip
+│   │   │   │   │   │   │       ├── 7045image.zip
+│   │   │   │   │   │   │       ├── S50usbdevice
+│   │   │   │   │   │   │       ├── usb_device_7020.config
+│   │   │   │   │   │   │       ├── usb_host_7045.config
+│   │   │   │   │   │   │       └── USB_RNDIS.pdf
+│   │   │   │   │   │   └── 02_pl
+│   │   │   │   │   │       ├── 01_pcie_nvme_ssd
+│   │   │   │   │   │       │   ├── fmql_nvme基于linux应用V1_0.pdf
+│   │   │   │   │   │       │   ├── pcie_rc_prs.zip
+│   │   │   │   │   │       │   ├── pcie_rc_vvd_ila_0912.7z
+│   │   │   │   │   │       │   ├── PCIE_SLOT_转接板原理图.pdf
+│   │   │   │   │   │       │   └── 大黄蜂板PCIE_RC_模式挂载nvme硬盘V1.1.pdf
+│   │   │   │   │   │       ├── 02_pcie_rc_ep_base_demo
+│   │   │   │   │   │       │   ├── pcie-ep
+│   │   │   │   │   │       │   │   ├── pcie_ep.zip
+│   │   │   │   │   │       │   │   ├── pg195-pcie-dma-en-us-4.1.pdf
+│   │   │   │   │   │       │   │   ├── pg195-pcie-dma-zh-cn-4.1.pdf
+│   │   │   │   │   │       │   │   └── 基于FMQL45的PCIE_EP端学习.pdf
+│   │   │   │   │   │       │   └── pcie-rc
+│   │   │   │   │   │       │       ├── fmql_pl_pcie_rc.pdf
+│   │   │   │   │   │       │       ├── pcie_rc.zip
+│   │   │   │   │   │       │       ├── pg055-axi-bridge-pcie.pdf
+│   │   │   │   │   │       │       ├── pg195-pcie-dma-en-us-4.1.pdf
+│   │   │   │   │   │       │       └── 基于FMQL45的PCIE_RC端学习.pdf
+│   │   │   │   │   │       └── 03_bumblebee_pcie_rc_xdma
+│   │   │   │   │   │           ├── armv7_adaptation.diff
+│   │   │   │   │   │           ├── bumblebee_pcie_ep_aximm.rar
+│   │   │   │   │   │           ├── bumblebee_pcie_rc.rar
+│   │   │   │   │   │           ├── dma_ip_drivers-master-adapt_for_armv7.zip
+│   │   │   │   │   │           ├── dma_ip_drivers-master-orig.zip
+│   │   │   │   │   │           ├── PCIE_SLOT_转接板原理图.pdf
+│   │   │   │   │   │           └── 移植Linux下的XDMA驱动到大黄蜂demo板上.pdf
+│   │   │   │   │   ├── 04_linux_教程
+│   │   │   │   │   │   ├── Bumblebee开发板软件使用手册V1.2.pdf
+│   │   │   │   │   │   └── demo工程
+│   │   │   │   │   │       ├── axi_dma
+│   │   │   │   │   │       │   ├── axidma-master.tar.gz
+│   │   │   │   │   │       │   ├── Procise_axiDma.rar
+│   │   │   │   │   │       │   ├── Vivado_axiDma_loop.zip
+│   │   │   │   │   │       │   └── 测试文件.rar
+│   │   │   │   │   │       ├── axi_eth
+│   │   │   │   │   │       │   ├── Procise_axiNet.rar
+│   │   │   │   │   │       │   ├── Vivado_axiNet.rar
+│   │   │   │   │   │       │   └── 测试文件.rar
+│   │   │   │   │   │       ├── axi_gpio
+│   │   │   │   │   │       │   ├── release_led_key_intr_vvd.rar
+│   │   │   │   │   │       │   └── release_led_vvd.rar
+│   │   │   │   │   │       ├── canfd
+│   │   │   │   │   │       │   ├── mybbe_canfd.rar
+│   │   │   │   │   │       │   └── my_bbe_vvd_canfd.xpr.zip
+│   │   │   │   │   │       ├── gmii2rgmii
+│   │   │   │   │   │       │   ├── gmii2rgmii测试文件.rar
+│   │   │   │   │   │       │   ├── Procise_gmii2rgmii.rar
+│   │   │   │   │   │       │   └── Vivado_gmii2rgmii.rar
+│   │   │   │   │   │       ├── linux内核驱动移植
+│   │   │   │   │   │       │   └── AX88179_178A_LINUX_DRIVER_v1.20.0_SOURCE.tar.bz2
+│   │   │   │   │   │       ├── pcie_rc
+│   │   │   │   │   │       │   ├── fmql_nvme基于linux应用V1_0.pdf
+│   │   │   │   │   │       │   └── prj_nvme.zip
+│   │   │   │   │   │       ├── PS_can
+│   │   │   │   │   │       │   ├── linux测试代码.zip
+│   │   │   │   │   │       │   ├── procise工程t.zip
+│   │   │   │   │   │       │   └── qspi烧写镜像.zip
+│   │   │   │   │   │       ├── PS_DMA
+│   │   │   │   │   │       │   └── Dma.rar
+│   │   │   │   │   │       ├── PS_GPIO
+│   │   │   │   │   │       │   ├── image.7z
+│   │   │   │   │   │       │   ├── Procise.7z
+│   │   │   │   │   │       │   └── test.7z
+│   │   │   │   │   │       ├── PS_I2C
+│   │   │   │   │   │       │   ├── i2c_rtc.zip
+│   │   │   │   │   │       │   ├── i2c.zip
+│   │   │   │   │   │       │   ├── 普通的设备驱动模式下的EEPROM（i2c）.zip
+│   │   │   │   │   │       │   ├── 用户模式下的EEPROM（i2c）.zip
+│   │   │   │   │   │       │   └── 用户模式下的EEPROM读写测试（i2c）.zip
+│   │   │   │   │   │       ├── qspi_sdmmc
+│   │   │   │   │   │       │   └── project.rar
+│   │   │   │   │   │       ├── uart
+│   │   │   │   │   │       │   └── uartLite_vvd.zip
+│   │   │   │   │   │       ├── uboot_fpgaManager
+│   │   │   │   │   │       │   └── led.rar
+│   │   │   │   │   │       ├── uboot驱动移植
+│   │   │   │   │   │       │   └── yt_phy.c
+│   │   │   │   │   │       ├── usb_host
+│   │   │   │   │   │       │   └── Usb.rar
+│   │   │   │   │   │       ├── watch_dog
+│   │   │   │   │   │       │   └── watch_dog.zip
+│   │   │   │   │   │       └── xadc
+│   │   │   │   │   │           └── xadc.rar
+│   │   │   │   │   ├── 05_amp_demo
+│   │   │   │   │   │   └── 01_linux_baremetal_amp
+│   │   │   │   │   │       └── 01_linux_axi_eth_lwip
+│   │   │   │   │   │           ├── linux_pl_lwip_amp-v1.0.pdf
+│   │   │   │   │   │           └── linux_pl_lwip_amp_v1.0.rar
+│   │   │   │   │   ├── 06_microblaze
+│   │   │   │   │   │   ├── 7系列PSOC调试MicroBlaze完美方案之hwdef大法_V1.1.pdf
+│   │   │   │   │   │   └── bbe_MB_pl_clk_20250427.rar
+│   │   │   │   │   ├── 99_linux_综合测试demo
+│   │   │   │   │   │   ├── 00_bumblebee_v1_89_all_in_one2_v1.1-20230426.rar
+│   │   │   │   │   │   ├── 01_bumblebee_v1_12_eth1_gmii2rgmii_utp+eht2_axinet_sfp-v1.1-20230914.rar
+│   │   │   │   │   │   ├── 02_bumblebee_v1_13_eth1_pcspma_sfp+eth2_axinet_utp-20230915.rar
+│   │   │   │   │   │   ├── 03_bumblebee_v3_90_all_in_one_20240717.zip
+│   │   │   │   │   │   ├── 99_bumblebee_v1_qspi0flash_golden_image-20230420.zip
+│   │   │   │   │   │   └── 注意bumblebeeV1与V3的硬件差异，J38定义不同，PHY不同，PHY地址不同.txt
+│   │   │   │   │   ├── 大黄蜂开发板-demo列表说明-202309161338.xlsx
+│   │   │   │   │   └── 注意bumblebeeV1与V3的硬件差异，J38定义不同.txt
+│   │   │   │   └── 14_PCIE板（AG103）参考工程
+│   │   │   ├── 15_PS性能测试
+│   │   │   │   ├── benchmarks.tar.bz2
+│   │   │   │   ├── FMAP2707-FMQL系列产品-PS性能测试报告-原《FMQL系列PSOC关键特性测试报告.pdf》文档（v1.1）.pdf
+│   │   │   │   ├── hpl浮点测试环境部署补充说明.pdf
+│   │   │   │   └── PSOC_QL_ZQ_HPL浮点测试数据.pdf
+│   │   │   ├── 16_opencv库
+│   │   │   │   └── 98_opencv-lib-for-fmql（cortex-A7）.zip
+│   │   │   ├── 17_ubuntu文件系统
+│   │   │   │   ├── 99_FMQL45_大黄蜂开发板跑ubuntu18.04.docx
+│   │   │   │   └── 99_ubuntu_18.04_rootfs_ql10_to_ql45.rar
+│   │   │   ├── 20_JFMSP15
+│   │   │   │   └── 01_硬件资料
+│   │   │   │       ├── JFMSP15T485-N封装库文件.zip
+│   │   │   │       └── JFMSP15T485_pindelay.csv
+│   │   │   ├── 21_JFMSP20
+│   │   │   │   └── 01_硬件资料
+│   │   │   │       ├── JFMSP20S484-N封装库文件.zip
+│   │   │   │       └── JFMSP20S484_pindelay.csv
+│   │   │   └── 22_JFMSP45
+│   │   │       └── 01_硬件资料
+│   │   │           ├── JFMSP45T900-N封装库文件.zip
+│   │   │           └── JFMSP45T900_pindelay.csv
+│   │   ├── 02_FMQL-青龙MP系列（A53）
+│   │   │   ├── 01_基础入门教程-必看
+│   │   │   │   ├── 01_FMAP2761-FMQL智能多媒体芯片-开发平台基础教程（v1.10）-原appn601.pdf
+│   │   │   │   ├── 02_FMAP2764-FMQL智能多媒体芯片-开发平台Linux应用教程（v2.1）-原appn604.pdf
+│   │   │   │   ├── APPN604_GPU_OpenCL_LINUX_SDK_Source_Codes（已集成到20240711bsp里了）.tar.gz
+│   │   │   │   ├── FMAP2761文档配套工程-FMQL100TAI900（悟空demo板）-原appn601.zip
+│   │   │   │   ├── FMAP2761文档配套工程-FMQL100TAI900（研发demo板）-原appn601.zip
+│   │   │   │   ├── FMAP2761文档配套工程-FMQL30TAI676（研发demo板）-原appn601.zip
+│   │   │   │   ├── FMAP2762-FMQL智能多媒体芯片-PROCISE使用教程（v1.2）-原appn602.pdf
+│   │   │   │   ├── FMAP2763-FMQL智能多媒体芯片-PROCISE_from_Vivado使用教程（v1.1）-原appn603_.pdf
+│   │   │   │   ├── FMAP2764配套工程-FMQL100TAI900（悟空demo板）-原appn604.zip
+│   │   │   │   ├── FMAP2764-配套工程FMQL100TAI900（研发demo板）-原appn604.zip
+│   │   │   │   ├── FMAP2764配套工程-FMQL30TAI676（研发demo板）-原appn604.zip
+│   │   │   │   ├── FMAP2765-FMQL智能多媒体芯片-开发平台vxWorks7应用教程（v1.1）-原appn605.pdf
+│   │   │   │   ├── FMAP2766-FMQL智能多媒体芯片-开发平台FreeRTOS应用教程（v1.0）.pdf
+│   │   │   │   ├── FMAP2767-FMQL智能多媒体芯片-开发平台天脉3_OS_应用教程（v1.00）-原appn607.pdf
+│   │   │   │   ├── FMAP2767配套工程-gpu-tm3-demo-基于研发demo板-原APPN607.rar
+│   │   │   │   ├── FMAP2768-FMQL智能多媒体芯片-PS性能测试报告（v1.1）.pdf
+│   │   │   │   ├── FMAP2769-FMQL系列产品-AMP应用手册（v1.0）.pdf
+│   │   │   │   ├── FMHD2761-FMQL智能多媒体芯片-硬件开发指南（v1.1）.pdf
+│   │   │   │   ├── FMUG2774-FMQL智能多媒体芯片-软件开发指南（v1.1）.pdf
+│   │   │   │   ├── FMUG2775-FMQL智能多媒体芯片-Bootgen用户手册（v1.1）.pdf
+│   │   │   │   └── JFMQL100TAI900芯片的开发流程V03.pdf
+│   │   │   ├── 02_参考资料汇总
+│   │   │   │   ├── 00_i-jet
+│   │   │   │   │   ├── 00_JFM100TAI900-IAR自带的jtag扫链小工具使用方法_v1.1.pdf
+│   │   │   │   │   ├── 01_jfmql100tai裸机DDR空间IAR调试说明.pdf
+│   │   │   │   │   └── 02_ijet调试4核
+│   │   │   │   │       ├── 100Tai_pro_4core_amp-ijet_jtag_cascade.rar
+│   │   │   │   │       └── 在7100芯片上使用I-jet进行4核在线调试说明-v1.0.pdf
+│   │   │   │   ├── 01_amp相关
+│   │   │   │   │   ├── 01_传统linux_amp_基础demo
+│   │   │   │   │   │   └── traditional_AMP_240401（研发提供基于研发demo板开发的）.rar
+│   │   │   │   │   ├── 02_openamp
+│   │   │   │   │   │   └── OpenAMP_0801（研发提供基于研发demo板开发的）.rar
+│   │   │   │   │   └── 100TAI-amp场景-裸跑bsp的中断部分的bug-2024-02-26.pdf
+│   │   │   │   ├── 03_jlink_V12_级联jtag_ps_pl联调_固化方法
+│   │   │   │   │   ├── 00_jlink_v12购买说明.png
+│   │   │   │   │   ├── 01_ps_pl_联调使用说明
+│   │   │   │   │   │   ├── axi-uart_16550_100tai_xvcd.rar
+│   │   │   │   │   │   ├── j-link.rar
+│   │   │   │   │   │   ├── JLink_Windows_V792d_x86_64.rar
+│   │   │   │   │   │   └── 级联模式下使用Jlink实现JFMQL100T_100TAI联合调试PL和PS的操作方法.pdf
+│   │   │   │   │   ├── 02_jlink_v12_固化使用说明
+│   │   │   │   │   │   ├── flashloader_a53.mac
+│   │   │   │   │   │   ├── j-link.rar
+│   │   │   │   │   │   └── 使用Jlink固化程序到100TAI的外挂qspi_flash的操作方法.pdf
+│   │   │   │   │   └── Jlink-v12仿真器反复调试和反复固化app的注意事项补充说明-v1.1.pdf
+│   │   │   │   └── 03_jlink_v12_级联模式amp调试demo
+│   │   │   │       ├── JFMQL100T_AMP_4core_baremetal_jlink_demo.rar
+│   │   │   │       └── 使用Jlink调试JFMQL100T四核裸跑AMP的操作方法.pdf
+│   │   │   ├── 03_JFMQL100TAI
+│   │   │   │   ├── 01_硬件资料
+│   │   │   │   │   ├── 00_FMQL100T&100TAI&70TAI原理图功能点CheckList-20260124.pdf
+│   │   │   │   │   ├── 02_PSOC下电时序不满足设计要求导致QSPI_Flash被误写的机理说明.pdf
+│   │   │   │   │   ├── 02_PSOC器件上下电设计指导-v1.0.pdf
+│   │   │   │   │   ├── 03_JFMQL100T900-N-三维（3D）模型.STEP
+│   │   │   │   │   ├── 03_JFMQL100TAI900-N--三维（3D）模型.STEP
+│   │   │   │   │   ├── 03_封装库.zip
+│   │   │   │   │   ├── 07_FMSH_PSOC_bsdl_all_28nm_2024_0515.zip
+│   │   │   │   │   ├── 08_FMQL_IBIS_20250305.zip
+│   │   │   │   │   └── JFMQL100TAI-Flighttime-对外.xlsx
+│   │   │   │   ├── 02_开发板
+│   │   │   │   │   ├── 00_研发-100T开发板
+│   │   │   │   │   │   ├── 00_开发板用户手册
+│   │   │   │   │   │   │   └── FMAP2771-FMQL100TAI开发板用户手册（v1.4附原理图）-原appn606.pdf
+│   │   │   │   │   │   ├── 01_开发入门教程文档
+│   │   │   │   │   │   │   └── 裸跑和linux入门教程地址变更说明.png
+│   │   │   │   │   │   ├── 02_入门教程配套demo工程
+│   │   │   │   │   │   │   └── 裸跑和linux入门教程配套demo地址变更说明.png
+│   │   │   │   │   │   └── 03_linux_Prebuilt_Image
+│   │   │   │   │   │       ├── 20221115
+│   │   │   │   │   │       │   ├── bl31.elf
+│   │   │   │   │   │       │   ├── BOOT.bin
+│   │   │   │   │   │       │   ├── FSBL.out
+│   │   │   │   │   │       │   ├── HDMI_for_GPU&VPU
+│   │   │   │   │   │       │   │   ├── bl31.elf
+│   │   │   │   │   │       │   │   ├── BOOT.bin
+│   │   │   │   │   │       │   │   ├── Image
+│   │   │   │   │   │       │   │   ├── rootfs.cpio.gz
+│   │   │   │   │   │       │   │   ├── rootfs.tar.bz2
+│   │   │   │   │   │       │   │   ├── system-top.dtb
+│   │   │   │   │   │       │   │   ├── u-boot.bin
+│   │   │   │   │   │       │   │   ├── u-boot.elf
+│   │   │   │   │   │       │   │   └── u-rootfs
+│   │   │   │   │   │       │   ├── Image
+│   │   │   │   │   │       │   ├── image.ub
+│   │   │   │   │   │       │   ├── system-top.dtb
+│   │   │   │   │   │       │   └── u-boot.elf
+│   │   │   │   │   │       ├── 20240711
+│   │   │   │   │   │       │   ├── bl31.elf
+│   │   │   │   │   │       │   ├── BOOT.bin
+│   │   │   │   │   │       │   ├── FSBL.out
+│   │   │   │   │   │       │   ├── hdmi-demo-images-devicetrees
+│   │   │   │   │   │       │   │   ├── boot
+│   │   │   │   │   │       │   │   │   ├── bl31.elf
+│   │   │   │   │   │       │   │   │   ├── BOOT.bin
+│   │   │   │   │   │       │   │   │   ├── exdes_wrapper.bit
+│   │   │   │   │   │       │   │   │   ├── FSBL.out
+│   │   │   │   │   │       │   │   │   ├── Image
+│   │   │   │   │   │       │   │   │   ├── system-top.dtb
+│   │   │   │   │   │       │   │   │   └── u-boot.elf
+│   │   │   │   │   │       │   │   └── hw-platform
+│   │   │   │   │   │       │   │       ├── fmsh-fmqlmp.dtsi
+│   │   │   │   │   │       │   │       ├── fmsh-psoc.dtsi
+│   │   │   │   │   │       │   │       ├── skeleton.dtsi
+│   │   │   │   │   │       │   │       ├── system-top.dtb
+│   │   │   │   │   │       │   │       ├── system-top.dts
+│   │   │   │   │   │       │   │       └── system-user.dtsi
+│   │   │   │   │   │       │   ├── Image
+│   │   │   │   │   │       │   ├── image.ub
+│   │   │   │   │   │       │   ├── output.bif
+│   │   │   │   │   │       │   ├── rootfs.cpio.gz
+│   │   │   │   │   │       │   ├── rootfs.tar.bz2
+│   │   │   │   │   │       │   ├── system-top.dtb
+│   │   │   │   │   │       │   ├── system-top-onlyread.dts
+│   │   │   │   │   │       │   ├── u-boot.bin
+│   │   │   │   │   │       │   ├── u-boot.elf
+│   │   │   │   │   │       │   └── u-rootfs
+│   │   │   │   │   │       └── 20250408
+│   │   │   │   │   │           ├── bl31.elf
+│   │   │   │   │   │           ├── BOOT.bin
+│   │   │   │   │   │           ├── FSBL.out
+│   │   │   │   │   │           ├── Image
+│   │   │   │   │   │           ├── image.ub
+│   │   │   │   │   │           ├── output.bif
+│   │   │   │   │   │           ├── rootfs.cpio.gz
+│   │   │   │   │   │           ├── rootfs.tar.bz2
+│   │   │   │   │   │           ├── system-top.dtb
+│   │   │   │   │   │           ├── system-top-onlyread.dts
+│   │   │   │   │   │           ├── u-boot.bin
+│   │   │   │   │   │           ├── u-boot.elf
+│   │   │   │   │   │           └── u-rootfs
+│   │   │   │   │   └── 01_悟空-wukong
+│   │   │   │   │       ├── 00_原理图
+│   │   │   │   │       │   ├── adb.pdf
+│   │   │   │   │       │   ├── adt.pdf
+│   │   │   │   │       │   ├── JFMQL100TAI_WUKONG_V04.pdf
+│   │   │   │   │       │   └── 版本更新记录.txt
+│   │   │   │   │       ├── 01_wukong_PL管脚约束文件
+│   │   │   │   │       │   ├── hdmi_sdi.xdc
+│   │   │   │   │       │   └── mig_7series_wukong.xdc
+│   │   │   │   │       ├── 02_CAD结构图纸
+│   │   │   │   │       │   └── JFMQL100TAI_166_20230401_dxf.zip
+│   │   │   │   │       ├── 03_开发板用户手册
+│   │   │   │   │       │   └── Wukong开发板硬件使用手册V1.0.pdf
+│   │   │   │   │       ├── 04_裸跑和linux-demo
+│   │   │   │   │       │   ├── 01_裸跑demo
+│   │   │   │   │       │   │   ├── 01_ps外设相关
+│   │   │   │   │       │   │   │   ├── 00_裸跑使用DDR用法说明
+│   │   │   │   │       │   │   │   │   └── jfmql100tai裸机DDR空间IAR调试说明.pdf
+│   │   │   │   │       │   │   │   ├── 01_裸跑app固定启动（startup）地址
+│   │   │   │   │       │   │   │   │   └── FMQL100T900固定裸跑应用入口地址.pdf
+│   │   │   │   │       │   │   │   ├── 02_gmac
+│   │   │   │   │       │   │   │   │   ├── 01_lwip
+│   │   │   │   │       │   │   │   │   │   ├── readme-wk-lwip-v3.1.pdf
+│   │   │   │   │       │   │   │   │   │   └── wukong-lwip-v3.1.rar
+│   │   │   │   │       │   │   │   │   └── 02_freertos+lwip
+│   │   │   │   │       │   │   │   │       ├── readme_freertos_lwip.txt
+│   │   │   │   │       │   │   │   │       └── wukong-lwip-freertos-v1.0.rar
+│   │   │   │   │       │   │   │   ├── 03_appn601_2_4_demo_port
+│   │   │   │   │       │   │   │   │   ├── appn601-2.4-wk.txt
+│   │   │   │   │       │   │   │   │   ├── ps_axi_led_ila.zip
+│   │   │   │   │       │   │   │   │   ├── ps.zip
+│   │   │   │   │       │   │   │   │   └── vivado_tcl
+│   │   │   │   │       │   │   │   │       └── ps_axi_led_ila.tcl
+│   │   │   │   │       │   │   │   └── 04_100t_ssbl
+│   │   │   │   │       │   │   │       ├── ssbl_v1（old）
+│   │   │   │   │       │   │   │       │   ├── 100t-ssbl-readme-v1.1.txt
+│   │   │   │   │       │   │   │       │   ├── ssbl_test.rar
+│   │   │   │   │       │   │   │       │   └── SSBL_V1_1使用指南_A53.pdf
+│   │   │   │   │       │   │   │       └── ssbl_v2
+│   │   │   │   │       │   │   │           ├── 100t-ssbl-readme-v2.txt
+│   │   │   │   │       │   │   │           ├── ssbl_2_0_A53.zip
+│   │   │   │   │       │   │   │           └── SSBL_V2_0使用指南_A53.pdf
+│   │   │   │   │       │   │   ├── 02_pl外设相关
+│   │   │   │   │       │   │   │   ├── 01_mixer
+│   │   │   │   │       │   │   │   │   ├── readme-mixer.txt
+│   │   │   │   │       │   │   │   │   └── test_mixer.7z
+│   │   │   │   │       │   │   │   ├── 02_vpss_csc
+│   │   │   │   │       │   │   │   │   ├── readme-vpss_csc.txt
+│   │   │   │   │       │   │   │   │   └── test_mixer_csc.7z
+│   │   │   │   │       │   │   │   ├── 03_vpss_scaler
+│   │   │   │   │       │   │   │   │   ├── readme_vpss_scaler.txt
+│   │   │   │   │       │   │   │   │   └── test_vpss_scaler.7z
+│   │   │   │   │       │   │   │   ├── 04_PL_LED
+│   │   │   │   │       │   │   │   │   └── PL_LED.rar
+│   │   │   │   │       │   │   │   └── 05_PL_DDR_2G测试
+│   │   │   │   │       │   │   │       └── mig_7series_0_ex.rar
+│   │   │   │   │       │   │   ├── 03_amp
+│   │   │   │   │       │   │   │   ├── 01_裸跑双核基础amp
+│   │   │   │   │       │   │   │   │   ├── design_1_platform.rar
+│   │   │   │   │       │   │   │   │   └── JFMQL100T裸跑双核环境搭建.pdf
+│   │   │   │   │       │   │   │   └── 02_4核模板amp_demo
+│   │   │   │   │       │   │   │       ├── QL100T_multicore-amp-demo.zip
+│   │   │   │   │       │   │   │       └── QL100T裸机多核移植-amp-demo.pdf
+│   │   │   │   │       │   │   ├── 04_综合demo
+│   │   │   │   │       │   │   └── 05_microblaze
+│   │   │   │   │       │   │       ├── 7系列PSOC调试MicroBlaze完美方案之hwdef大法_V1.1.pdf
+│   │   │   │   │       │   │       └── wuk_MB_pl_clk_20250421.rar
+│   │   │   │   │       │   ├── 02_linux-demo
+│   │   │   │   │       │   │   ├── 01_ps外设相关
+│   │   │   │   │       │   │   │   ├── 01_gmac
+│   │   │   │   │       │   │   │   │   └── 01_ptp
+│   │   │   │   │       │   │   │   │       └── 100AI-LinuxPTP测试文档-v1.0.pdf
+│   │   │   │   │       │   │   │   └── 02_gpu
+│   │   │   │   │       │   │   │       └── 01_opencl
+│   │   │   │   │       │   │   │           └── 01_fft
+│   │   │   │   │       │   │   │               ├── clFFT库使用说明.pdf
+│   │   │   │   │       │   │   │               └── openclFFT.tar.gz
+│   │   │   │   │       │   │   ├── 02_pl外设相关
+│   │   │   │   │       │   │   │   ├── 01_wukong_pcie_nvme_ssd
+│   │   │   │   │       │   │   │   │   ├── pcie_nvme_all.7z
+│   │   │   │   │       │   │   │   │   ├── PCIE_SLOT_转接板原理图.pdf
+│   │   │   │   │       │   │   │   │   └── 悟空板（fmql100TAI）pcie（RC）挂载nvme使用说明.pdf
+│   │   │   │   │       │   │   │   └── 02_wukong_axi-net_20231008.rar
+│   │   │   │   │       │   │   ├── 03_udmabuf
+│   │   │   │   │       │   │   │   ├── 100TAI_Demo板设备树（含udmabuff）.rar
+│   │   │   │   │       │   │   │   └── udmabuf使用示例.zip
+│   │   │   │   │       │   │   ├── 04_amp-demo
+│   │   │   │   │       │   │   │   ├── 01_传统linux_amp_基础demo
+│   │   │   │   │       │   │   │   │   └── wk开发板_linux传统amp移植
+│   │   │   │   │       │   │   │   │       ├── 100TAI-悟空板上移植传统amp-v1.0.pdf
+│   │   │   │   │       │   │   │   │       ├── images_traditional_amp_wk_baseon_20230804_bsp.rar
+│   │   │   │   │       │   │   │   │       ├── ql100_wk_tradtional_amp_procise_23.2_beta_20240105.rar
+│   │   │   │   │       │   │   │   │       └── wk_no_ai_vivado.rar
+│   │   │   │   │       │   │   │   ├── 02_linux_baremetal_extend
+│   │   │   │   │       │   │   │   │   ├── 100TAI平台linux_bare_amp参考设计实现方法-v1.0.pdf
+│   │   │   │   │       │   │   │   │   ├── app.rar
+│   │   │   │   │       │   │   │   │   ├── prebulid.rar
+│   │   │   │   │       │   │   │   │   └── procise_ql100tai_amp.rar
+│   │   │   │   │       │   │   │   ├── 03_openamp
+│   │   │   │   │       │   │   │   │   └── OpenAMP_0801（研发提供基于研发demo板开发的）.rar
+│   │   │   │   │       │   │   │   ├── 04_linux_vxworks_ipi_sharedmem_amp
+│   │   │   │   │       │   │   │   │   ├── JFMQL100T_linux_vxWorks_AMP_IPI配置手册.pdf
+│   │   │   │   │       │   │   │   │   └── linux_vxWorks_amp_ipi_demo.rar
+│   │   │   │   │       │   │   │   └── 05_linux_baremetal_amp_ipi_shared_mem
+│   │   │   │   │       │   │   │       ├── armv8架构-之gic篇-v1.2.pdf
+│   │   │   │   │       │   │   │       ├── JFMQL100T_linux_裸跑_AMP_demo_IPI配置手册_v1_1.pdf
+│   │   │   │   │       │   │   │       ├── JFMQL100多核共享内存说明-v2-补充说明（EL3和el1-non-secure-linux利用scu共享内存）.pdf
+│   │   │   │   │       │   │   │       └── linux_裸跑_AMP_IPI_demo_v1_1.rar
+│   │   │   │   │       │   │   ├── 05_rt-patch
+│   │   │   │   │       │   │   │   ├── amvx.ko
+│   │   │   │   │       │   │   │   ├── mali_kbase.ko
+│   │   │   │   │       │   │   │   ├── patch-5.4.52-rt31.patch.gz
+│   │   │   │   │       │   │   │   ├── readme-100t-rt-patch.txt
+│   │   │   │   │       │   │   │   ├── u-dma-buf.ko
+│   │   │   │   │       │   │   │   └── udmabuf-master.zip
+│   │   │   │   │       │   │   ├── 06_hdmi_drm
+│   │   │   │   │       │   │   │   ├── wukong_display_drm.zip
+│   │   │   │   │       │   │   │   └── wukong开发板DRM显示方案.pdf
+│   │   │   │   │       │   │   ├── 100_100T（AI）系列psoc的linux内核如何压缩减小镜像尺寸-v1.0.pdf
+│   │   │   │   │       │   │   └── 99_综合demo
+│   │   │   │   │       │   │       └── wukong_30_all_in_one_noAI_20241021_v1.0.rar
+│   │   │   │   │       │   ├── 03_悟空板级测试工程和测试记录
+│   │   │   │   │       │   │   └── fmql100_wukong_20231204.zip
+│   │   │   │   │       │   └── 100TAI-amp场景-裸跑bsp的中断部分的bug-2024-02-26.pdf
+│   │   │   │   │       ├── 05_Bom
+│   │   │   │   │       │   └── 悟空-JFMQL100TAI_bom.xlsx
+│   │   │   │   │       └── 开发板教程.png
+│   │   │   │   ├── 04_100AI资料-说明（逐步增加）-2024-04-10.pdf
+│   │   │   │   ├── 05_100T（AI）入门教程简易说明-v1.0.txt
+│   │   │   │   ├── 100AI典型场景功耗值-测过ai+vpu编码，1080p@60hz的各模块功耗.jpg
+│   │   │   │   └── 98_100AI-faq简要记录-v1.4.txt
+│   │   │   ├── 04_JFMQL70TAI
+│   │   │   │   └── 01_硬件资料
+│   │   │   │       └── 00_FMQL100T&100TAI&70TAI原理图功能点CheckList-20260124.pdf
+│   │   │   ├── 05_JFMQL30TAI
+│   │   │   │   ├── 01_硬件资料
+│   │   │   │   │   ├── 00_FMQL30T原理图功能点CheckList-v1.02-20260129.pdf
+│   │   │   │   │   ├── 02_PSOC下电时序不满足设计要求导致QSPI_Flash被误写的机理说明.pdf
+│   │   │   │   │   ├── 02_PSOC器件上下电设计指导-v1.0.pdf
+│   │   │   │   │   ├── 03_FMQL30tai-原理图封装库和PCB封装库.zip
+│   │   │   │   │   ├── FMQL30TAI676_Pin_delay.xlsx
+│   │   │   │   │   └── ibis_fmql30tai676.rar
+│   │   │   │   └── 02_开发板
+│   │   │   │       ├── 00_研发30tai开发板
+│   │   │   │       │   ├── 00_原理图
+│   │   │   │       │   │   └── jfmql30tai_demo_customer_50MHz.pdf
+│   │   │   │       │   └── 02_开发板用户手册
+│   │   │   │       │       └── FMAP2772-FMQL30TAI开发板用户手册（v1.0附原理图）-研发demo板.pdf
+│   │   │   │       └── 01_悟净30tai开发板
+│   │   │   │           ├── 00_原理图
+│   │   │   │           │   ├── JFMQL30TAI_V02_丝印_bottom.pdf
+│   │   │   │           │   ├── JFMQL30TAI_V02_丝印_top.pdf
+│   │   │   │           │   └── JFMQL30TAI_V02_原理图.pdf
+│   │   │   │           ├── 01_PL端引脚约束
+│   │   │   │           │   ├── DDR3_64bit_30TAI_HIGH_1600M.xdc
+│   │   │   │           │   └── hdmi.xdc
+│   │   │   │           ├── 02_开发板用户手册
+│   │   │   │           │   └── 悟净开发板硬件使用手册V1.0.pdf
+│   │   │   │           └── 99_linux综合demo
+│   │   │   │               └── wujing_50_all_in_one_noAI_20260113.rar
+│   │   │   ├── 06_PS性能测试
+│   │   │   │   ├── 06_vpu_JFMQL100TAI的VPU性能参数介绍.pdf
+│   │   │   │   ├── 06_vpu_JFMQL100T_VPU_Linux_pixel_formt_v1.1.xlsx
+│   │   │   │   ├── 100AI和ql45的浮点运算能力对比.png
+│   │   │   │   ├── 100_对标芯片_vs_FMQL45T900_vs_JFMQL100TAI特性对照表_v01.pdf
+│   │   │   │   ├── 99_FMQL45T900_vs_JFMQL100TAI特性对照表_v01.pdf
+│   │   │   │   ├── cpu主频_ddr频率差异.xlsx
+│   │   │   │   ├── JFMQL100TAI的VPU性能参数介绍.pdf
+│   │   │   │   └── JFMQL100TAI芯片PS性能测试报告
+│   │   │   │       ├── benchmarks.tar.bz2
+│   │   │   │       ├── FMAP2768-FMQL智能多媒体芯片-PS性能测试报告（v1.1）.pdf
+│   │   │   │       └── NEW_测试log_DDR1600.txt
+│   │   │   ├── 99_ip_patch_temp
+│   │   │   │   ├── readme-30tai-70tai-100tai-ip-patch.txt
+│   │   │   │   └── readme-30tai-70tai-100tai-ip-patch.zip
+│   │   │   └── Flash支持列表（高可靠）-外发-20220307.xlsx
+│   │   ├── 03_FMBH-白虎宇航系列（A7）
+│   │   │   └── JFMBH45T900
+│   │   │       ├── 00_白虎配jfm25GL256RH需要修改twr说明-重要！！！.txt
+│   │   │       ├── 01_硬件设计参考-checklist-封装库-Pindelay-下电顺序控制注意事项-IBIS
+│   │   │       │   ├── 00_JFMBH45原理图功能点CheckList_20260327.pdf
+│   │   │       │   ├── 01_PSOC器件上下电设计指导-v1.0.pdf
+│   │   │       │   ├── 02_PSOC下电时序不满足设计要求导致QSPI_Flash被误写的机理说明.pdf
+│   │   │       │   ├── fmbh45t900_Pindelay.xlsx
+│   │   │       │   ├── FMBH元器件库.rar
+│   │   │       │   ├── JFMBH45T900_DDR3设计指导手册.pdf
+│   │   │       │   ├── JFMBH45T900_V1_20240905（已投板和少量发样mio_ps_jtag）.pdf
+│   │   │       │   ├── JFMBH45T900_V2_20241218（推荐的最新参考设计-emio_ps_jtag）.pdf
+│   │   │       │   └── JFMBH45T900板级电源设计指南_正式版V1_01_1113.pdf
+│   │   │       ├── 02_开发板教程
+│   │   │       │   ├── 01_文档
+│   │   │       │   │   ├── JFMAP2781-JFMBH系列产品-开发平台基础教程（v1.04）.pdf
+│   │   │       │   │   └── JFMAP2784-JFMBH系列产品-开发平台Linux应用教程（v1.01）.pdf
+│   │   │       │   ├── 02_demo工程
+│   │   │       │   │   ├── 07_BH45_FSBL_DDR校准完成判决操作说明.zip
+│   │   │       │   │   ├── 2_5_APPN801_golden_demo（pl_memtest）.zip
+│   │   │       │   │   └── 2_9_ecc_demo.zip
+│   │   │       │   ├── 03_上位机软件
+│   │   │       │   │   └── NB2028_Release_20210511.rar
+│   │   │       │   └── 04_allinone
+│   │   │       │       ├── 00_readme-allinone-bpi-flash.txt
+│   │   │       │       ├── 01_ps_peripheral_test_HR_BANK_DDR
+│   │   │       │       │   ├── bh_24_1_1.rar
+│   │   │       │       │   ├── bh_pl_add_device_200M_GP0_HR_DDR_NO_ECC.rar
+│   │   │       │       │   ├── bh_ttc_pwm裸跑测试说明_v1.0.pdf
+│   │   │       │       │   └── readme_ps_peripheral_test.txt
+│   │   │       │       ├── 02_two_gmacl_wip_HP_BANK_DDR_NOECC
+│   │   │       │       │   ├── bh_24_1_1_lwip.rar
+│   │   │       │       │   ├── bh45-lwip-gmii2rgmii-sfp工程简要说明-v1.0.pdf
+│   │   │       │       │   ├── bh_hp_ddr_200M_no_ecc.rar
+│   │   │       │       │   └── readme-bh45-gmii2rgmii-pcs_pma-sfp.txt
+│   │   │       │       └── 03_HP_BANK_DDR_ECC
+│   │   │       │           ├── bh_24_1_1_memtest_hp_ddr_ecc.rar
+│   │   │       │           ├── bh_hp_ddr_gp0_100M_ecc.rar
+│   │   │       │           ├── 白虎开发板HP_BANK_DDR_补充说明.docx
+│   │   │       │           └── 研发参考demo
+│   │   │       │               ├── 08_BH45_HPBANK_40bitECC_操作说明.docx
+│   │   │       │               └── 08_HP_Package_IP_WithPatch_NoBuffer.zip
+│   │   │       ├── 03_20240923_FMBH45_ip_patch_新增器件流程
+│   │   │       │   ├── IP_PATCH工具使用说明_V5.3.1.6_dev.pdf
+│   │   │       │   ├── JFM_Kits_20260303_update_bh45_spd.zip
+│   │   │       │   └── 白虎bh45-vivado2018.3-新增器件流程简要说明-v1.1.pdf
+│   │   │       └── 勘误手册参考.txt
+│   │   ├── 05_BSP包和虚拟机
+│   │   │   ├── FMQLMP系列BSP包（适用于JFMQL100T_JFMQL30T_JFMQL70T）
+│   │   │   │   ├── Linux_BSP_20250408
+│   │   │   │   │   └── 02_Linux_BSP
+│   │   │   │   │       ├── bsp和patch
+│   │   │   │   │       │   ├── 0001-don-t-disable-gic-group1-and-group0.patch
+│   │   │   │   │       │   ├── 0002-fix-Resolve-bootamp-compile-error-for-ql10-ql45.patch
+│   │   │   │   │       │   ├── 0003-fix-Force-clean-the-atf-to-update-the-configuration-.patch
+│   │   │   │   │       │   ├── 100T同时使能双uart-使用uart1做调试口reboot失败的说明-v1.0.pdf
+│   │   │   │   │       │   ├── bsp-patch使用说明.txt
+│   │   │   │   │       │   ├── BSP_USAGE_README.txt
+│   │   │   │   │       │   ├── bsp提取方法.png
+│   │   │   │   │       │   ├── FMQLMP-Linux-SDK-Prj-20250408.tar.bz2
+│   │   │   │   │       │   └── md5校验码
+│   │   │   │   │       │       ├── bsp-md5校验码.txt
+│   │   │   │   │       │       └── MD5校验工具.exe
+│   │   │   │   │       ├── FMQLMP-100T（AI）-Linux-SDK-buglist-V1.5.pdf
+│   │   │   │   │       ├── petalinux-v2020.2-final-installer.run
+│   │   │   │   │       └── readme-bsp补充说明.txt
+│   │   │   │   └── vxWorks_BSP_20250814.7z
+│   │   │   ├── FMQL系列BSP包（适用于FMQL45T_JFMBH45T_JFMQL20S_JFMQL15T_JFMQL10S）
+│   │   │   │   ├── 01_FMQL系列产品Linux开发BSP包_20240923
+│   │   │   │   │   ├── 02_BSP
+│   │   │   │   │   │   ├── 0001-fix-xilinx_dma_stop_transfer-poll-extra-XILINX_DMA_D.patch
+│   │   │   │   │   │   ├── 20240923-bsp-切换青龙和白虎配置时的注意事项.txt
+│   │   │   │   │   │   ├── bsp-patch使用说明（如果有patch）.txt
+│   │   │   │   │   │   ├── bsp提取方法和patch简介.png
+│   │   │   │   │   │   ├── FMQL-Linux-SDK-buglist-v1.7.pdf
+│   │   │   │   │   │   └── FMQL-Linux-SDK-Prj-20240923.tar.bz2
+│   │   │   │   │   └── 03_PreBuilt_Image
+│   │   │   │   │       ├── 20230223_Prebuilt_Image
+│   │   │   │   │       │   ├── BOOT.bin
+│   │   │   │   │       │   ├── FSBL.out
+│   │   │   │   │       │   ├── image.ub
+│   │   │   │   │       │   ├── system-top.dtb
+│   │   │   │   │       │   ├── system-top-onlyread.dts
+│   │   │   │   │       │   ├── u-boot.elf
+│   │   │   │   │       │   └── zImage
+│   │   │   │   │       └── 20230801_Prebuilt_Image
+│   │   │   │   │           ├── BOOT.bin
+│   │   │   │   │           ├── FSBL.out
+│   │   │   │   │           ├── Image
+│   │   │   │   │           ├── image.ub
+│   │   │   │   │           ├── system-top.dtb
+│   │   │   │   │           └── u-boot.elf
+│   │   │   │   ├── 02_FMQL系列产品VxWorks开发BSP包
+│   │   │   │   │   ├── FMQL系列产品VxWorks开发BSP包_20250919.rar
+│   │   │   │   │   ├── vxworks-faq汇总-预览稿202210.pdf
+│   │   │   │   │   └── 历史版本
+│   │   │   │   │       └── 2023
+│   │   │   │   │           ├── 02_FMQL系列产品VxWorks开发BSP包_20230206_update.zip
+│   │   │   │   │           └── 02_FMQL系列产品VxWorks开发BSP包.zip
+│   │   │   │   └── 说明.txt
+│   │   │   └── 虚拟机
+│   │   │       ├── 00_FMQL_Linux_SDK虚拟机安装方法示例v1.7.pdf
+│   │   │       ├── 01_VMware-workstation-full-15.0.4.rar
+│   │   │       ├── 02_VMware-workstation-full-16.0.0-16894299.zip
+│   │   │       ├── fmsh-Ubuntu-16.04.5.zip.001
+│   │   │       ├── fmsh-Ubuntu-16.04.5.zip.002
+│   │   │       ├── fmsh-Ubuntu-16.04.5.zip.003
+│   │   │       ├── Hash_1.0.4.exe.zip
+│   │   │       ├── md5sum.txt
+│   │   │       ├── MD5校验工具.exe
+│   │   │       └── 虚拟机磁盘文件hash值校验.pdf
+│   │   ├── 13_PROCISE软件
+│   │   │   └── release最新版本 -> ../../../13_PROCISE软件/release最新版本/
+│   │   └── JFMEN2702-JFMQL系列产品-勘误手册（v1.0）.pdf
+│   ├── 01_需要找销售单独申请的PSOC文档（本站不提供下载的文档）目录.txt
+│   ├── 02_9系列PSOC（朱雀）
+│   │   ├── 01_基础入门教程-必看
+│   │   │   ├── FMAP2901-demo
+│   │   │   │   ├── 03_vivado_emio_pjtag独立模式脚本
+│   │   │   │   │   └── code_emiojtagfix.tcl
+│   │   │   │   ├── 04_其他工具
+│   │   │   │   │   ├── CP210x_Windows_Drivers.zip
+│   │   │   │   │   └── RF_Analyzer工具_更新.png
+│   │   │   │   ├── fmzq28dr-demo
+│   │   │   │   │   ├── chapter3
+│   │   │   │   │   │   ├── 01_led.zip
+│   │   │   │   │   │   ├── 02_ps_emio_led.zip
+│   │   │   │   │   │   ├── 03_ps_axi_led.zip
+│   │   │   │   │   │   ├── 04_pure_ps.zip
+│   │   │   │   │   │   ├── 05_peripheral_test.zip
+│   │   │   │   │   │   ├── 06_ps_ddr.zip
+│   │   │   │   │   │   ├── 07_pl_int_key.zip
+│   │   │   │   │   │   ├── 08_ps_ttc_intr.zip
+│   │   │   │   │   │   ├── 09_axi_bram.zip
+│   │   │   │   │   │   ├── 10_axi_hp_ocm.zip
+│   │   │   │   │   │   ├── 11_axi_acp_ddr.zip
+│   │   │   │   │   │   ├── 12_axi_hpc_ddr.zip
+│   │   │   │   │   │   ├── 13_dma_bandwidth.zip
+│   │   │   │   │   │   ├── 14_ps_ddr_ecc（241205）.rar
+│   │   │   │   │   │   ├── 15_rfsoc_ex（241205）.rar
+│   │   │   │   │   │   └── 16_amp_demo_241008.rar
+│   │   │   │   │   ├── chapter5
+│   │   │   │   │   └── chapter9
+│   │   │   │   │       └── 01_DDREYE
+│   │   │   │   │           ├── PMU_Log.exe
+│   │   │   │   │           └── Vulture_Diagnostic_ps.rar
+│   │   │   │   ├── fmzq2eg-demo
+│   │   │   │   │   ├── chapter3
+│   │   │   │   │   │   ├── 01_led.rar
+│   │   │   │   │   │   ├── 02_ps_emio_led.rar
+│   │   │   │   │   │   ├── 03_ps_axi_led.rar
+│   │   │   │   │   │   ├── 04_pure_ps.zip
+│   │   │   │   │   │   ├── 05_peripheral_test.rar
+│   │   │   │   │   │   ├── 06_ps_ddr.zip
+│   │   │   │   │   │   ├── 07_pl_int_key.rar
+│   │   │   │   │   │   ├── 08_ps_ttc_intr.rar
+│   │   │   │   │   │   ├── 09_axi_bram.rar
+│   │   │   │   │   │   ├── 10_axi_hp_ocm.rar
+│   │   │   │   │   │   ├── 11_axi_acp_ddr.rar
+│   │   │   │   │   │   ├── 12_axi_hpc_ddr.rar
+│   │   │   │   │   │   ├── 13_dma_bandwidth.zip
+│   │   │   │   │   │   ├── 14_ps_ddr_ecc（20241206）.rar
+│   │   │   │   │   │   └── 16_amp_demo.zip
+│   │   │   │   │   └── chapter5
+│   │   │   │   └── fmzq400tai-demo
+│   │   │   │       └── fmzq400tai-demo.zip
+│   │   │   ├── FMAP2901-FMZQ系列产品-开发平台基础教程（v1.12）.pdf
+│   │   │   ├── FMAP2904-demo
+│   │   │   │   ├── fmzq28dr-demo
+│   │   │   │   │   └── Chapter4
+│   │   │   │   │       ├── 01_Hello_world.rar
+│   │   │   │   │       ├── 02_LED_20250224.rar
+│   │   │   │   │       ├── 02_LED.rar
+│   │   │   │   │       ├── 03_KEY_INTR_20250224.rar
+│   │   │   │   │       └── 03_KEY_INTR.rar
+│   │   │   │   └── fmzq400tai-demo
+│   │   │   │       ├── 01_hello_world
+│   │   │   │       │   ├── demo_400t.zip
+│   │   │   │       │   ├── prebuild.zip
+│   │   │   │       │   └── user_project.zip
+│   │   │   │       ├── 02_axi_led
+│   │   │   │       │   ├── prebuild.zip
+│   │   │   │       │   ├── vivado.zip
+│   │   │   │       │   └── Vulture_ps_axi_led.zip
+│   │   │   │       └── 03_Pl_key_interrupt
+│   │   │   │           ├── prebuild.zip
+│   │   │   │           ├── test_key.zip
+│   │   │   │           ├── vivado.zip
+│   │   │   │           └── Vulture_ps_key_interrupt.zip
+│   │   │   ├── FMAP2904-FMZQ系列产品-开发平台Linux应用教程（v1.04）.pdf
+│   │   │   ├── FMAP2907-FMZQ系列产品-外设驱动编程指南（v1.01）.pdf
+│   │   │   ├── FMAP2909-FMZQ系列产品-AMP应用手册（v1.0）.pdf
+│   │   │   └── linux-bsp包和虚拟机磁盘下载路路径.txt
+│   │   ├── 04_PS性能测试报告
+│   │   │   ├── FMZQ芯片PS性能测试报告-v1.1
+│   │   │   │   ├── benchmarks.tar.bz2
+│   │   │   │   ├── fmzq_bench_log.txt
+│   │   │   │   └── FMZQ芯片PS性能测试报告-v1.1.pdf
+│   │   │   ├── hpl浮点测试环境部署补充说明.pdf
+│   │   │   └── PSOC_QL_ZQ_HPL浮点测试数据.pdf
+│   │   ├── 05_RFDC_测试报告
+│   │   │   └── JFMTR2901_28DR_RFDC模块测试报告.pdf
+│   │   ├── 06_Vulture软件
+│   │   │   ├── 02_vulture_历史测试版本
+│   │   │   │   ├── 02_vulture（测试版本更新至250620）
+│   │   │   │   │   └── FMSH_Vulture_Team_beta_202506201630_3834.rar
+│   │   │   │   ├── 02_vulture（测试版本更新至251211）
+│   │   │   │   │   └── FMSH_Vulture_Team_beta_202512111810_4864.zip
+│   │   │   │   └── 02_vulture（测试版本更新至260206）
+│   │   │   │       ├── FMSH_Vulture_Team_beta_202602062224_5216.zip
+│   │   │   │       └── readme-vulture-ZQ.txt
+│   │   │   ├── 02_vulture（测试版本更新至20260312）
+│   │   │   │   └── FMSH_Vulture_Team_beta_202603121717_5272.zip
+│   │   │   └── 9系列windows下自动打包boot-bin的批处理脚本
+│   │   │       └── 003_LNX_Auto_bootgen-fmzq.bat
+│   │   ├── 07_BSP包和虚拟机
+│   │   │   ├── linux5.15_SDK_20260206_alpha_最新支持200_400tai
+│   │   │   │   ├── FMSH-Linux-SDK-20260206-alpha.tar.bz2
+│   │   │   │   ├── fmzqa_prebuild.zip
+│   │   │   │   └── README
+│   │   │   ├── Ubuntu-20.04-fmsh.zip
+│   │   │   ├── vmware虚拟机和windows共享目录启用说明.txt
+│   │   │   └── 历史版本
+│   │   │       └── FMZQ系列BSP包（适用28DR和2EG）
+│   │   │           ├── 01_FMZQ_28DR_Linux
+│   │   │           │   ├── linux5.15_SDK_20250520
+│   │   │           │   │   ├── 01_28dr-bsp配套教程说明截图.png
+│   │   │           │   │   ├── 02_BSP_README.txt
+│   │   │           │   │   ├── bsp-patch使用说明.txt
+│   │   │           │   │   ├── FMZQ-Linux-SDK-20250520.tar.bz2
+│   │   │           │   │   ├── prebuild_28dr_20250520
+│   │   │           │   │   │   ├── bl31.elf
+│   │   │           │   │   │   ├── BOOT.bin
+│   │   │           │   │   │   ├── Fsbl_CA53.out
+│   │   │           │   │   │   ├── Image
+│   │   │           │   │   │   ├── Image.gz
+│   │   │           │   │   │   ├── image.ub
+│   │   │           │   │   │   ├── output.bif
+│   │   │           │   │   │   ├── PmuFw.out
+│   │   │           │   │   │   ├── rootfs.cpio.gz
+│   │   │           │   │   │   ├── rootfs.tar.bz2
+│   │   │           │   │   │   ├── system-top.dtb
+│   │   │           │   │   │   ├── system-top-onlyread.dts
+│   │   │           │   │   │   ├── u-boot.bin
+│   │   │           │   │   │   ├── u-boot.elf
+│   │   │           │   │   │   └── u-rootfs
+│   │   │           │   │   ├── prebuild_28dr_240927
+│   │   │           │   │   │   ├── bl31.elf
+│   │   │           │   │   │   ├── BOOT.bin
+│   │   │           │   │   │   ├── Fsbl_CA53.out
+│   │   │           │   │   │   ├── Image
+│   │   │           │   │   │   ├── image.ub
+│   │   │           │   │   │   ├── output.bif
+│   │   │           │   │   │   ├── PmuFw.out
+│   │   │           │   │   │   ├── rootfs.cpio.gz
+│   │   │           │   │   │   ├── system-top.dtb
+│   │   │           │   │   │   ├── u-boot.elf
+│   │   │           │   │   │   └── u-rootfs
+│   │   │           │   │   ├── prebuild_vpu_gpu_240927
+│   │   │           │   │   │   └── rootfs.cpio.gz
+│   │   │           │   │   └── Vulture_28dr_prebuild_240927.rar
+│   │   │           │   └── rootfs-ubuntu-20.04-fmzq.tar.bz2
+│   │   │           └── 02_VX
+│   │   │               └── 01_FMQZ_28DR_VX7
+│   │   │                   ├── psl_xilinx_xlnx_zynq_src-241022.7z
+│   │   │                   ├── test3_1_vsb_fmzq_up-241022.7z
+│   │   │                   ├── test3_2_vip_fmzq_up-241022.rar
+│   │   │                   ├── test8_1_fmzq_vsb_smp-241211.7z
+│   │   │                   ├── test8_2_fmzq_vip_smp-241211.7z
+│   │   │                   ├── vx7支持特性.txt
+│   │   │                   └── vx-boot-iamges-20250213.rar
+│   │   ├── 10_JFMZQ2EG
+│   │   │   ├── 01_硬件资料
+│   │   │   │   ├── 00_JFMZQ2EG原理图功能点CheckList_20241218.pdf
+│   │   │   │   ├── 11_JFMZQ2EG784_原理图封装库.rar
+│   │   │   │   ├── 12_JFMZQ2EG784_PCB封装库.rar
+│   │   │   │   ├── 13_JFMZQ2EG784_pindealy.rar
+│   │   │   │   └── 14_JFMZQ_IBIS文件.zip
+│   │   │   └── 02_开发板原理图
+│   │   │       ├── FMAP2912-FMZQ2EG开发板用户手册（v1.01附原理图）.pdf
+│   │   │       └── JFMZQ2EG开发板管脚约束.xdc
+│   │   ├── 11_JFMZQ28DR
+│   │   │   ├── 01_硬件资料
+│   │   │   │   ├── 00_JFMZQ28DR原理图功能点CheckList_20250123.pdf
+│   │   │   │   ├── 01_JFMZQ28DR1517-原理图封装库.zip
+│   │   │   │   ├── 02_J_FMZQ28DR1517-PCB封装库.zip
+│   │   │   │   ├── 04_JFMZQ28DR1517_Pin_Delay对外.xlsx
+│   │   │   │   ├── 14_JFMZQ_IBIS文件.zip
+│   │   │   │   └── Flash支持（全）-外发.xlsx
+│   │   │   ├── 02_开发板demo
+│   │   │   │   └── 02_综合amp
+│   │   │   │       ├── 01_FMZQ_AMP多核通信例程-250429.zip
+│   │   │   │       └── 02_rfdc（beta试用版本）
+│   │   │   │           ├── fmzq_platform.zip
+│   │   │   │           ├── openeuler
+│   │   │   │           │   ├── rfdc_append_20250526.tar.bz2
+│   │   │   │           │   └── 欧拉-rfdc-readme.txt
+│   │   │   │           ├── prebuild.zip
+│   │   │   │           └── RFDC软件使用说明.pdf
+│   │   │   ├── 02_开发板原理图
+│   │   │   │   ├── FMAP2911-FMZQ28DR开发板用户手册（v1.03附原理图）.pdf
+│   │   │   │   ├── JFMZQ28DR开发板PLDDR约束.xdc
+│   │   │   │   └── JFMZQ28DR开发板管脚约束.xdc
+│   │   │   ├── 03_ip_patch_v1.4.3（支持2eg）
+│   │   │   │   ├── IP_PATCH_9Series工具使用说明.pdf
+│   │   │   │   ├── ip_patch用法说明.png
+│   │   │   │   └── JFM_Kits.zip
+│   │   │   └── linux和裸跑DEMO
+│   │   │       └── linux
+│   │   │           └── 28DR-PL端AXI-Ethernet直出SFP-demo.zip
+│   │   ├── 12_JFMZQ52DR
+│   │   │   ├── 01_硬件资料
+│   │   │   │   ├── JFMZQ52DR1156_PinMap&Pindelay对外.xlsx
+│   │   │   │   └── JFMZQ52DR1156-原理图和pcb封装库.zip
+│   │   │   └── ip_patch使用说明
+│   │   │       ├── readme-ip-patch-support.txt
+│   │   │       └── 复微JFMZQ52DR器件VIVADO测试工程开发流程V1.0.pdf
+│   │   ├── 13_JFMZQ68DR
+│   │   │   ├── 00_硬件设计-参考原理图-checklist-pindelay-封装库-IBIS
+│   │   │   │   ├── JFMZQ68DR1517_PinMap&Pindelay对外.xlsx
+│   │   │   │   └── JFMZQ68DR1517-原理图和PCB封装库.zip
+│   │   │   ├── 01_硬件资料
+│   │   │   ├── FMAP2901-FMZQ系列产品-开发平台基础教程（v1.10）.pdf
+│   │   │   └── ip_patch使用说明
+│   │   │       └── readme-ip-patch-support.txt
+│   │   ├── 14_JFMZQ200TAI
+│   │   ├── 15_JFMZQ_400TAI
+│   │   │   ├── 00_400tai_ip_patch下载路径.png
+│   │   │   ├── 01_硬件资料
+│   │   │   │   ├── 01_JFMZQ400TAI-原理图封装库-20251226.zip
+│   │   │   │   ├── 02_JFMZQ400TAI-PCB库.7z
+│   │   │   │   ├── JFMZQ400TAI1924_Pinlist对外-20251226.xlsx
+│   │   │   │   ├── JFMZQ400TAI_Pindelay对外-20251226.xlsx
+│   │   │   │   └── JFMZQ_IBIS文件.zip
+│   │   │   └── 02_开发板原理图
+│   │   │       ├── FMAP2914-FMZQ400TAI开发板用户手册（v1.1附原理图初版）.pdf
+│   │   │       └── FMAP2914-FMZQ400TAI开发板用户手册（v2.0附原理图改版）.pdf
+│   │   ├── 16_JFMZQ_400T
+│   │   │   ├── 00_400T_ip_patch.png
+│   │   │   ├── 01_硬件资料
+│   │   │   │   ├── 01_JFMZQ400T-原理图封装库-20260320.zip
+│   │   │   │   ├── 02_JFMZQ400T-PCB库.7z
+│   │   │   │   ├── JFMZQ400T1924_Pinlist对外-20251226.xlsx
+│   │   │   │   ├── JFMZQ400T_Pindelay对外-20251226.xlsx
+│   │   │   │   └── JFMZQ_IBIS文件.zip
+│   │   │   └── 02_开发板原理图
+│   │   │       └── JFMZQ400T硬件原理图_v02.pdf
+│   │   └── UG2000_FMZQ系列产品概览.pdf
+│   ├── 03_第三方开发工具下载链接
+│   │   ├── 01_IAR_tool说明
+│   │   │   ├── 00_请通过正规途径购买正版IAR工具.txt
+│   │   │   ├── 01_jlink-v9仿真器推荐购买链接-2023-12-25.pdf
+│   │   │   ├── 02_IAR两个版本对比.png
+│   │   │   ├── 02_IAR版本说明-注意事项.txt
+│   │   │   ├── 03_新版本PSOC独立模式I-jet调试说明.pdf
+│   │   │   ├── 05_EWPtool为IAR按目录导入裸跑代码
+│   │   │   │   ├── EWPtool-4.2.4.zip
+│   │   │   │   └── EWPtool使用说明-v1.0.pdf
+│   │   │   ├── 06_i-jet调试4核方法
+│   │   │   │   ├── 20220213_7045_Amp_4Core.rar
+│   │   │   │   ├── multicore_setup.xml
+│   │   │   │   └── 使用I-jet进行4核在线调试-v1.1.pdf
+│   │   │   └── IAR安装说明.png
+│   │   └── IAR_tool百度网盘链接.txt
+│   └── 16_OpenEuler_BSP_For_FMSH_PSOC
+│       ├── FMAP2905-OpenEuler嵌入式环境构建教程（v1.3）.pdf
+│       ├── openEuler_250113.zip
+│       └── openEuler_250329_update.7z
+├── 09_Space
+│   ├── FMSH_inject_tool
+│   │   ├── FMSH_Injection_Tool工具使用手册V1.6.pdf
+│   │   └── FMSH_Inject_Tool_Hwdt_202603292052_3308.zip
+│   ├── HRDT
+│   │   ├── 历史_25.1.1版本
+│   │   │   ├── FMSH_Procise_2025.1.1_patch_temp.zip
+│   │   │   ├── HRDT下载路径和PATCH安装说明.png
+│   │   │   ├── Procise_HRDT用户手册.pdf
+│   │   │   ├── xilinx_ip_2018p3_1p4.zip
+│   │   │   ├── xilinx_ip_2018p3_1p4使用说明.txt
+│   │   │   └── 开发文档和视频
+│   │   │       ├── HRDT_ADVANCED模式参数配置说明.pdf
+│   │   │       ├── Procise25.1_HRDT对7系列FPGA进行加固流程说明250623.pdf
+│   │   │       ├── PROCISE_HRDT-demo演示.mp4
+│   │   │       └── vivado下子模块blackbox快速处理方法.pdf
+│   │   └── 最新_独立版本
+│   │       ├── FMSH_HRDT_2026.1_202603271931_32522_beta.rar
+│   │       ├── HRDT_TCL使用手册.pdf
+│   │       ├── HRDT对7系列FPGA进行加固流程说明260314.pdf
+│   │       ├── HRDT对9系列FPGA进行加固流程说明260330.pdf
+│   │       └── HRDT用户手册.pdf
+│   ├── JFM50T4RH
+│   │   ├── DEMO板原理图
+│   │   │   ├── JFM7A50T4RH_bom.xlsx
+│   │   │   ├── JFM7A50T4RH_V3_20251218.pdf
+│   │   │   └── 国产器件联系方式.png
+│   │   ├── NB1805-JFM7A50T-RH-LTCC-pindelay.xlsx
+│   │   ├── 原理图库和PCB库
+│   │   │   └── LIBRARY_50T4RH.rar
+│   │   └── 复微JFM7A50RH器件VIVADO开发流程V1.0.pdf
+│   ├── JFMRS01RH
+│   │   ├── JFMRS01RH电路设计复查表250120.XLSX
+│   │   ├── RS01_4V刷新DEMO板
+│   │   │   ├── 55RH_DEMO
+│   │   │   │   ├── JFM4VSX55RH_BOM.xltx
+│   │   │   │   ├── PCB
+│   │   │   │   │   └── JFM55RH_DEMO_20220407_PCB.zip
+│   │   │   │   └── SCH
+│   │   │   │       └── jfm55rh_demo.pdf
+│   │   │   ├── 55RT_DEMO
+│   │   │   │   ├── EC1615C_demo_A4.pdf
+│   │   │   │   ├── JFMRS01RHemo板上位机软件操作说明.pdf
+│   │   │   │   ├── JFMRS01RHemo板功能演示操作说明.pdf
+│   │   │   │   └── JFMRS01RHemo板用户使用说明.pdf
+│   │   │   └── 封装库
+│   │   │       ├── PCB_candance16.6
+│   │   │       │   ├── JFM29LV641RH_pin48.rar
+│   │   │       │   ├── JFM4VSX55RT_pin1148.rar
+│   │   │       │   └── JFMRS01RH_pin244.rar
+│   │   │       └── SCH_candance16.6
+│   │   │           ├── JFM29LV641_pin48.OLB
+│   │   │           ├── JFM4VSX55RT_pin1140.OLB
+│   │   │           └── JFMRS01RH_pin244.OLB
+│   │   ├── rs01_ibis.rar
+│   │   ├── RS01_K7刷新DEMO板
+│   │   │   ├── 7K325T-C_DEMO
+│   │   │   │   ├── JFM7K325T-C_DEMO刷新系统板手册_国产电源.pdf
+│   │   │   │   ├── SCH
+│   │   │   │   │   ├── 7K325T-C_DEMO.pdf
+│   │   │   │   │   └── JFM7K325T-C_BOM.xlsx
+│   │   │   │   └── 测试工程
+│   │   │   │       ├── ddr3_pin_newboard_40.ucf
+│   │   │   │       └── mig_7series_0_ex_newbd40.rar
+│   │   │   └── 封装库
+│   │   │       ├── PCB_candance16.6
+│   │   │       │   ├── JFM29GL256_pin56.rar
+│   │   │       │   ├── JFM29LV641RH_pin48.rar
+│   │   │       │   ├── JFM7K325T_pin900.rar
+│   │   │       │   └── JFMRS01RH_pin244.rar
+│   │   │       └── SCH_candance16.6
+│   │   │           ├── JFM29GL256_pin56.OLB
+│   │   │           ├── JFM29LV641_pin48.OLB
+│   │   │           ├── JFM7K325T_pin900.OLB
+│   │   │           └── JFMRS01RH_pin244.OLB
+│   │   ├── RS01_V7刷新DEMO板
+│   │   │   ├── 7V790RT_DEMO
+│   │   │   │   └── SCH
+│   │   │   │       ├── ec1773z_690tRT_demo_v3.6.3_230707.pdf
+│   │   │   │       └── JFM7V690T-RT_BOM.xltx
+│   │   │   └── 封装库
+│   │   │       ├── PCB
+│   │   │       │   ├── 7V690RT_fccga1761
+│   │   │       │   │   ├── fccga1761.dra
+│   │   │       │   │   ├── fccga1761.psm
+│   │   │       │   │   └── smd070.pad
+│   │   │       │   ├── 7V690T80-RT_fccga1927
+│   │   │       │   │   ├── fccga1927.dra
+│   │   │       │   │   ├── fccga1927.psm
+│   │   │       │   │   └── smd070.pad
+│   │   │       │   └── JFMRS01RH
+│   │   │       │       ├── jfmrs01rh_ccga244.dra
+│   │   │       │       ├── jfmrs01rh_ccga244.psm
+│   │   │       │       └── smdc_0r70.pad
+│   │   │       └── SCH
+│   │   │           ├── JFM7VX690T36.OLB
+│   │   │           ├── JFM7VX690T80.OLB
+│   │   │           └── JFMRS01RH.OLB
+│   │   ├── RS01刷新系统软件及文档
+│   │   │   ├── CRC校验
+│   │   │   │   └── CRC_Calc+v0.1.exe
+│   │   │   ├── 上位机软件
+│   │   │   │   └── EC1615C_Setup_V02_x86_20200330.rar
+│   │   │   ├── 串口驱动
+│   │   │   │   └── PL2303_Prolific_DriverInstaller_v1_7_0.rar
+│   │   │   └── 文档
+│   │   │       ├── EC1615C_User_Manual.pdf
+│   │   │       ├── JFM7K325T-C_DEMO刷新系统板手册_国产电源.pdf
+│   │   │       ├── JFMRS01RH在线重构流程250930.pdf
+│   │   │       ├── JFMRS01RH用户接口使用说明v1.0.pdf
+│   │   │       ├── JFMRS01RH调试参考指南_v2.3.pdf
+│   │   │       └── 刷新芯片CRC相关v1.4.pdf
+│   │   └── 使能Persist情况说明-硬件设计必看.pdf
+│   ├── JFMRS02RH
+│   │   ├── 31450版本软件及说明
+│   │   │   ├── 31450版本补丁-使用VU9p13p必打.zip
+│   │   │   ├── 31450版本补丁说明-使用VU9p13p必打.txt
+│   │   │   ├── ActivePerl-5.24.1.2402-MSWin32-x64-401627.exe
+│   │   │   ├── FMSH_Procise_31450.zip
+│   │   │   ├── FMSH_Procise_31450版本说明.txt
+│   │   │   ├── IAR_tool百度网盘链接.txt
+│   │   │   ├── JFMRS02RH_NorFlash在线重构流程.pdf
+│   │   │   ├── JFMRS02RHS软件技术手册1.03.pdf
+│   │   │   ├── Procise_31450_dll_64.rar
+│   │   │   ├── Procise_31450_dll_64使用说明.txt
+│   │   │   ├── RS02_Procise软件安装说明240927.pdf
+│   │   │   └── 上位机
+│   │   │       ├── DEMO板串口驱动cp2102.rar
+│   │   │       ├── JFMRS02RH_Master_User_Manual-V1.0.pdf
+│   │   │       └── JFMRS02RH在轨刷新重构芯片客户平台0813.zip
+│   │   ├── 32096版本软件及说明
+│   │   │   ├── ActivePerl-5.24.1.2402-MSWin32-x64-401627.exe
+│   │   │   ├── FMSH_Procise_32096.zip
+│   │   │   ├── FMSH_Procise_32096版本说明.txt
+│   │   │   ├── IAR_tool百度网盘链接.txt
+│   │   │   ├── JFMAP5201复旦微基于JFMRS02RHS的高可靠电路应用方案手册20251030.pdf
+│   │   │   ├── JFMAP5202二代刷新JFMRS02RHS软件技术手册20251030.pdf
+│   │   │   ├── JFMRS02RHS在轨刷新重构芯片客户平台251117.zip
+│   │   │   ├── RS02_Procise软件安装说明251105.pdf
+│   │   │   └── RS02刷新救援方法260330.pdf
+│   │   ├── 32386独立版本软件及说明_试用阶段
+│   │   │   ├── FMSH_Procise_32386版本说明.txt
+│   │   │   ├── FMSH_Refresh_32386.zip
+│   │   │   ├── JFMAP5202_二代刷新JFMRS02RHS软件技术手册20260206.pdf
+│   │   │   └── JFMRS02RHS在轨刷新重构芯片客户平台260206.zip
+│   │   ├── RF3P开启刷新必须通过HWDT做bit增量配置_HWDT下载地址.png
+│   │   ├── RS02_DEMO板原理图和库
+│   │   │   ├── 690T36_v1.0.pdf
+│   │   │   ├── JFMRS02RH_BOM.xltx
+│   │   │   ├── jfmrs02rh_demo_v1.4_20240906.pdf
+│   │   │   ├── JFMRS02RH_Demo板硬件说明书20240822.pdf
+│   │   │   └── RS02_demo_libs.rar
+│   │   └── RS02芯片技术和硬件手册
+│   │       ├── JFMAP5203_JFMRS02RH硬件设计手册20251230.pdf
+│   │       └── JFMRS02RHS型抗辐照刷新电路技术手册2511.pdf
+│   ├── JFMRS03RH
+│   │   ├── JFMRS02RH改版列表和PCB兼容方案_RS03差异.pdf
+│   │   └── JFMRS03RH_型抗辐照刷新电路技术手册.pdf
+│   ├── TEMP
+│   │   └── 2025-03-11_19-06_30943_temp.zip
+│   ├── XTMR虚拟机
+│   │   ├── ISE高版本使用TMR_tool流程.pdf
+│   │   ├── ug156-tmrtool_13.2.pdf
+│   │   ├── VMware16.2.0.rar
+│   │   └── XP.rar
+│   └── 刷新有效验证工具
+│       ├── JFM7系列FPGA刷新验证工具下载地址.png
+│       └── JFM9系列FPGA刷新验证工具
+│           ├── JFM9系列FPGA刷新验证工具下载地址.png
+│           └── Vulture_HWDT使用说明.pdf
+├── 13_PROCISE软件
+│   ├── 01_扫链失败checklist_V100.xls
+│   ├── 02_复旦微PSOC平台QSPI_FLASH_FAQ_汇总_20230427_v1.pdf
+│   ├── release历史版本
+│   │   ├── 2023.1
+│   │   │   ├── FMSH_Procise_2023.1_202306261532_28852.exe
+│   │   │   ├── FMSH_Procise_2023.1_linux.x86_64_20230627154629_28858.tar.gz
+│   │   │   ├── procise-23.1-已知bug和不支持特性-2023-12-11.txt
+│   │   │   ├── 升级procise注意事项.png
+│   │   │   └── 复旦微FPGA软件Procise2023.1发布通知.pdf
+│   │   ├── 2023.2.1
+│   │   │   ├── centos7_patch_29804.tar.gz
+│   │   │   ├── FMSH_Procise_2023.2.1_202403011226_29804.exe
+│   │   │   ├── FMSH_Procise_2023.2.1_linux.x86_64_20240301131653_29804.tar.gz
+│   │   │   ├── md5sum.txt
+│   │   │   ├── procise2023.2.1基于23.2更新，需要参考23.2.1和23.2的发布通知.txt
+│   │   │   ├── Procise2023.2.1已知BUG汇总-持续更新中-20240312.pdf
+│   │   │   ├── procise-23.2.1已知bug.txt
+│   │   │   ├── 复旦微FPGA软件Procise2023.2.1发布通知.pdf
+│   │   │   └── 复旦微FPGA软件Procise2023.2发布通知.pdf
+│   │   ├── 2023.2.2
+│   │   │   ├── FMSH_Procise_2023.2.2_202408231937_30463.rar
+│   │   │   ├── Linux
+│   │   │   │   ├── centos7_patch_30463.tar.gz
+│   │   │   │   ├── FMSH_Procise_2023.2.2_linux.x86_64_20240823204507_30463.tar.gz
+│   │   │   │   └── Procise在Linux下的安装.txt
+│   │   │   ├── md5.txt
+│   │   │   └── 复旦微FPGA软件Procise2023.2.2发布通知.pdf
+│   │   └── 24.1.1
+│   │       ├── 24.1.1的procise已知bug.txt
+│   │       ├── FMSH_Procise_2024.1.1_202409251627_30586.rar
+│   │       ├── linux
+│   │       │   ├── centos7_patch_30586.tar.gz
+│   │       │   ├── FMSH_Procise_2024.1.1_linux.x86_64_20240925162048_30586.tar.gz
+│   │       │   └── Procise在Linux下的安装.txt
+│   │       ├── md5码.txt
+│   │       ├── Procise升级到2024.1.1版本后QspiFlash接口修改.pdf
+│   │       ├── 复旦微FPGA软件Procise2024.1.1发布通知.pdf
+│   │       ├── 复旦微FPGA软件Procise2024.1发布通知.pdf
+│   │       └── 白虎配jfm25GL256RH需要修改twr说明
+│   │           ├── 01_JFM29GL256RH_tWHX指标说明.pdf
+│   │           └── 02_白虎psoc配JFM29GL256RH修改默认twr时序重要说明-v2.0.pdf
+│   └── release最新版本
+│       ├── 01_复旦微FPGA软件Procise2025.1发布通知.pdf
+│       ├── 02_复旦微FPGA软件Procise2025.1.1发布通知.pdf
+│       ├── 03_复旦微FPGA软件Procise2025.1.1_patch_V1.0更新通知_251231_updated.pdf
+│       ├── 04_25.1.1-md5码.txt
+│       ├── 04_FMSH_Procise_2025.1.1_202511201452_31969_基本包_加独立V1.0_patch包（全新安装只需下载该压缩包）.rar
+│       ├── 05_FMSH_Procise_2025.1.1_patch_V1.0_独立patch安装包（适合已安装过251.1的procise用户-只需下载该patch包升级）.rar
+│       ├── 99_25.1.1-procise-IAR-bsp常用新特性介绍-v1.4.pdf
+│       ├── FreeRtos_SMP_25.1.1的工程bug手动修复说明_V1.0.pdf
+│       └── linux
+│           ├── FMSH_Procise_2025.1.1_patch_V1.0.tar.gz
+│           ├── procise_25.1.1_linux_all_with_patch.tar.gz
+│           └── readme-linux-procise-patch-V1.0两个压缩包使用说明.txt
+├── 50_芯片封装库
+│   ├── 元器件封装库索引.xlsx
+│   └── 复旦微电子封装.rar
+├── 51_128A板级筛选
+│   ├── flash_test_FPGA.zip
+│   └── flash_test_PSOC.7z
+├── 99_FMDownloader下载工具
+│   ├── FMDownloader_v2.1.0.0_release_20260127_134450.zip
+│   ├── latest
+│   └── readme.txt
+├── FMSH下载站使用说明V1.4.pdf
+└── MD5校验工具.exe
+
+1291 directories, 2381 files

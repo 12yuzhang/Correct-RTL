@@ -5,7 +5,7 @@ module tb_yaw_warp_top;
     localparam int IMG_W = 1280;
     localparam int IMG_H = 1024;
     localparam int IMG_PIX = IMG_W * IMG_H;
-    localparam int PIX_W = 16;
+    localparam int PIX_W = 8;
     localparam int XY_W = 12;
     localparam int COEFF_W = 32;
     localparam int NUM_CASES = 21;

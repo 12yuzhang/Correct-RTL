@@ -1,6 +1,6 @@
 module line_buffer_mgr #(
     parameter IMG_W = 1280,
-    parameter PIX_W = 16,
+    parameter PIX_W = 8,
     parameter XY_W = 12,
     parameter LINE_MOD_W = 6,
     parameter ADDR_W = 17,

@@ -1,7 +1,7 @@
 module line_buffer_port #(
     parameter IMG_W = 1280,
     parameter LINEBUF_LINES = 64,
-    parameter PIX_W = 16,
+    parameter PIX_W = 8,
     parameter ADDR_W = 17
 ) (
     input                  clk,
@@ -140,9 +140,9 @@ module line_buffer_port #(
             assign chunk_we = chunk_wr_sel ? 2'b11 : 2'b00;
             assign chunk_rdaddr_pattern = {1'b1, rd_addr_local, 4'b1111};
             assign chunk_wraddr_pattern = {1'b1, wr_addr_local, 4'b1111};
-            assign chunk_di_pattern = {16'h0000, wr_data};
+            assign chunk_di_pattern = {{(32-PIX_W){1'b0}}, wr_data};
             assign chunk_webwe_pattern = {4{chunk_we}};
-            assign chunk_do = chunk_do_word[15:0];
+            assign chunk_do = chunk_do_word[PIX_W-1:0];
 
             RAMH36E1 #(
                 .DOA_REG(0),

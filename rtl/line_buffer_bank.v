@@ -1,7 +1,7 @@
 module line_buffer_bank #(
     parameter IMG_W = 1280,
     parameter LINEBUF_LINES = 64,
-    parameter PIX_W = 16,
+    parameter PIX_W = 8,
     parameter ADDR_W = 17
 ) (
     input                 clk,
