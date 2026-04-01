@@ -1,5 +1,5 @@
 module bilinear_core #(
-    parameter PIX_W = 16,
+    parameter PIX_W = 8,
     parameter WEIGHT_FRAC = 12
 ) (
     input                    clk,

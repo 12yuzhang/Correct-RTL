@@ -1,7 +1,7 @@
 module line_buffer_port #(
     parameter int IMG_W = 1280,
     parameter int LINEBUF_LINES = 64,
-    parameter int PIX_W = 16,
+    parameter int PIX_W = 8,
     parameter int ADDR_W = $clog2(IMG_W * LINEBUF_LINES),
     parameter int CHUNK_DEPTH = 2048
 ) (

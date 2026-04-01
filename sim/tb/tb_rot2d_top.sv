@@ -5,7 +5,7 @@ module tb_rot2d_top;
     localparam int IMG_W = 1280;
     localparam int IMG_H = 1024;
     localparam int IMG_PIX = IMG_W * IMG_H;
-    localparam int PIX_W = 16;
+    localparam int PIX_W = 8;
     localparam int NUM_CASES = 21;
     localparam int CONTINUOUS_FRAMES = 4;
     localparam int STRESS_GAP_FRAMES = 4;

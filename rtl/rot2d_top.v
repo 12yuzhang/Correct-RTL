@@ -1,7 +1,7 @@
 module rot2d_top #(
     parameter IMG_W = 1280,
     parameter IMG_H = 1024,
-    parameter PIX_W = 16,
+    parameter PIX_W = 8,
     parameter LINEBUF_LINES = 64,
     parameter COORD_FRAC = 12,
     parameter WEIGHT_FRAC = 12,

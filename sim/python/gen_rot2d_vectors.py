@@ -73,16 +73,20 @@ class CaseDef:
 
 def write_u16_hex(path: Path, arr: np.ndarray) -> None:
     flat = arr.reshape(-1)
-    with path.open("w", encoding="ascii") as f:
+    tmp_path = path.with_suffix(path.suffix + ".tmp")
+    with tmp_path.open("w", encoding="ascii") as f:
         for value in flat:
             f.write(f"{int(value) & 0xFFFF:04x}\n")
+    tmp_path.replace(path)
 
 
 def write_mask_hex(path: Path, arr: np.ndarray) -> None:
     flat = arr.reshape(-1)
-    with path.open("w", encoding="ascii") as f:
+    tmp_path = path.with_suffix(path.suffix + ".tmp")
+    with tmp_path.open("w", encoding="ascii") as f:
         for value in flat:
             f.write(f"{int(value) & 0x1:x}\n")
+    tmp_path.replace(path)
 
 
 def build_mixed_input() -> np.ndarray:

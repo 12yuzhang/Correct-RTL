@@ -1,6 +1,6 @@
 module line_buffer_mgr #(
     parameter int IMG_W = 1280,
-    parameter int PIX_W = 16,
+    parameter int PIX_W = 8,
     parameter int LINEBUF_LINES = 64,
     parameter int XY_W = 12,
     parameter int LINE_MOD_W = $clog2(LINEBUF_LINES),
